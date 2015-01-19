@@ -25,7 +25,7 @@ eine Historie der Kartendaten von OSM
 <li>
 OHDM Editoren erm&ouml;glichen die Erstellung von historischen Karten.
 So sollen (Hobby-) Historiker/innen Karten der Vergangenheit speichern
-k&ouml;nnen. Kennen Sie eine alte Handeslstra&szlig;e, die man auf Karten nicht
+k&ouml;nnen. Kennen Sie eine alte Handelsstra&szlig;e, die man auf Karten nicht
 mehr sieht? OHDM freut sich, wenn Sie diese Daten hinterla&szlig;en.
 </li>
 <li>
