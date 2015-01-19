@@ -2,8 +2,6 @@ Derzeit wird am verschiedenen Ecken gerarbeitet. Hier stehen schon einmal die UR
 
 <ul>
 <li>
-</li>
-
 <a href="http://hadizadeh.de/ohdm/">OHDM Web API</a>
 </li>
 <li>
