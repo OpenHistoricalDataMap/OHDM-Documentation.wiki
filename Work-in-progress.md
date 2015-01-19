@@ -3,13 +3,14 @@ Derzeit wird am verschiedenen Ecken gerarbeitet. Hier stehen schon einmal die UR
 <ul>
 <li>
 </li>
-<a href="">[OHDM Web API](http://hadizadeh.de/ohdm/)</a>
+
+<a href="http://hadizadeh.de/ohdm/">OHDM Web API</a>
 </li>
 <li>
-<a href="">[UMN MapServer](http://http://141.45.146.152/map)</a>
+<a href="http://141.45.146.152/map">UMN MapServer</a>
 </li>
 <li>
-<a href="">[GeoServer und andere](http://ohsm.f4.htw-berlin.de/)</a>
+<a href="http://ohsm.f4.htw-berlin.de/">GeoServer und andere</a>
 </li>
 </ul>
 
