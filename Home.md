@@ -1,30 +1,4 @@
 <h1>Open Historical Data Map (OHDM)</h1>
-OHDM is an open and free project. It is strongly
-inspired by <a href="http://www.osm.org">Open Street Map (OSM)</a>. 
-It offers tools to manage spatial data which are basis of maps which are 
-freely available
-via Internet.
-
-OSM is meant to store only current data about
-roads, buildings and other areas. In technical terms:
-OSM stores geometries. OSM does not offers means to manage
-historical data or other data beside pure geometries.
-
-OHDM fills those gaps. It offers tools to manage historical
-maps and to store arbitrary data with a spatial reference.
-Such data are e.g. environmental data, statistical data about
-population growth and economic data.
-
-OHDM is solely based on open and free software.
-PostGIS is used as OHDM data base systems. User tools are
-implemented with JavaScript (namely free OpenLayers framework).
-Mobile applications are based on OSMdroid (a free framework
-for Android applications).
-
-OHDM was launched in 2014 at <a href="http://www.htw-berlin.de">HTW Berlin</a>. 
-<b>The first version will be online in March 2015.</b>
-
-<h2>German</h2>
 <a href="http://www.osm.org">Open Street Map (OSM)</a> ist ein
 Plattform, die Karten verwaltet. Die Daten werden von OSM-Aktiven
 mit eigener Technik direkt vor Ort erhoben. Die Daten sind frei verf&uuml;gbar.
