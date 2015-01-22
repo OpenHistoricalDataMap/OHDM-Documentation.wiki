@@ -13,6 +13,8 @@ geht online <a href="http://www.uni-erfurt.de/projekte/globmaplab/">Projekt Glob
 <li>
 <a href="https://www.deutsche-digitale-bibliothek.de/searchresults?query=description%3A%28Karte%29&offset=0&rows=20">Deutsche digitale Bibliothek - Objekte mit "Karte" im Titel</a>
 </li>
+<li>
+<a href="http://www.on-geo.de/historische-karten/index.html">historische Karten von On-Geo</a>
+</li>
 
 </ul>
-
