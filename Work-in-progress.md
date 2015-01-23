@@ -8,7 +8,7 @@ Derzeit wird am verschiedenen Ecken gerarbeitet. Hier stehen schon einmal die UR
 <a href="http://141.45.94.68/mapserver/">UMN MapServer</a>
 </li>
 <li>
-<a href="http://ohsm.f4.htw-berlin.de/">GeoServer und andere</a>
+<a href="http://ohsm.f4.htw-berlin.de:8080/geoserver/gwc/demo/OHDM:OHDM%20Berlin?gridSet=EPSG:3857&format=image/png">GeoServer</a>
 </li>
 </ul>
 
