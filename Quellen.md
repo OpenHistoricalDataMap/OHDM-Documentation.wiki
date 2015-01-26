@@ -16,5 +16,9 @@ geht online <a href="http://www.uni-erfurt.de/projekte/globmaplab/">Projekt Glob
 <li>
 <a href="http://www.on-geo.de/historische-karten/index.html">historische Karten von On-Geo</a>
 </li>
+<li>
+<a href="http://www.boell.de/bodenatlas">Ortbezogene Daten finden sich auch im Bodenatlas</a>
+</li>
+
 
 </ul>
