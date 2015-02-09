@@ -1,4 +1,7 @@
 <h1>Quellen</h1>
+Mögliche Quellen, die wir für das Projekt erschließen könnten. 
+Das folgende ist nur eine Auflistung; die Reihenfolge impliziert
+keinerlei Bewertung.
 <ul>
 <li>
 <a href="http://www.oldmapsonline.org">oldmapsonline</a>
@@ -21,5 +24,8 @@ geht online <a href="http://www.uni-erfurt.de/projekte/globmaplab/">Projekt Glob
 </li>
 <li>
 <a href="http://compareyourcountry.org/">Compare your country OECD</a>
+</li>
+<li>
+<a href="http://stadtgeschichte.isl.rwth-aachen.de/">Stadtgeschichte und Stadtentwicklung Aachen</a>
 </li>
 </ul>
