@@ -1,4 +1,4 @@
-#Leistungsvergleich MapServer und GeoServer
+#Leistungs und Qualitätsvergleich von Geo-  und MapServer
 
 Die nachfolgenden Werte baiseren auf einem Artikel ([Link](http://www.esdm.co.uk/mapserver-and-geoserver-and-tilecache-comparison-serving-ordnance-survey-raster-maps)) der Webseite exeGesIS.
 
