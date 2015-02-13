@@ -31,4 +31,7 @@ geht online <a href="http://www.uni-erfurt.de/projekte/globmaplab/">Projekt Glob
 <li>
 <a href="http://http://www.omnesviae.org/">OmnesViae: Römischer Routenplaner</a>
 </li>
+<li>
+<a href="http://www.histomapberlin.de/">Histomap Berlin</a>
+</li>
 </ul>
