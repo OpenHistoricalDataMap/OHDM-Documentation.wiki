@@ -28,4 +28,7 @@ geht online <a href="http://www.uni-erfurt.de/projekte/globmaplab/">Projekt Glob
 <li>
 <a href="http://stadtgeschichte.isl.rwth-aachen.de/">Stadtgeschichte und Stadtentwicklung Aachen</a>
 </li>
+<li>
+<a href="http://http://www.omnesviae.org/">OmnesViae: Römischer Routenplaner</a>
+</li>
 </ul>
