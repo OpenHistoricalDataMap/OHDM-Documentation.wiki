@@ -1,7 +1,5 @@
 # Einrichtung: GeoServer
 
-**ACHTUNG! DIESES TUTORIAL IST NOCH NICHT FERTIG!**
-
 **Sollte der Tomcat-Server bereits installiert sein, bitte trotzdem den Punkt "Tomcat-Performance optimieren" beachten!**
 
 *Folgende Installationshinweise wurden unter Ubuntu 12.04 getestet*
@@ -64,6 +62,8 @@ Diese Zeile daher durch folgende Zeilen ersetzen:
     JAVA_OPTS="-Djava.awt.headless=true $HEAP $NEW $RMIGC $PGC $PERM $DEBUG $DUMP $SERVER"
 
 Den Tomcat neustarten:
+
+    sudo /etc/init.d/tomcat7 restart
    
 Überprüfen, ob der Tomcat mit den geänderten Parametern gestartet wurde:
 
@@ -71,7 +71,7 @@ Den Tomcat neustarten:
 
 Sollte das nicht der fall sein, müssen die JAVA_OPTS ggf. irgendwo anders konfiguriert werden. Im Zweifel googlen!
 
-Wenn alles geklappt hat, kann der Geoserver nun auf maximal auf 2GB Arbeitsspeicher zugreifen. Je mehr Arbeitsspeicher er erhält, desto effizienter kann er rendern. Die **HEAP="-Xms2048m -Xmx2048m"** Zeile sollte daher entsprechend an die Serverhardware angepasst werden. Auf dem Cluster (hadoop05) werden beispielsweise 80GB an Arbeitsspeicher reserviert.
+Wenn alles geklappt hat, kann der Geoserver nun auf maximal 2GB Arbeitsspeicher zugreifen. Je mehr Arbeitsspeicher er erhält, desto effizienter kann er rendern. Die **HEAP="-Xms2048m -Xmx2048m"** Zeile sollte daher entsprechend an die Serverhardware angepasst werden. Auf dem Cluster (hadoop05) werden beispielsweise 80GB an Arbeitsspeicher reserviert.
 
 
 
@@ -89,17 +89,22 @@ Damit auf das das Admin-Interface zugegriffen werden kann, folgende Datei öffne
 
 **Hinweis: Der Pfad kann ggf. abweichen!**
 
-Und folgende Zeilen ans Ende der Datei anfügen:
+Am Ende der Datei sollte folgende Zeile zu finden sein:
 
-    <!--
+    </tomcat-users>
+
+Diese mit folgenden Zeilen ersetzen:
+
     <role rolename="tomcat"/>
     <role rolename="role1"/>
-    <user username="tomcat" password="tomcat" roles="tomcat"/>
+    <role rolename="manager-gui"/>
+    <user username="tomcat" password="tomcat"
+    roles="tomcat,manager-gui"/>
     <user username="both" password="tomcat"
     roles="tomcat,role1"/>
     <user username="role1" password="tomcat" roles="role1"/>
-    -->
-
+    </tomcat-users>
+   
 **Bei einem Produktivsystem bitte unbedingt eine Andere, Sicherere User/Passwort Kombination verwenden!**
 
 Zum Übernehmen der Einstellungen den Tomcat neustarten:
@@ -155,8 +160,7 @@ erreichbar und kann Konfiguriert werden. Der Standardzugang ist:
 
 ## Installation von PostGIS
 
-Abschließend muss noch PostGIS installiert werden. Hierbei wurde sich an folgendem
-Tutorial orientiert: http://trac.osgeo.org/postgis/wiki/UsersWikiPostGIS20Ubuntu1204src
+Eine lokale Installation von PostGIS ist nicht nötig, wenn direkt auf den OHDM Server zugegriffen werden soll. Wer aber lokal mit einer eigenen Datenbank herumexperimentieren möchte, kann sie wie folgt installieren:
 
 ### GEOS kompilieren
 
