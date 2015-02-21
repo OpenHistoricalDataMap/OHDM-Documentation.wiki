@@ -2,6 +2,8 @@
 
 **ACHTUNG! DIESES TUTORIAL IST NOCH NICHT FERTIG!**
 
+**Sollte der Tomcat-Server bereits installiert sein, bitte trotzdem den Punkt "Tomcat-Performance optimieren" beachten!**
+
 *Folgende Installationshinweise wurden unter Ubuntu 12.04 getestet*
 
 ## Installation von Java 7
@@ -39,7 +41,7 @@ ans Ende der Datei anfügen. Speichern mit Strg+X, dann Y und mit Enter bestäti
 
 Der Tomcat-Server wird standardmäßig mit sehr wenig Ressourcen ausgeführt. Das führt dazu, dass komplexere Renderanfragen fehlschlagen und die Administrationsoberfläche des GeoServers unerträglich langsam ist. Daher sollten abschließend die JVM-Parameter für den Tomcat optimiert werden.
 
-Zunächst sollte das Tomcat Startup-Script geöffnet werden:
+Zunächst folgende Konfigurationsdatei öffnen:
 
     sudo vim /etc/default/tomcat7
 
@@ -67,7 +69,7 @@ Den Tomcat neustarten:
 
     ps aux | grep tomcat7
 
-Sollte das nicht der fall sein, müssen die JAVA_OPTS ggf. irgendwo anders konfiguriert werden. Im zweifel googlen!
+Sollte das nicht der fall sein, müssen die JAVA_OPTS ggf. irgendwo anders konfiguriert werden. Im Zweifel googlen!
 
 Wenn alles geklappt hat, kann der Geoserver nun auf maximal auf 2GB Arbeitsspeicher zugreifen. Je mehr Arbeitsspeicher er erhält, desto effizienter kann er rendern. Die **HEAP="-Xms2048m -Xmx2048m"** Zeile sollte daher entsprechend an die Serverhardware angepasst werden. Auf dem Cluster (hadoop05) werden beispielsweise 80GB an Arbeitsspeicher reserviert.
 
@@ -81,7 +83,13 @@ Weitere Informationen zu den einzelnen Parametern finden sich hier:
 
 ### Tomcat Admin-Interface zugreifbar machen
 
-Damit auf das das Admin-Interface zugegriffen werden kann, folgende Zeilen ans Ende der Datei anfügen:
+Damit auf das das Admin-Interface zugegriffen werden kann, folgende Datei öffnen:
+
+    /var/lib/tomcat7/conf/tomcat-users.xml
+
+**Hinweis: Der Pfad kann ggf. abweichen!**
+
+Und folgende Zeilen ans Ende der Datei anfügen:
 
     <!--
     <role rolename="tomcat"/>
@@ -92,7 +100,7 @@ Damit auf das das Admin-Interface zugegriffen werden kann, folgende Zeilen ans E
     <user username="role1" password="tomcat" roles="role1"/>
     -->
 
-**Bei einem Produktivsystem unbedingt eine andere User/Passwort Kombination verwenden!**
+**Bei einem Produktivsystem bitte unbedingt eine Andere, Sicherere User/Passwort Kombination verwenden!**
 
 Zum Übernehmen der Einstellungen den Tomcat neustarten:
 
@@ -132,7 +140,6 @@ und dort mit den im vorherigen Schritt festgelegtem Login einloggen. Im Standard
     username: tomcat
     passwort: tomcat
 
-
 Dort beim Punkt **WAR file to deploy** auf **Browse** klicken und dort die entpackte **geoserver.war** Datei auswählen. Dies kann nun ein wenig dauern. Wenn alles geklappt hat, sollte der Geoserver in der Applications Liste aufgelistet werden.
 
 Der Geoserver ist dann unter
@@ -143,6 +150,8 @@ erreichbar und kann Konfiguriert werden. Der Standardzugang ist:
 
     username: admin
     passwort: geoserver
+
+**Später bitte auch hier Nutzernamen und Passwort ändern!**
 
 ## Installation von PostGIS
 
@@ -198,4 +207,4 @@ Tutorial orientiert: http://trac.osgeo.org/postgis/wiki/UsersWikiPostGIS20Ubuntu
     sudo -u postgres psql -d template_postgis -f /usr/share/postgresql/9.1/contrib/postgis-2.0/topology.sql
     sudo -u postgres psql -d template_postgis -f /usr/share/postgresql/9.1/contrib/postgis-2.0/topology_comments.sql
 
-PostGIS ist nun eingerichtet.
+Damit ist der Geoserver vollständig installiert.
