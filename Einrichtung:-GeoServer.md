@@ -1,0 +1,155 @@
+# Einrichtung: GeoServer
+
+**ACHTUNG! DIESES TUTORIAL IST NOCH NICHT FERTIG!**
+
+*Folgende Installationshinweise wurden unter Ubuntu 12.04 getestet*
+
+## Installation von Java 7
+
+    sudo apt-get install python-software-properties
+    sudo add-apt-repository ppa:webupd8team/java
+
+Mit Enter bestätigen und anschließend:
+
+    sudo apt-get update
+
+Nun wird Java 7 folgendermaßen installiert:
+
+    sudo apt-get install oracle-java7-installer
+
+Während der Installation die Lizenzbestimmungen mit **Ok** und **Yes** bestätigen. Je nach
+Internetverbindung kann die Installation mehrere Minuten dauern.
+
+
+## Installation von Tomcat
+    sudo apt-get install tomcat7 tomcat7-admin
+
+Anschließend muss in der Tomcat Konfiguration der Pfad zur Java-Runtime gesetzt
+werden:
+
+    sudo nano /etc/default/tomcat7
+    
+und dort:
+
+    JAVA_HOME=/usr/lib/jvm/java-7-oracle
+
+ans Ende der Datei anfügen. Speichern mit Strg+X, dann Y und mit Enter bestätigen.
+
+Damit auf das das Admin-Interface zugegriffen werden kann, folgende Zeilen ans Ende der Datei anfügen:
+
+    <!--
+    <role rolename="tomcat"/>
+    <role rolename="role1"/>
+    <user username="tomcat" password="tomcat" roles="tomcat"/>
+    <user username="both" password="tomcat"
+    roles="tomcat,role1"/>
+    <user username="role1" password="tomcat" roles="role1"/>
+    -->
+
+**Bei einem Produktivsystem unbedingt eine andere User/Passwort Kombination verwenden!**
+
+Zum Übernehmen der Einstellungen den Tomcat neustarten:
+
+    sudo /etc/init.d/tomcat7 restart
+
+## Installation des Geoservers
+
+Der Geoserver wird als sog. Webarchive installiert.
+Dies findet sich auf der Offiziellen Geoserver Website: http://geoserver.org/download/
+Dort Stable auswählen. (Beim Entstehungszeitpunkt dieses Dokuments war das Geo-
+Server 2.6.2) Anschließend im Bereich **Packages** den Link **Web Archive** auswählen
+und herunterladen und entpacken:
+
+    unzip geoserver-2.6.2-war.zip
+
+**Wichtig:** Standardmäßig sind .war Dateien auf 50MB limitiert. Der GeoServer ist jedoch ein wenig größer. Damit man ihn aus dem Webinterface heraus installieren kann, muss noch eine Änderung in der Konfiguration von Tomcat vorgenommen werden:
+
+    /usr/share/tomcat7-admin/manager/WEB-INF/web.xml
+
+Anschließend folgende Zeilen suchen:
+
+    <multipart-config>
+      <!-- 50MB max -->
+      <max-file-size>52428800</max-file-size>
+      <max-request-size>52428800</max-request-size>
+      <file-size-threshold>0</file-size-threshold>
+    </multipart-config>
+
+Dann die beiden Werte von **52428800** auf **62914560** ändern und speichern.
+
+Anschließend in einem beliebigem Browser den Tomcat-Manager aufrufen:
+
+    http://localhost:8080/manager/html
+
+und dort mit den im vorherigen Schritt festgelegtem Login einloggen. Im Standardfall wäre dies:
+
+    username: tomcat
+    passwort: tomcat
+
+
+Dort beim Punkt **WAR file to deploy** auf **Browse** klicken und dort die entpackte **geoserver.war** Datei auswählen. Dies kann nun ein wenig dauern. Wenn alles geklappt hat, sollte der Geoserver in der Applications Liste aufgelistet werden.
+
+Der Geoserver ist dann unter
+
+    http://localhost:8080/geoserver/
+
+erreichbar und kann Konfiguriert werden. Der Standardzugang ist:
+
+    username: admin
+    passwort: geoserver
+
+## Installation von PostGIS
+
+Abschließend muss noch PostGIS installiert werden. Hierbei wurde sich an folgendem
+Tutorial orientiert: http://trac.osgeo.org/postgis/wiki/UsersWikiPostGIS20Ubuntu1204src
+
+### GEOS kompilieren
+
+    sudo apt-get install build-essential postgresql-9.1 postgresql-server-dev-9.1 libxml2-dev
+    sudo apt-get install libproj-dev libjson0-dev xsltproc docbook-xsl docbook-mathml
+    sudo apt-get install libgdal1-dev
+
+    wget http://download.osgeo.org/geos/geos-3.3.9.tar.bz2
+    tar xfj geos-3.3.9.tar.bz2
+    cd geos-3.3.9
+    ./configure
+    make
+    sudo make install
+    cd .
+
+### PostGIS kompilieren
+
+    wget http://download.osgeo.org/postgis/source/postgis-2.0.6.tar.gz
+    tar xfz postgis-2.0.6.tar.gz
+    cd postgis-2.0.6
+    ./configure
+    make
+    sudo make install
+    sudo ldconfig
+    sudo make comments-install
+
+### Command-line tools verfügbar machen
+
+    sudo ln -sf /usr/share/postgresql-common/pg_wrapper /usr/local/bin/shp2pgsql
+    sudo ln -sf /usr/share/postgresql-common/pg_wrapper /usr/local/bin/pgsql2shp
+    sudo ln -sf /usr/share/postgresql-common/pg_wrapper /usr/local/bin/raster2pgsql
+
+### PostGIS templates generieren
+
+    sudo -u postgres createdb template_postgis
+    sudo -u postgres psql -d template_postgis -c "UPDATE pg_database SET datistemplate=true WHERE datname='template_postgis'"
+    sudo -u postgres psql -d template_postgis -f /usr/share/postgresql/9.1/contrib/postgis-2.0/postgis.sql
+    sudo -u postgres psql -d template_postgis -f /usr/share/postgresql/9.1/contrib/postgis-2.0/spatial_ref_sys.sql
+    sudo -u postgres psql -d template_postgis -f /usr/share/postgresql/9.1/contrib/postgis-2.0/postgis_comments.sql
+
+### Raster Support hinzufügen
+
+    sudo -u postgres psql -d template_postgis -f /usr/share/postgresql/9.1/contrib/postgis-2.0/rtpostgis.sql
+    sudo -u postgres psql -d template_postgis -f /usr/share/postgresql/9.1/contrib/postgis-2.0/raster_comments.sql
+
+### Topologie support hinzufügen
+
+    sudo -u postgres psql -d template_postgis -f /usr/share/postgresql/9.1/contrib/postgis-2.0/topology.sql
+    sudo -u postgres psql -d template_postgis -f /usr/share/postgresql/9.1/contrib/postgis-2.0/topology_comments.sql
+
+PostGIS ist nun eingerichtet.
