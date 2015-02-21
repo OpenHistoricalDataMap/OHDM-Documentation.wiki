@@ -69,7 +69,7 @@ Den Tomcat neustarten:
 
     ps aux | grep tomcat7
 
-Sollte das nicht der fall sein, müssen die JAVA_OPTS ggf. irgendwo anders konfiguriert werden. Im Zweifel googlen!
+Sollte das nicht der Fall sein, müssen die JAVA_OPTS ggf. irgendwo anders konfiguriert werden. Im Zweifel googlen!
 
 Wenn alles geklappt hat, kann der Geoserver nun auf maximal 2GB Arbeitsspeicher zugreifen. Je mehr Arbeitsspeicher er erhält, desto effizienter kann er rendern. Die **HEAP="-Xms2048m -Xmx2048m"** Zeile sollte daher entsprechend an die Serverhardware angepasst werden. Auf dem Cluster (hadoop05) werden beispielsweise 80GB an Arbeitsspeicher reserviert.
 
@@ -145,7 +145,7 @@ und dort mit den im vorherigen Schritt festgelegtem Login einloggen. Im Standard
     username: tomcat
     passwort: tomcat
 
-Dort beim Punkt **WAR file to deploy** auf **Browse** klicken und dort die entpackte **geoserver.war** Datei auswählen. Dies kann nun ein wenig dauern. Wenn alles geklappt hat, sollte der Geoserver in der Applications Liste aufgelistet werden.
+Dort beim Punkt **WAR file to deploy** auf **Browse** klicken und dort die entpackte **geoserver.war** Datei auswählen und auf **Deploy** klicken. Dies kann nun ein wenig dauern. Wenn alles geklappt hat, sollte der Geoserver in der Applications Liste aufgelistet werden.
 
 Der Geoserver ist dann unter
 
