@@ -35,6 +35,52 @@ und dort:
 
 ans Ende der Datei anfügen. Speichern mit Strg+X, dann Y und mit Enter bestätigen.
 
+### Tomcat-Performance optimieren
+
+Der Tomcat-Server wird standardmäßig mit sehr wenig Ressourcen ausgeführt. Das führt dazu, dass komplexere Renderanfragen fehlschlagen und die Administrationsoberfläche des GeoServers unerträglich langsam ist. Daher sollten abschließend die JVM-Parameter für den Tomcat optimiert werden.
+
+Zunächst sollte das Tomcat Startup-Script geöffnet werden:
+
+    sudo vim /etc/default/tomcat7
+
+Anschließend nach folgender Zeile suchen:
+
+    JAVA_OPTS="-Djava.awt.headless=true -Xmx256m -XX:+UseConcMarkSweepGC"
+
+Der **-Xmx256m** Parameter sorgt dafür, dass dem Tomcat und somit dem Geoserver nur **256MB an Arbeitsspeicher** zur Verfügung stehen.
+
+Diese Zeile daher durch folgende Zeilen ersetzen:
+
+    HEAP="-Xms2048m -Xmx2048m"
+    NEW="-XX:NewSize=256m -XX:MaxNewSize=256m"
+    RMIGC="-Dsun.rmi.dgc.client.gcInterval=600000 -Dsun.rmi.dgc.server.gcInterval=600000"
+    PGC="-XX:+UseParallelGC"
+    PERM="-XX:PermSize=256m -XX:MaxPermSize=256m"
+    DEBUG="-verbose:gc -XX:+PrintTenuringDistribution"
+    DUMP="-XX:+HeapDumpOnOutOfMemoryError"
+    SERVER="-server"
+    JAVA_OPTS="-Djava.awt.headless=true $HEAP $NEW $RMIGC $PGC $PERM $DEBUG $DUMP $SERVER"
+
+Den Tomcat neustarten:
+   
+Überprüfen, ob der Tomcat mit den geänderten Parametern gestartet wurde:
+
+    ps aux | grep tomcat7
+
+Sollte das nicht der fall sein, müssen die JAVA_OPTS ggf. irgendwo anders konfiguriert werden. Im zweifel googlen!
+
+Wenn alles geklappt hat, kann der Geoserver nun auf maximal auf 2GB Arbeitsspeicher zugreifen. Je mehr Arbeitsspeicher er erhält, desto effizienter kann er rendern. Die **HEAP="-Xms2048m -Xmx2048m"** Zeile sollte daher entsprechend an die Serverhardware angepasst werden. Auf dem Cluster (hadoop05) werden beispielsweise 80GB an Arbeitsspeicher reserviert.
+
+
+
+
+
+
+Weitere Informationen zu den einzelnen Parametern finden sich hier:
+[http://www.oracle.com/technetwork/java/javase/tech/vmoptions-jsp-140102.html](http://www.oracle.com/technetwork/java/javase/tech/vmoptions-jsp-140102.html)
+
+### Tomcat Admin-Interface zugreifbar machen
+
 Damit auf das das Admin-Interface zugegriffen werden kann, folgende Zeilen ans Ende der Datei anfügen:
 
     <!--
