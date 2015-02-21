@@ -174,7 +174,7 @@ Eine lokale Installation von PostGIS ist nicht nötig, wenn direkt auf den OHDM 
     ./configure
     make
     sudo make install
-    cd .
+    cd ..
 
 ### PostGIS kompilieren
 
