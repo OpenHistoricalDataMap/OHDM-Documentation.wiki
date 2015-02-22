@@ -129,6 +129,7 @@ Abschließend speichern.
 
 **Hinweis: Sollte der Fehler "Validation failed with 1 errors. First error message is: Name is not legal XML'" erscheinen, wurden ungültige Zeichen beim Punkt Data > Name eingegeben. Es darf z.B. kein Leerzeichen im Namen sein!**
 
+### Vorschau der Layer rendern
 Um zu überprüfen, ob alles geklappt hat, kann im Menüpunkt **Data > Layer Preview** und einem Klick auf den **OpenLayers** Link eine Vorschau gerendert werden.
 
 **Hinweis: Sollte das Rendern fehlschlagen ist der Tomcat möglicherweise nicht richtig konfiguriert, oder die Maschine hat zu wenig RAM! Bitte überprüfen, ob der Tomcatprozess mit genügend Ram ausgeführt wird! (Siehe auch: [Tomcat Performance Optimieren](https://github.com/OpenHistoricalDataMap/OHDM/wiki/Einrichtung:-GeoServer#tomcat-performance-optimieren))**
