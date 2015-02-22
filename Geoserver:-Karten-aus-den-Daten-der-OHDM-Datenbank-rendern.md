@@ -103,7 +103,31 @@ Bei Bounding Boxes jeweils auf **Compute from data** und **Compute from native b
 
 #### Publishing
 
-Hier kann entscheidend konfiguriert werden, wie genau die jeweiligen Daten gerendert werden sollen. 
+Hier kann entscheidend konfiguriert werden, wie genau die jeweiligen Daten gerendert werden sollen.
 
+Bei den jeweiligen Layern den Punkt **Default Style** folgermaßen konfigurieren:
 
-**Hinweis: Sollte das Rendern fehlschlagen ist der Tomcat möglicherweise nicht richtig konfiguriert. Bitte überprüfen, ob der Tomcatprozess mit genügend Ram ausgeführt wird! (Siehe auch: [Tomcat Performance Optimieren](https://github.com/OpenHistoricalDataMap/OHDM/wiki/Einrichtung:-GeoServer#tomcat-performance-optimieren))
+OHDM Multipoint: Point
+OHDM Mul
+
+#### Dimensions
+
+Beim **Time** punkt ein Häkchen bei **Enabled** setzen.
+
+**Hinweis: Dieser Punkt ist nur verfügbar, wenn in der Ergebnismenge der SQL-View mindestens eine Spalte mit einem Datentyp 'date' vorhanden ist.**
+
+Hier kann nun der Gültigkeitszeitraum von Geometriedaten festgelegt werden. Der Geoserver unterstützt neben den standardisierten WMS-Parametern einen TIME Parameter. Fügt man diesen an den wms request an, werden nur Geometriedaten gerendert, die sich im Zeitraum zwischen valid_since und valid_until befinden.
+
+Bei **Attribute** die spalte **valid_since** auswählen. Bei **End Attribute (Optional)** die Spalte **valid_until** auswählen.
+
+Beim Punkt **Presentation** den Wert **List** einstellen.
+
+**Tile Caching**
+
+Kann so bleiben, wie es ist.
+
+Abschließend speichern.
+
+**Hinweis: Sollte der Fehler "Validation failed with 1 errors. First error message is: Name is not legal XML'" erscheinen, wurden ungültige Zeichen beim Punkt Data > Name eingegeben. Es darf z.B. kein Leerzeichen im Namen sein!**
+
+**Hinweis: Sollte das Rendern fehlschlagen ist der Tomcat möglicherweise nicht richtig konfiguriert. Bitte überprüfen, ob der Tomcatprozess mit genügend Ram ausgeführt wird! (Siehe auch: [Tomcat Performance Optimieren](https://github.com/OpenHistoricalDataMap/OHDM/wiki/Einrichtung:-GeoServer#tomcat-performance-optimieren))**
