@@ -141,11 +141,10 @@ Coordinate Reference System: EPSG:3857
 
 Nun werden die Layer hinzugefügt. Die Absteigende Reihenfolge legt fest, in welcher Reihenfolge die Layer gerendert werden. Die Reihenfolge sollte wie folgt aussehen:
 
-* OHDM_Multipolygons
-* OHDM_Multilinestrings
-* OHDM_Multipoints
+1. OHDM_Multipolygons
+2. OHDM_Multilinestrings
+3. OHDM_Multipoints
 
 Nun auf den oben befindlichen **Generate Bounds** Button klicken und anschließend speichern.
-
 
 
