@@ -1,8 +1,8 @@
 **ACHTUNG, DIESE VRESION IST NOCH NICHT VOLLSTÄNDIG!**
 
-# Geoserver: Karten aus den Vektordaten der OHDM-Datenbank rendern
+# GeoServer: Karten aus den Vektordaten der OHDM-Datenbank rendern
 
-**Diese Anleitung setzt voraus, dass der Geoserver funktionsfähig ist. Ferner ist die OHDM-Datenbank in der aktuellen Konfiguration nur innerhalb des HTW-Netztes erreichbar!**
+**Diese Anleitung setzt voraus, dass der GeoServer installiert und funktionsfähig ist. Ferner ist die OHDM-Datenbank in der aktuellen Konfiguration nur innerhalb des HTW-Netztes erreichbar!**
 
 ## OHDM-Datenbank als Store anlegen
 
@@ -34,44 +34,7 @@ Dort jeweils folgende Queries einfügen und speichern:
 
 **Hinweis: Die folgenden Queries sind noch nicht optimal! Vermutlich durch ungeschickte joins sind die gleichen Ergebnisse mehrfach in der Ergebnismenge enthalten. Die Daten werden zwar korrekt gerendert, jedoch werden sie unnötig mehrfach überlagert. Wer tiefer in der SQL-Materie drin steckt, möge die Queries bitte optimieren und hier dokumentieren!**
 
-===========
-OHDM Multipoints
-===========
-
-    SELECT
-        external_sources.title_external_sources,
-        multipoint_geom.multipoint_geom,
-        geographic_geom_dates.valid_since,
-        geographic_geom_dates.valid_until
- 
-    FROM geographic_objects
-        INNER JOIN external_sources
-            ON geographic_objects.id_external_sources = external_sources.id_external_sources
-        INNER JOIN geographic_geom_dates
-            ON geographic_objects.id_geographic_objects = geographic_geom_dates.id_geographic_objects
-        INNER JOIN multipoint_geom
-            ON multipoint_geom.id_multipoint_geom = geographic_geom_dates.id_multipoint_geom
-
-=============
-OHDM Multilinestrings
-=============
-
-    SELECT
-      external_sources.title_external_sources,
-      multilinestring_geom.multilinestring_geom,
-      geographic_geom_dates.valid_since,
-      geographic_geom_dates.valid_until
- 
-    FROM geographic_objects
-      INNER JOIN external_sources
-        ON geographic_objects.id_external_sources = external_sources.id_external_sources
-      INNER JOIN geographic_geom_dates
-        ON geographic_objects.id_geographic_objects = geographic_geom_dates.id_geographic_objects
-      INNER JOIN multilinestring_geom
-        ON multilinestring_geom.id_multilinestring_geom = geographic_geom_dates.id_multilinestring_geom
-
-=============
-OHDM Multipolygons
+OHDM_Multipolygons
 =============
 
     SELECT
@@ -88,13 +51,46 @@ OHDM Multipolygons
       INNER JOIN multipolygon_geom
         ON multipolygon_geom.id_multipolygon_geom = geographic_geom_dates.id_multipolygon_geom
 
-============
+
+OHDM_Multilinestrings
+=============
+
+    SELECT
+      external_sources.title_external_sources,
+      multilinestring_geom.multilinestring_geom,
+      geographic_geom_dates.valid_since,
+      geographic_geom_dates.valid_until
+ 
+    FROM geographic_objects
+      INNER JOIN external_sources
+        ON geographic_objects.id_external_sources = external_sources.id_external_sources
+      INNER JOIN geographic_geom_dates
+        ON geographic_objects.id_geographic_objects = geographic_geom_dates.id_geographic_objects
+      INNER JOIN multilinestring_geom
+        ON multilinestring_geom.id_multilinestring_geom = geographic_geom_dates.id_multilinestring_geom
+
+OHDM_Multipoints
+===========
+
+    SELECT
+        external_sources.title_external_sources,
+        multipoint_geom.multipoint_geom,
+        geographic_geom_dates.valid_since,
+        geographic_geom_dates.valid_until
+ 
+    FROM geographic_objects
+        INNER JOIN external_sources
+            ON geographic_objects.id_external_sources = external_sources.id_external_sources
+        INNER JOIN geographic_geom_dates
+            ON geographic_objects.id_geographic_objects = geographic_geom_dates.id_geographic_objects
+        INNER JOIN multipoint_geom
+            ON multipoint_geom.id_multipoint_geom = geographic_geom_dates.id_multipoint_geom
 
 #### Data 
 
 Folgende Daten eintragen:
 
-Bei declared SRS: EPSG:3857
+Bei **declared SRS**: EPSG:3857
 
 
 **Hinweis: OpenStreetMap verwendet die EPSG:3857 Projektion. Daher sollte sie hier ebenfalls verwendet werden, damit sich die gerenderten Karten besser vergleichen lassen. 
@@ -107,8 +103,10 @@ Hier kann entscheidend konfiguriert werden, wie genau die jeweiligen Daten geren
 
 Bei den jeweiligen Layern den Punkt **Default Style** folgermaßen konfigurieren:
 
-OHDM Multipoint: Point
-OHDM Mul
+OHDM_Multipolygons: Polygon
+OHDM_Multilinestrings: Line
+OHDM_Multipoints: Point
+
 
 #### Dimensions
 
@@ -128,6 +126,9 @@ Kann so bleiben, wie es ist.
 
 Abschließend speichern.
 
+
 **Hinweis: Sollte der Fehler "Validation failed with 1 errors. First error message is: Name is not legal XML'" erscheinen, wurden ungültige Zeichen beim Punkt Data > Name eingegeben. Es darf z.B. kein Leerzeichen im Namen sein!**
+
+Um zu überprüfen, ob alles geklappt hat, kann im Menüpunkt **Data > Layer Preview** und einem Klick auf den **OpenLayers** Link eine Vorschau gerendert werden.
 
 **Hinweis: Sollte das Rendern fehlschlagen ist der Tomcat möglicherweise nicht richtig konfiguriert. Bitte überprüfen, ob der Tomcatprozess mit genügend Ram ausgeführt wird! (Siehe auch: [Tomcat Performance Optimieren](https://github.com/OpenHistoricalDataMap/OHDM/wiki/Einrichtung:-GeoServer#tomcat-performance-optimieren))**
