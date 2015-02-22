@@ -131,4 +131,21 @@ Abschließend speichern.
 
 Um zu überprüfen, ob alles geklappt hat, kann im Menüpunkt **Data > Layer Preview** und einem Klick auf den **OpenLayers** Link eine Vorschau gerendert werden.
 
-**Hinweis: Sollte das Rendern fehlschlagen ist der Tomcat möglicherweise nicht richtig konfiguriert. Bitte überprüfen, ob der Tomcatprozess mit genügend Ram ausgeführt wird! (Siehe auch: [Tomcat Performance Optimieren](https://github.com/OpenHistoricalDataMap/OHDM/wiki/Einrichtung:-GeoServer#tomcat-performance-optimieren))**
+**Hinweis: Sollte das Rendern fehlschlagen ist der Tomcat möglicherweise nicht richtig konfiguriert, oder die Maschine hat zu wenig RAM! Bitte überprüfen, ob der Tomcatprozess mit genügend Ram ausgeführt wird! (Siehe auch: [Tomcat Performance Optimieren](https://github.com/OpenHistoricalDataMap/OHDM/wiki/Einrichtung:-GeoServer#tomcat-performance-optimieren))**
+
+Da alle Layer gleichzeitig gerendert werden sollen, müssen sie noch zusammengefasst werden. Dazu im Menü **Layer Groups > Add new layer group** auswählen. Dort folgendermaßen Konfigurieren:
+
+Name: Hier einen Namen für die Layergruppe eingeben. Z.B. 'OHDM'.
+Workspace: OHDM
+Coordinate Reference System: EPSG:3857
+
+Nun werden die Layer hinzugefügt. Die Absteigende Reihenfolge legt fest, in welcher Reihenfolge die Layer gerendert werden. Die Reihenfolge sollte wie folgt aussehen:
+
+* OHDM_Multipolygons
+* OHDM_Multilinestrings
+* OHDM_Multipoints
+
+Nun auf den oben befindlichen **Generate Bounds** Button klicken und anschließend speichern.
+
+
+
