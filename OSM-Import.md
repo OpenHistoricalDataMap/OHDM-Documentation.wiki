@@ -168,7 +168,12 @@ dreimal durch das OSM-File, um Nodes, Ways und Relations zu parsen - in der Reih
 </tr>
 </table>
 
-Nach dem Parser Durchlauf: Für alle Einträge in _Nodes_ mit _valid == false_: Objekt-Geometrie Relation beenden. Eintrag aus der ImportDB löschen.
+Nach dem Parser Durchlauf: Für alle Einträge in _Nodes_ mit _valid == false_ gilt: Sie sind wurden _gelöscht_. 
+<table>
+<tr>
+<td>_gelöscht_</td><td>Objekt-Geometrie Relation in OHDM-DB beenden. Eintrag aus der ImportDB löschen.</td>
+</tr>
+</table>
 
 3. Parsen nach Ways - Verfahren analog zu Nodes.
 4. Parsen nach Relation - Verfahren analog zu Nodes.
