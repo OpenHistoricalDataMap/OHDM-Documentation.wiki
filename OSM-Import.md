@@ -38,6 +38,9 @@ Wir setzen eine Datenbank auf, im folgenden OSM-ImportDB mit folgenden Tabelle:
 <tr>
 <td>OHDM-Object</td><td>Fremdschlüssel</td><td>Verweis auf OHDM Objekte, dass wegen des Imports in OHDM angelegt wurde (kann leer sein).</td>
 </tr>
+<tr>
+<td>found</td><td>boolean</td><td>Wird beim Update benötigt, um zu prüfen, ob ein Element in OSM seit dem letztem Update gelöscht wurde</td>
+</tr>
 </table>
 
 **Ways**
@@ -64,6 +67,9 @@ Wir setzen eine Datenbank auf, im folgenden OSM-ImportDB mit folgenden Tabelle:
 <tr>
 <td>OHDM-Object</td><td>Fremdschlüssel</td><td>Verweis auf OHDM Objekte, dass wegen des Imports in OHDM angelegt wurde (kann leer sein).</td>
 </tr>
+<tr>
+<td>found</td><td>boolean</td><td>Wird beim Update benötigt, um zu prüfen, ob ein Element in OSM seit dem letztem Update gelöscht wurde</td>
+</tr>
 </table>
 
 **Relations**
@@ -84,6 +90,9 @@ Wir setzen eine Datenbank auf, im folgenden OSM-ImportDB mit folgenden Tabelle:
 </tr>
 <tr>
 <td>OHDM-Object</td><td>Fremdschlüssel</td><td>Verweis auf OHDM Objekte, dass wegen des Imports in OHDM angelegt wurde (kann leer sein).</td>
+</tr>
+<tr>
+<td>found</td><td>boolean</td><td>Wird beim Update benötigt, um zu prüfen, ob ein Element in OSM seit dem letztem Update gelöscht wurde</td>
 </tr>
 </table>
 
@@ -143,5 +152,12 @@ Aktionen, die sich daraus ergeben sind offensichtlich:
 
 Der Update-Algorithmus wird wie folgt arbeiten:
 
-1. Node 
+1. Found-Spalte in alle Import-DB Spalten auf false setzen. Dann läuft der Parser
+dreimal durch das OSM-File, um Nodes, Ways und Relations zu parsen - in der Reihenfolge.
+
+2. Node aus OSM - File in ImportDB suchen per OSM-ID. Wenn gefunden: Werte geändert? Gleiche Werte, dann ist die Node _unverändert_. Wenn Wert geändert, dann ist die Node _geändert_. Wenn Node nicht gefunden, dann ist die Node _neu_. 
+Verhalten bei _unverändert_: found auf true setzen. 
+Verhalten bei _geändert_: Hat die Node Tags? Wenn ja: OHDM-Objekt finden. Objekt-Zeit-Geometrie auf beenden. Neue Geometrie anlegen und mit dem OHDM-Objekt verbinden. Analog mit den Tags verfahren.
+Verhalten bei _neu_: Wie beim initialen Import, s.o.
+
 
