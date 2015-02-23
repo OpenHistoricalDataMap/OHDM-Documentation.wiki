@@ -123,7 +123,12 @@ Sie können
 * verändert worden sein oder
 * gelöscht worden
 
-
+Aktionen, die sich daraus ergeben sind offensichtlich:
+<table>
+<tr>
+<td>unverändert</td><td>Dauer wird erhöht, d.h. das Gültigkeitsdatum Zuordnung von Geometrie zum geografischen OHDM-Objekt wird verlängert.</td>
+</tr>
+</table>
 
 
 
