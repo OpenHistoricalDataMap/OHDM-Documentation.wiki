@@ -39,7 +39,7 @@ Wir setzen eine Datenbank auf, im folgenden OSM-ImportDB mit folgenden Tabelle:
 <td>OHDM-Object</td><td>Fremdschlüssel</td><td>Verweis auf OHDM Objekte, dass wegen des Imports in OHDM angelegt wurde (kann leer sein).</td>
 </tr>
 <tr>
-<td>found</td><td>boolean</td><td>Wird beim Update benötigt, um zu prüfen, ob ein Element in OSM seit dem letztem Update gelöscht wurde</td>
+<td>valid</td><td>boolean</td><td>Wird beim Update benötigt, um zu prüfen, ob ein Element in OSM seit dem letztem Update gelöscht wurde</td>
 </tr>
 </table>
 
@@ -68,7 +68,7 @@ Wir setzen eine Datenbank auf, im folgenden OSM-ImportDB mit folgenden Tabelle:
 <td>OHDM-Object</td><td>Fremdschlüssel</td><td>Verweis auf OHDM Objekte, dass wegen des Imports in OHDM angelegt wurde (kann leer sein).</td>
 </tr>
 <tr>
-<td>found</td><td>boolean</td><td>Wird beim Update benötigt, um zu prüfen, ob ein Element in OSM seit dem letztem Update gelöscht wurde</td>
+<td>valid</td><td>boolean</td><td>Wird beim Update benötigt, um zu prüfen, ob ein Element in OSM seit dem letztem Update gelöscht wurde</td>
 </tr>
 </table>
 
@@ -92,7 +92,7 @@ Wir setzen eine Datenbank auf, im folgenden OSM-ImportDB mit folgenden Tabelle:
 <td>OHDM-Object</td><td>Fremdschlüssel</td><td>Verweis auf OHDM Objekte, dass wegen des Imports in OHDM angelegt wurde (kann leer sein).</td>
 </tr>
 <tr>
-<td>found</td><td>boolean</td><td>Wird beim Update benötigt, um zu prüfen, ob ein Element in OSM seit dem letztem Update gelöscht wurde</td>
+<td>valid</td><td>boolean</td><td>Wird beim Update benötigt, um zu prüfen, ob ein Element in OSM seit dem letztem Update gelöscht wurde</td>
 </tr>
 </table>
 
@@ -155,9 +155,14 @@ Der Update-Algorithmus wird wie folgt arbeiten:
 1. Found-Spalte in alle Import-DB Spalten auf false setzen. Dann läuft der Parser
 dreimal durch das OSM-File, um Nodes, Ways und Relations zu parsen - in der Reihenfolge.
 
-2. Node aus OSM - File in ImportDB suchen per OSM-ID. Wenn gefunden: Werte geändert? Gleiche Werte, dann ist die Node _unverändert_. Wenn Wert geändert, dann ist die Node _geändert_. Wenn Node nicht gefunden, dann ist die Node _neu_. 
-Verhalten bei _unverändert_: found auf true setzen. 
-Verhalten bei _geändert_: Hat die Node Tags? Wenn ja: OHDM-Objekt finden. Objekt-Zeit-Geometrie auf beenden. Neue Geometrie anlegen und mit dem OHDM-Objekt verbinden. Analog mit den Tags verfahren.
-Verhalten bei _neu_: Wie beim initialen Import, s.o.
+2. Node aus OSM - File in ImportDB suchen per OSM-ID. Wenn gefunden: Werte geändert? Gleiche Werte, dann ist die Node _unverändert_. Wenn Wert geändert, dann ist die Node _geändert_. Wenn Node nicht gefunden, dann ist die Node _neu_. Verhalten:
+<table>
+<tr>
+<td>_unverändert_</td><td>valid auf true setzen.</td>
+<td>_geändert_</td><td>at die Node Tags? Wenn ja: OHDM-Objekt finden. Objekt-Zeit-Geometrie auf beenden. Neue Geometrie anlegen und mit dem OHDM-Objekt verbinden. Analog mit den Tags verfahren. valid auf true setzen.</td>
+<td>_neu_</td><td>Wie beim initialen Import, s.o.</td>
+</tr>
 
+Nach dem Parser Durchlauf: Für alle Einträge in _Nodes_ mit _valid == false_: Objekt-Geometrie Relation beenden. Eintrag aus der ImportDB löschen.
+</table>
 
