@@ -9,11 +9,12 @@
 </ul>
 
 # Algorithmus
-## initialer Import
+## Initialer Import / Update
 Achtung: Das ist ein Skizze des Algorithmus - wir arbeiten dran...
 
 Wir setzen eine Datenbank auf, im folgenden OSM-ImportDB mit folgenden Tabelle:
 ### OSM Import DB Tabellen
+**Nodes**
 <table border="1">
 <tr>
 <th>Name</th>
@@ -21,6 +22,16 @@ Wir setzen eine Datenbank auf, im folgenden OSM-ImportDB mit folgenden Tabelle:
 <th>Bedeutung</th>
 </tr>
 <tr>
-<td>x</td><td>y</td><td>z</td>
+<td>ID</td><td>PRIMARY KEY</td><td>primary key</td>
 </tr>
+<tr>
+<td>Long</td><td></td><td>Longitude</td>
+</tr>
+<tr>
+<td>Lat</td><td></td><td>Latitude</td>
+</tr>
+<tr>
+<td>Tags</td><td>Referenz zu einer Tag-Tabelle oder hstore</td><td>enthält alle Tags, die im OSM-File gefunden werden.</td>
+</tr>
+
 </table>
