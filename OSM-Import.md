@@ -33,5 +33,13 @@ Wir setzen eine Datenbank auf, im folgenden OSM-ImportDB mit folgenden Tabelle:
 <tr>
 <td>Tags</td><td>Referenz zu einer Tag-Tabelle oder hstore</td><td>enthält alle Tags, die im OSM-File gefunden werden.</td>
 </tr>
+<tr>
+<td>OHDM-Geom-ID</td><td>Fremdschlüssel</td><td>ID der Geometrie, die in OHDM gespeichert wurde - kann leer sein.</td>
+<tr>
+<td>Long</td><td></td><td>Longitude</td>
+</tr>
+
+</tr>
+
 
 </table>
