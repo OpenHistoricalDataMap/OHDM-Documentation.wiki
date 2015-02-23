@@ -36,10 +36,9 @@ Wir setzen eine Datenbank auf, im folgenden OSM-ImportDB mit folgenden Tabelle:
 <tr>
 <td>OHDM-Geom-ID</td><td>Fremdschlüssel</td><td>ID der Geometrie, die in OHDM gespeichert wurde - kann leer sein.</td>
 <tr>
-<td>Long</td><td></td><td>Longitude</td>
+<td>OHDM-Geom-Type</td><td></td><td>Typ der Geometrie in OHDM (Point, Linestring, Polygone)</td>
 </tr>
-
+<tr>
+<td>OHDM-Object</td><td>Fremdschlüssel</td><td>Verweis auf OHDM Objekte, dass wegen des Imports in OHDM angelegt wurde.</td>
 </tr>
-
-
 </table>
