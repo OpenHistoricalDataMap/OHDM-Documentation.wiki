@@ -128,6 +128,17 @@ Aktionen, die sich daraus ergeben sind offensichtlich:
 <tr>
 <td>unverändert</td><td>Dauer wird erhöht, d.h. das Gültigkeitsdatum Zuordnung von Geometrie zum geografischen OHDM-Objekt wird verlängert.</td>
 </tr>
+<tr>
+<td>neu</td><td>Hier wird wie im initialen Import gearbeitet: Objekte und Geometrien werden neu angelegt.</td>
+</tr>
+<tr>
+<td>verändert</td><td>Die Gültigkeit der Geometrie zum Objekt wird beendet, d.h. das Endedatum wird festgelegt. Eine neue Geometrie wird angelegt und mit aktuellen Datum mit dem OHDM-Objekt verknüpft.</td>
+</tr>
+<tr>
+<td>gelöscht</td><td>Wie gelöscht - es wird aber keine neue Geometrie angelegt.</td>
+</tr>
+
+
 </table>
 
 
