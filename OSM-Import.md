@@ -89,7 +89,8 @@ Wir setzen eine Datenbank auf, im folgenden OSM-ImportDB mit folgenden Tabelle:
 
 **Initialer Import basierend auf OSM-File**
 
-***Parsen des OSM - File***
+**Parsen des OSM - File**
+1. 
 1. Alle Informationen einer Node werden in die Node-ImportDB übertragen.
 2. Alle Informationen eines Way werden in die Ways-ImportDB übertragen.
 3. Alle Informationen eines Relations werden in die Relations-ImportDB übertragen.
