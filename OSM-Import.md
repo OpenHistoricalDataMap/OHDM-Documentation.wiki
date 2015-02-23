@@ -88,10 +88,17 @@ Wir setzen eine Datenbank auf, im folgenden OSM-ImportDB mit folgenden Tabelle:
 </table>
 
 **Initialer Import basierend auf OSM-File**
-1. Parsen des OSM - File: 
+
+1. Parsen des OSM - File:
 a) Alle Informationen einer Node werden in die Node-ImportDB übertragen.
 b) Alle Informationen eines Way werden in die Ways-ImportDB übertragen.
 c) Alle Informationen eines Relations werden in die Relations-ImportDB übertragen.
 
-2. 
+2. Für alle Einträge in _Nodes_, die Tags enthalten: 
+a) Erzeuge ein Geografisches Objekt in OHDM
+b) Erzeuge eine Geometrie in OHDM.
+c) Erzeuge einen Eintrag in <Geometrie>-Zeit-Objekt-Tabelle mit aktuellem Datum und unendlichem Endedatum, die Objekt und Geometrie in Relation setzen.
+d) Speichere alle Tags in Tags-Tabelle und setze Objekt mit den Tags in Relation (via Tag-Zeit-Objekt-Tabelle)
+
+
 
