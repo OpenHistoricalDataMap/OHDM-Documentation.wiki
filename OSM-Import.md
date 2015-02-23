@@ -116,6 +116,8 @@ Damit ist der initiale Import beendet.
 - Es gibt einen _Update-Tag_ in OHDM. Wir definieren hiermit: Daten in OHDM können nur geändert werden, wenn sie *vor* dem letzten Update Tag entstanden. D.h.: angenommen ein Import fand statt am 1.6.2015.
 Danach kann man nur Daten ändern, die *vor* dem 1.6.2015 lagen. Es ist *nicht möglich* Daten einzubringen, die in der Gegenwart und Zukunft von OHDM liegen, das sind alle Zeiten nach dem letzten Import/Update.
 
+- Das impliziert für *OHDM 1.0: OHDM-Daten gelten nicht für die Zukunft. OHMD-Daten sind gültig frühstens bis zum letzten OSM-Import. Die Reichweite in die Vergangenheit ist unbeschränkt.*.
+
 - Mit Geometrien (Nodes, Ways, Relations) in OSM kann in Bezug auf OHDM folgendes geschehen sein:
 Sie können
 * unverändert geblieben sein,
@@ -141,9 +143,5 @@ Aktionen, die sich daraus ergeben sind offensichtlich:
 
 Der Update-Algorithmus wird wie folgt arbeiten:
 
-1. [TODO]
-
-
-
-
+1. Node 
 
