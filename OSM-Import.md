@@ -168,7 +168,7 @@ dreimal durch das OSM-File, um Nodes, Ways und Relations zu parsen - in der Reih
 </tr>
 </table>
 
-Nach dem Parser Durchlauf: Für alle Einträge in _Nodes_ mit _valid == false_ gilt: Sie sind wurden _gelöscht_. 
+Nach dem Parser Durchlauf: Für alle Einträge in _Nodes_ mit _valid == false_ gilt: Sie sind wurden _gelöscht_. Verfahren:
 <table>
 <tr>
 <td>_gelöscht_</td><td>Objekt-Geometrie Relation in OHDM-DB beenden. Eintrag aus der ImportDB löschen.</td>
