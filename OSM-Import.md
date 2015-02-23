@@ -86,3 +86,12 @@ Wir setzen eine Datenbank auf, im folgenden OSM-ImportDB mit folgenden Tabelle:
 <td>OHDM-Object</td><td>Fremdschlüssel</td><td>Verweis auf OHDM Objekte, dass wegen des Imports in OHDM angelegt wurde (kann leer sein).</td>
 </tr>
 </table>
+
+**Initialer Import basierend auf OSM-File**
+1. Parsen des OSM - File: 
+a) Alle Informationen einer Node werden in die Node-ImportDB übertragen.
+b) Alle Informationen eines Way werden in die Ways-ImportDB übertragen.
+c) Alle Informationen eines Relations werden in die Relations-ImportDB übertragen.
+
+2. 
+
