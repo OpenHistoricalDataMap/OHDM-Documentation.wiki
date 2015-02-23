@@ -152,7 +152,7 @@ Aktionen, die sich daraus ergeben sind offensichtlich:
 
 Der Update-Algorithmus wird wie folgt arbeiten:
 
-1. Found-Spalte in alle Import-DB Spalten auf false setzen. Dann läuft der Parser
+1. Valid-Spalte in alle Import-DB Tabelle auf _false_ setzen. Dann läuft der Parser
 dreimal durch das OSM-File, um Nodes, Ways und Relations zu parsen - in der Reihenfolge.
 
 2. Node aus OSM - File in ImportDB suchen per OSM-ID. Wenn gefunden: Werte geändert? Gleiche Werte, dann ist die Node _unverändert_. Wenn Wert geändert, dann ist die Node _geändert_. Wenn Node nicht gefunden, dann ist die Node _neu_. Verhalten:
