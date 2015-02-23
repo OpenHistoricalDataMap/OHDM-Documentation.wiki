@@ -161,12 +161,14 @@ dreimal durch das OSM-File, um Nodes, Ways und Relations zu parsen - in der Reih
 <td>_unverändert_</td><td>valid auf true setzen.</td>
 </tr>
 <tr>
-<td>_geändert_</td><td>at die Node Tags? Wenn ja: OHDM-Objekt finden. Objekt-Zeit-Geometrie auf beenden. Neue Geometrie anlegen und mit dem OHDM-Objekt verbinden. Analog mit den Tags verfahren. valid auf true setzen.</td>
+<td>_geändert_</td><td>Hat die Node Tags? Wenn ja: OHDM-Objekt finden. Objekt-Zeit-Geometrie auf beenden. Neue Geometrie anlegen und mit dem OHDM-Objekt verbinden. Analog mit den Tags verfahren. valid auf true setzen.</td>
 </tr>
 <tr>
 <td>_neu_</td><td>Wie beim initialen Import, s.o.</td>
 </tr>
-
-Nach dem Parser Durchlauf: Für alle Einträge in _Nodes_ mit _valid == false_: Objekt-Geometrie Relation beenden. Eintrag aus der ImportDB löschen.
 </table>
 
+Nach dem Parser Durchlauf: Für alle Einträge in _Nodes_ mit _valid == false_: Objekt-Geometrie Relation beenden. Eintrag aus der ImportDB löschen.
+
+3. Parsen nach Ways - Verfahren analog zu Nodes.
+4. Parsen nach Relation - Verfahren analog zu Nodes.
