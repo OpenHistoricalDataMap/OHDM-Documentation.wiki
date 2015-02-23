@@ -34,11 +34,34 @@ Wir setzen eine Datenbank auf, im folgenden OSM-ImportDB mit folgenden Tabelle:
 <td>Tags</td><td>Referenz zu einer Tag-Tabelle oder hstore</td><td>enthält alle Tags, die im OSM-File gefunden werden.</td>
 </tr>
 <tr>
-<td>OHDM-Geom-ID</td><td>Fremdschlüssel</td><td>ID der Geometrie, die in OHDM gespeichert wurde - kann leer sein.</td>
+<td>OHDM-Geom-ID</td><td>Fremdschlüssel</td><td>ID der Geometrie (kann nur ein Punkt sein), die in OHDM gespeichert wurde - kann leer sein.</td>
 <tr>
-<td>OHDM-Geom-Type</td><td></td><td>Typ der Geometrie in OHDM (Point, Linestring, Polygone)</td>
+<td>OHDM-Object</td><td>Fremdschlüssel</td><td>Verweis auf OHDM Objekte, dass wegen des Imports in OHDM angelegt wurde (kann leer sein).</td>
+</tr>
+</table>
+
+**Ways**
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Bedeutung</th>
 </tr>
 <tr>
-<td>OHDM-Object</td><td>Fremdschlüssel</td><td>Verweis auf OHDM Objekte, dass wegen des Imports in OHDM angelegt wurde.</td>
+<td>ID</td><td>PRIMARY KEY</td><td>primary key</td>
+</tr>
+<tr>
+<td>NodeIDs</td><td>hstore ?</td><td>Liste aller Node-ID aus OSM-File, die den Way beschreiben - als hstore beschreiben oder aber weitere Tabelle anlegen, die Zugehörigkeit Nodes zu Ways speichert.</td>
+</tr>
+<tr>
+<td>Tags</td><td>s.o.</td><td>s.o.</td>
+</tr>
+<tr>
+<td>OHDM-Geom-ID</td><td>Fremdschlüssel</td><td>ID der Geometrie, die in OHDM gespeichert wurde - kann leer sein.</td>
+<tr>
+<td>OHDM-Geom-Type</td><td></td><td>Typ der Geometrie in OHDM (Linestring, Polygone)</td>
+</tr>
+<tr>
+<td>OHDM-Object</td><td>Fremdschlüssel</td><td>Verweis auf OHDM Objekte, dass wegen des Imports in OHDM angelegt wurde (kann leer sein).</td>
 </tr>
 </table>
