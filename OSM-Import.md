@@ -7,3 +7,16 @@
 <a href="http://download.geofabrik.de/europe/germany.html">OSM-Files für Deutschland</a>
 </li>
 </ul>
+
+# Algorithmus
+## initialer Import
+Achtung: Das ist ein Skizze des Algorithmus - wir arbeiten dran...
+
+Wir setzen eine Datenbank auf, im folgenden OSM-ImportDB mit folgenden Tabelle:
+
+<table border="1">
+<th>Name</th>
+<th>Type</th>
+<th>Bedeutung</th>
+<tr>x</tr><tr>y</tr><tr>z</tr>
+</table>
