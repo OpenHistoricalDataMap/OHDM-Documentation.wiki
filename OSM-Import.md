@@ -89,10 +89,9 @@ Wir setzen eine Datenbank auf, im folgenden OSM-ImportDB mit folgenden Tabelle:
 
 **Initialer Import basierend auf OSM-File**
 
-**Parsen des OSM - File**
 1. Alle Informationen einer Node werden in die Node-ImportDB übertragen.
 2. Alle Informationen eines Way werden in die Ways-ImportDB übertragen.
-3. Alle Informationen eines Relations werden in die Relations-ImportDB übertragen.
+3. Alle Informationen eines Relations werden in die Relations-ImportDB übertragen. Damit ist das Parsen beendet.
 
 4. Für alle Einträge in _Nodes_, die Tags enthalten: 
 a) Erzeuge ein Geografisches Objekt in OHDM.
@@ -108,6 +107,13 @@ Schritte analog zu 4 a) - e)
 a) Erzeuge ein OHDM-Objekt.
 b) Setze neues OHDM Objekt in Relation zu den anderen OHDM-Objekten, die basierend auf den Nodes / Ways bereits erzeugt wurden.
 c) analog zu 4 d) - e)
+
+Damit ist der initiale Import beendet.
+
+**Update basierend auf OSM-File**
+Überlegungen auf den der folgende Algorithmus beruht:
+
+1. 
 
 
 
