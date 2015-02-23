@@ -137,9 +137,11 @@ Aktionen, die sich daraus ergeben sind offensichtlich:
 <tr>
 <td>gelöscht</td><td>Wie gelöscht - es wird aber keine neue Geometrie angelegt.</td>
 </tr>
-
-
 </table>
+
+Der Update-Algorithmus wird wie folgt arbeiten:
+
+1. [TODO]
 
 
 
