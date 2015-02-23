@@ -21,6 +21,6 @@ Wir setzen eine Datenbank auf, im folgenden OSM-ImportDB mit folgenden Tabelle:
 <th>Bedeutung</th>
 </tr>
 <tr>
-<td>x</th><th>y</th><th>z</th>
+<td>x</td><td>y</td><td>z</td>
 </tr>
 </table>
