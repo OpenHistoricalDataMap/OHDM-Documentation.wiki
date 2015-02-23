@@ -65,3 +65,24 @@ Wir setzen eine Datenbank auf, im folgenden OSM-ImportDB mit folgenden Tabelle:
 <td>OHDM-Object</td><td>Fremdschlüssel</td><td>Verweis auf OHDM Objekte, dass wegen des Imports in OHDM angelegt wurde (kann leer sein).</td>
 </tr>
 </table>
+
+**Relations**
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Bedeutung</th>
+</tr>
+<tr>
+<td>ID</td><td>PRIMARY KEY</td><td>primary key</td>
+</tr>
+<tr>
+<td>IDs</td><td>hstore ?</td><td>Liste aller Node- und Way-IDs aus OSM-File, die die Relation beschreiben - als hstore beschreiben oder aber weitere Tabelle anlegen, die Zugehörigkeit Nodes / Ways zur Relation speichert.</td>
+</tr>
+<tr>
+<td>Tags</td><td>s.o.</td><td>s.o.</td>
+</tr>
+<tr>
+<td>OHDM-Object</td><td>Fremdschlüssel</td><td>Verweis auf OHDM Objekte, dass wegen des Imports in OHDM angelegt wurde (kann leer sein).</td>
+</tr>
+</table>
