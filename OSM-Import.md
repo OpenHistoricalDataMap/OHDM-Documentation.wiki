@@ -113,7 +113,10 @@ Damit ist der initiale Import beendet.
 **Update basierend auf OSM-File**
 Überlegungen auf den der folgende Algorithmus beruht:
 
-1. 
+- Es gibt einen _Update-Tag_ in OHDM. Wir definieren hiermit: Daten in OHDM können nur geändert werden, wenn sie *vor* dem letzten Update Tag entstanden. D.h.: angenommen ein Import fand statt am 1.6.2015.
+Danach kann man nur Daten ändern, die *vor* dem 1.6.2015 lagen. Es ist *nicht möglich* Daten einzubringen, die in der Gegenwart und Zukunft von OHDM liegen, das sind alle Zeiten nach dem letzten Import/Update.
+
+
 
 
 
