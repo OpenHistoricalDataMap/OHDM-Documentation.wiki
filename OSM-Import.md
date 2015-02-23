@@ -146,11 +146,11 @@ Aktionen, die sich daraus ergeben sind offensichtlich:
 <td>verändert</td><td>Die Gültigkeit der Geometrie zum Objekt wird beendet, d.h. das Endedatum wird festgelegt. Eine neue Geometrie wird angelegt und mit aktuellen Datum mit dem OHDM-Objekt verknüpft.</td>
 </tr>
 <tr>
-<td>gelöscht</td><td>Wie gelöscht - es wird aber keine neue Geometrie angelegt.</td>
+<td>gelöscht</td><td>Wie _neu_ - es wird aber keine neue Geometrie angelegt.</td>
 </tr>
 </table>
 
-Der Update-Algorithmus wird wie folgt arbeiten:
+Der Update-Algorithmus wird (etwa) wie folgt arbeiten:
 
 1. Valid-Spalte in alle Import-DB Tabelle auf _false_ setzen. Dann läuft der Parser
 dreimal durch das OSM-File, um Nodes, Ways und Relations zu parsen - in der Reihenfolge.
@@ -158,20 +158,21 @@ dreimal durch das OSM-File, um Nodes, Ways und Relations zu parsen - in der Reih
 2. Node aus OSM - File in ImportDB suchen per OSM-ID. Wenn gefunden: Werte geändert? Gleiche Werte, dann ist die Node _unverändert_. Wenn Wert geändert, dann ist die Node _geändert_. Wenn Node nicht gefunden, dann ist die Node _neu_. Verhalten:
 <table>
 <tr>
-<td>_unverändert_</td><td>valid auf true setzen.</td>
+<td>unverändert</td><td>valid auf true setzen.</td>
 </tr>
 <tr>
-<td>_geändert_</td><td>Hat die Node Tags? Wenn ja: OHDM-Objekt finden. Objekt-Zeit-Geometrie auf beenden. Neue Geometrie anlegen und mit dem OHDM-Objekt verbinden. Analog mit den Tags verfahren. valid auf true setzen.</td>
+<td>geändert</td><td>Hat die Node Tags? Wenn ja: OHDM-Objekt finden. Objekt-Zeit-Geometrie auf beenden. Neue Geometrie anlegen und mit dem OHDM-Objekt verbinden. Analog mit den Tags verfahren. valid auf true setzen.</td>
 </tr>
 <tr>
-<td>_neu_</td><td>Wie beim initialen Import, s.o.</td>
+<td>neu</td><td>Wie beim initialen Import, s.o.</td>
 </tr>
 </table>
 
-Nach dem Parser Durchlauf: Für alle Einträge in _Nodes_ mit _valid == false_ gilt: Sie sind wurden _gelöscht_. Verfahren:
+Nach dem Parser Durchlauf: Für alle Einträge in _Nodes_ mit _valid == false_ gilt: Sie sind im
+Zustand _gelöscht_. Verfahren:
 <table>
 <tr>
-<td>_gelöscht_</td><td>Objekt-Geometrie Relation in OHDM-DB beenden. Eintrag aus der ImportDB löschen.</td>
+<td>gelöscht</td><td>Objekt-Geometrie Relation in OHDM-DB beenden. Eintrag aus der ImportDB löschen.</td>
 </tr>
 </table>
 
