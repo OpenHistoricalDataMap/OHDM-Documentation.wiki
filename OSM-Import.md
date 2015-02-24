@@ -164,7 +164,7 @@ dreimal durch das OSM-File, um Nodes, Ways und Relations zu parsen - in der Reih
 <td>geändert</td><td>Hat die Node Tags? Wenn ja: OHDM-Objekt finden. Objekt-Zeit-Geometrie auf beenden. Neue Geometrie anlegen und mit dem OHDM-Objekt verbinden. Analog mit den Tags verfahren. valid auf true setzen.</td>
 </tr>
 <tr>
-<td>neu</td><td>Wie beim initialen Import, s.o.</td>
+<td>neu</td><td>Wie beim initialen Import, s.o. valid auf true setzen.</td>
 </tr>
 </table>
 
