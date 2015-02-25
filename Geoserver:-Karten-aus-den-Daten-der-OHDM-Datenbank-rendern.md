@@ -138,7 +138,7 @@ Da alle Layer gleichzeitig gerendert werden sollen, müssen sie noch zusammengef
 
 Name: Hier einen Namen für die Layergruppe eingeben. Z.B. 'OHDM'.
 Workspace: OHDM
-Coordinate Reference System: EPSG:3857
+Coordinate Reference System: EPSG:4326
 
 Nun werden die Layer hinzugefügt. Die Absteigende Reihenfolge legt fest, in welcher Reihenfolge die Layer gerendert werden. Die Reihenfolge sollte wie folgt aussehen:
 
