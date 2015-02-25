@@ -93,7 +93,7 @@ Folgende Daten eintragen:
 Bei **declared SRS**: EPSG:3857
 
 
-**Hinweis: OpenStreetMap verwendet die EPSG:3857 Projektion. Daher sollte sie hier ebenfalls verwendet werden, damit sich die gerenderten Karten besser vergleichen lassen. 
+**Hinweis: Die Datenbasis basiert auf OpenStreetMap. Diese sind in der Datenbank als EPSG:4326 abgelegt, welches dem GPS-System entspricht. Daher muss sie hier ebenfalls EPSG:4326 verwendet werden, damit die bounding boxen stimmen. Für die Darstellung der Karte wird bei OpenStreetMap EPSG:3857 (Mercator) verwendet.
 
 Bei Bounding Boxes jeweils auf **Compute from data** und **Compute from native bounds** klicken.
 
