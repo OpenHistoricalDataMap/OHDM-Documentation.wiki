@@ -90,7 +90,7 @@ OHDM_Multipoints
 
 Folgende Daten eintragen:
 
-Bei **declared SRS**: EPSG:3857
+Bei **declared SRS**: EPSG:4326
 
 
 **Hinweis: Die Datenbasis basiert auf OpenStreetMap. Diese sind in der Datenbank als EPSG:4326 abgelegt, welches dem GPS-System entspricht. Daher muss sie hier ebenfalls EPSG:4326 verwendet werden, damit die bounding boxen stimmen. Für die Darstellung der Karte wird bei OpenStreetMap EPSG:3857 (Mercator) verwendet.
