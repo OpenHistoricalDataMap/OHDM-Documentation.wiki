@@ -25,20 +25,32 @@ Im folgenden werden die Tabellen beschrieben, die dieses Prinzip in der OHDM-DB 
 ## Tabellestruktur OHDM
 
 ### geographic_objects
+Diese Tabelle beinhaltet die geografischen Objekte von OHDM.
 
-CREATE TABLE public.geographic_objects
-(
-  id_geographic_objects bigint NOT NULL DEFAULT nextval('geographic_objects_id_geographic_objects_seq'::regclass),
-  id_external_sources bigint NOT NULL,
-  id_source bigint NOT NULL,
-  "timestamp" timestamp without time zone NOT NULL DEFAULT now(),
-  attributes hstore NOT NULL DEFAULT ''::hstore,
-  CONSTRAINT geographic_objects_pk PRIMARY KEY (id_geographic_objects),
-  CONSTRAINT geographic_objects_external_sources FOREIGN KEY (id_external_sources)
-      REFERENCES public.external_sources (id_external_sources) MATCH SIMPLE
-      ON UPDATE NO ACTION ON DELETE NO ACTION
-)
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Bedeutung</th>
+</tr>
+<tr>
+<td>id_geographic_objects</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
+<td>id_external_sources</td><td>bigint</td><td>Verweis auf einen Import -_ wird entfernt_</td>
+</tr>
+<tr>
+<td>id_source</td><td>bigint</td><td>Verweis auf einen Import -_ wird entfernt_</td>
+</tr>
+<tr>
+<td>timestamp</td><td>timestamp</td><td>Zeitpunkt des Anlegens dieses Eintrags</td>
+</tr>
+<tr>
+<td>attributes</td><td>hstore</td><td>zeitlich unveränderliche Attribute des Geoobjektes</td>
+</tr>
+</table>
 
+Missing: Referenz auf Erzeuger des Eintrags.
 
 **Arbeitsbereich...**
 CREATE TABLE public.geographic_blob
