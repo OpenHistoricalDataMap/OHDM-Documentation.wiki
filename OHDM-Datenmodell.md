@@ -198,72 +198,110 @@ beschrieben werden. Sie ist aber auch Teil der gesamten Verwaltung von Berlin. L
 
 Fehlt: Offset für die Zeiten - date ist nicht ausreichend für unsere Zwecke
 
-**Arbeitsbereich...**
+### geographic_objects_relations: unklar - gesamte Tabelle kann entfallen
 
-CREATE TABLE public.geographic_objects_relations
-(
-  id_geographic_objects_relations bigint NOT NULL DEFAULT nextval('geographic_objects_relations_id_geographic_objects_relation_seq'::regclass),
-  id_geometrycollection_geom bigint NOT NULL,
-  id_geographic_objects bigint NOT NULL,
-  CONSTRAINT geographic_objects_relations_pk PRIMARY KEY (id_geographic_objects_relations),
-  CONSTRAINT geometry_objects_relations_cstr FOREIGN KEY (id_geographic_objects)
-      REFERENCES public.geographic_objects (id_geographic_objects) MATCH SIMPLE
-      ON UPDATE NO ACTION ON DELETE NO ACTION,
-  CONSTRAINT geometrycollection_geom_relations_cstr FOREIGN KEY (id_geometrycollection_geom)
-      REFERENCES public.geometrycollection_geom (id_geometrycollection_geom) MATCH SIMPLE
-      ON UPDATE NO ACTION ON DELETE NO ACTION
-)
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Bedeutung</th>
+</tr>
+<tr>
+<td>id_geographic_objects_relations</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
+<td>id_geometrycollection_geom</td><td>bigint</td><td>Fremdschlüssel Point-Tabelle</td>
+</tr>
+<tr>
+<td>id_geographic_objects</td><td>bigint</td><td>Fremdschlüssel in Polygone-Tabelle</td>
+</tr>
+</table>
 
-CREATE TABLE public.geometrycollection_geom
-(
-  id_geometrycollection_geom bigint NOT NULL DEFAULT nextval('geometrycollection_geom_id_geometrycollection_geom_seq'::regclass),
-  geometrycollection_geom geometry,
-  changed_timestamp timestamp without time zone DEFAULT timezone('utc'::text, now()),
-  CONSTRAINT geometrycollection_geom_pk PRIMARY KEY (id_geometrycollection_geom),
-  CONSTRAINT enforce_dims_geometrycollection_geom CHECK (st_ndims(geometrycollection_geom) = 3),
-  CONSTRAINT enforce_geotype_geometrycollection_geom CHECK (geometrytype(geometrycollection_geom) = 'GEOMETRYCOLLECTION'::text OR geometrycollection_geom IS NULL),
-  CONSTRAINT enforce_srid_geometrycollection_geom CHECK (st_srid(geometrycollection_geom) = 4326)
-)
+### geometrycollection_geom
 
-CREATE TABLE public.multilinestring_geom
-(
-  id_multilinestring_geom bigint NOT NULL DEFAULT nextval('multilinestring_geom_id_multilinestring_geom_seq'::regclass),
-  multilinestring_geom geometry,
-  changed_timestamp timestamp without time zone DEFAULT timezone('utc'::text, now()),
-  CONSTRAINT multilinestring_geom_pk PRIMARY KEY (id_multilinestring_geom),
-  CONSTRAINT enforce_dims_multilinestring_geom CHECK (st_ndims(multilinestring_geom) = 3),
-  CONSTRAINT enforce_geotype_multilinestring_geom CHECK (geometrytype(multilinestring_geom) = 'MULTILINESTRING'::text OR multilinestring_geom IS NULL),
-  CONSTRAINT enforce_srid_multilinestring_geom CHECK (st_srid(multilinestring_geom) = 4326)
-)
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Bedeutung</th>
+</tr>
+<tr>
+<td>id_geometrycollection_geom</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
+<td>geometrycollection_geom</td><td>bigint</td><td>Geometriecollection</td>
+</tr>
+<tr>
+<td>changed_timestamp</td><td>timestamp</td><td>Letzte Änderung</td>
+</tr>
+</table>
 
-CREATE TABLE public.multilinestring_points
-(
-  id_multilinestring_points bigint NOT NULL DEFAULT nextval('multilinestring_points_id_multilinestring_points_seq'::regclass),
-  id_multilinestring_geom bigint NOT NULL,
-  id_geographic_objects bigint NOT NULL,
-  sequence_id integer NOT NULL,
-  multi_sequence_id integer NOT NULL,
-  CONSTRAINT multilinestring_points_pk PRIMARY KEY (id_multilinestring_points),
-  CONSTRAINT multilinestring_geom_points_cstr FOREIGN KEY (id_multilinestring_geom)
-      REFERENCES public.multilinestring_geom (id_multilinestring_geom) MATCH SIMPLE
-      ON UPDATE NO ACTION ON DELETE NO ACTION,
-  CONSTRAINT multilinestring_points_cstr FOREIGN KEY (id_geographic_objects)
-      REFERENCES public.geographic_objects (id_geographic_objects) MATCH SIMPLE
-      ON UPDATE NO ACTION ON DELETE NO ACTION
-)
+### multilinestring_geom
 
-CREATE TABLE public.multipoint_geom
-(
-  id_multipoint_geom bigint NOT NULL DEFAULT nextval('multipoint_geom_id_multipoint_geom_seq'::regclass),
-  multipoint_geom geometry,
-  changed_timestamp timestamp without time zone DEFAULT timezone('utc'::text, now()),
-  CONSTRAINT multipoint_geom_pk PRIMARY KEY (id_multipoint_geom),
-  CONSTRAINT enforce_dims_multipoint_geom CHECK (st_ndims(multipoint_geom) = 3),
-  CONSTRAINT enforce_geotype_multipoint_geom CHECK (geometrytype(multipoint_geom) = 'MULTIPOINT'::text OR multipoint_geom IS NULL),
-  CONSTRAINT enforce_srid_multipoint_geom CHECK (st_srid(multipoint_geom) = 4326)
-)
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Bedeutung</th>
+</tr>
+<tr>
+<td>id_multilinestring_geom</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
+<td>multilinestring_geom</td><td>geometry</td><td>Multilinestring</td>
+</tr>
+<tr>
+<td>changed_timestamp</td><td>timestamp</td><td>Letzte Änderung</td>
+</tr>
+</table>
 
-CREATE TABLE public.multipoint_points
+### multilinestring_points: Tabelle ist unklar - entfernen?
+
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Bedeutung</th>
+</tr>
+<tr>
+<td>id_multilinestring_points</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
+<td>id_multilinestring_geom</td><td>geometry</td><td>Multilinestring</td>
+</tr>
+<tr>
+<td>id_geographic_objects</td><td>geometry</td><td>unklar</td>
+</tr>
+<tr>
+<td>sequence_id integer</td><td>geometry</td><td>unklar</td>
+</tr>
+<tr>
+<td>multi_sequence_id integer</td><td>timestamp</td><td>unklar</td>
+</tr>
+</table>
+
+### multipoint_geom
+
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Bedeutung</th>
+</tr>
+<tr>
+<td>id_multipoint_geom</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
+<td>multipoint_geom</td><td>geometry</td><td>Multipoint</td>
+</tr>
+<tr>
+<td>changed_timestamp</td><td>timestamp</td><td>Letzte Änderung</td>
+</tr>
+</table>
+
+### multipoint_points: Tabelle unklar - entfernen?
+
+CREATE TABLE public.
 (
   id_multipoint_points bigint NOT NULL DEFAULT nextval('multipoint_points_id_multipoint_points_seq'::regclass),
   id_multipoint_geom bigint NOT NULL,
@@ -278,18 +316,28 @@ CREATE TABLE public.multipoint_points
       ON UPDATE NO ACTION ON DELETE NO ACTION
 )
 
-CREATE TABLE public.multipolygon_geom
-(
-  id_multipolygon_geom bigint NOT NULL DEFAULT nextval('multipolygon_geom_id_multipolygon_geom_seq'::regclass),
-  multipolygon_geom geometry,
-  changed_timestamp timestamp without time zone DEFAULT timezone('utc'::text, now()),
-  CONSTRAINT multipolygon_geom_pk PRIMARY KEY (id_multipolygon_geom),
-  CONSTRAINT enforce_dims_multipolygon_geom CHECK (st_ndims(multipolygon_geom) = 3),
-  CONSTRAINT enforce_geotype_multipolygon_geom CHECK (geometrytype(multipolygon_geom) = 'MULTIPOLYGON'::text OR multipolygon_geom IS NULL),
-  CONSTRAINT enforce_srid_multipolygon_geom CHECK (st_srid(multipolygon_geom) = 4326)
-)
+### multipolygon_geom
 
-CREATE TABLE public.multipolygon_points
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Bedeutung</th>
+</tr>
+<tr>
+<td>id_multipolygon_geom</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
+<td>multipolygon_geom</td><td>geometry</td><td>Multipolygone</td>
+</tr>
+<tr>
+<td>changed_timestamp</td><td>timestamp</td><td>Letzte Änderung</td>
+</tr>
+</table>
+
+### multipolygon_points: Tabelle unklar - entfernen?
+
+CREATE TABLE public.
 (
   id_multipolygon_points bigint NOT NULL DEFAULT nextval('multipolygon_points_id_multipolygon_points_seq'::regclass),
   id_multipolygon_geom bigint NOT NULL,
