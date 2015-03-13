@@ -127,35 +127,78 @@ Blobs dienen der zeitlichen Zuordnung von Daten zu einem
 </tr>
 </table>
 
-**Arbeitsbereich...**
-CREATE TABLE public.geographic_geom_dates
-(
-  id_geographic_geom_dates bigint NOT NULL DEFAULT nextval('geographic_geom_dates_id_geographic_geom_dates_seq'::regclass),
-  id_multipoint_geom bigint NOT NULL DEFAULT 0,
-  id_multilinestring_geom bigint NOT NULL DEFAULT 0,
-  id_multipolygon_geom bigint NOT NULL DEFAULT 0,
-  id_geometrycollection_geom bigint NOT NULL DEFAULT 0,
-  id_geographic_objects bigint NOT NULL,
-  valid_since date NOT NULL DEFAULT '0001-01-01'::date,
-  valid_until date NOT NULL DEFAULT '3000-01-01'::date,
-  CONSTRAINT geographic_geom_dates_pk PRIMARY KEY (id_geographic_geom_dates),
-  CONSTRAINT geometry_geom_dates_cstr FOREIGN KEY (id_geographic_objects)
-      REFERENCES public.geographic_objects (id_geographic_objects) MATCH SIMPLE
-      ON UPDATE NO ACTION ON DELETE NO ACTION,
-  CONSTRAINT geometrycollection_geom_cstr FOREIGN KEY (id_geometrycollection_geom)
-      REFERENCES public.geometrycollection_geom (id_geometrycollection_geom) MATCH SIMPLE
-      ON UPDATE NO ACTION ON DELETE NO ACTION,
-  CONSTRAINT multilinestring_geom_cstr FOREIGN KEY (id_multilinestring_geom)
-      REFERENCES public.multilinestring_geom (id_multilinestring_geom) MATCH SIMPLE
-      ON UPDATE NO ACTION ON DELETE NO ACTION,
-  CONSTRAINT multipoint_geom_cstr FOREIGN KEY (id_multipoint_geom)
-      REFERENCES public.multipoint_geom (id_multipoint_geom) MATCH SIMPLE
-      ON UPDATE NO ACTION ON DELETE NO ACTION,
-  CONSTRAINT multipolygon_geom_cstr FOREIGN KEY (id_multipolygon_geom)
-      REFERENCES public.multipolygon_geom (id_multipolygon_geom) MATCH SIMPLE
-      ON UPDATE NO ACTION ON DELETE NO ACTION
-)
+**geographic_blob_dates**
 
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Bedeutung</th>
+</tr>
+<tr>
+<td>id_geographic_blob_dates</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
+<td>id_geographic_blob</td><td>bigint</td><td>Fremdschlüssel in Blob-Tabelle</td>
+</tr>
+<tr>
+<td>id_geographic_objects</td><td>bigint</td><td>Fremdschlüssel in Geografic Object Tabelle</td>
+</tr>
+<tr>
+<td>valid_since</td><td>date</td><td>gültig von</td>
+</tr>
+<tr>
+<td>valid_until</td><td>date</td><td>gültig bis</td>
+</tr>
+</table>
+
+Fehlt: Offset für die Zeiten - date ist nicht ausreichend für unsere Zwecke
+
+### public.geographic_geom_dates
+Es gibt eine Reihe von Geometrie-Typen, die in unterschiedlichen Tabelle gespeichert werden. Diese
+Tabelle stellt die zeitliche Beziehung zwischen geografischen Objekte und Geometrien dar. Diese Tabelle
+kann in zwei Richtungen ausgewertet werden. Anhand der Tabelle können Geometrien ermittelt werden, die
+ein geografischen Objekt zu einer bestimmten Zeit ausmachen, z.B.: Zeige die Gebäude (Geometrien) der HTW Berlin im Jahr 2010 an.
+
+Umgekehrt kann man aber ermittelt, welches Objekt zu einer Geometrie zu einer bestimmten Zeit gehört, 
+z.B.: Was war in diesem Gebäude (Geometrie) im Jahr 2010?
+
+Die Tabelle erlaubt aber auch die Zuordnung geografischer Objekte zueinander. Das eignet sich für
+Untereinheiten gut. Sie Senatsverwaltung für Wissenschaft etc. in Berlin kann als geografisches Objekt
+beschrieben werden. Sie ist aber auch Teil der gesamten Verwaltung von Berlin. Letztere kann damit als Geoobjekt beschrieben werden, das aus vielen Geoobjekten besteht.
+
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Bedeutung</th>
+</tr>
+<tr>
+<td>id_geographic_geom_dates</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
+<td>id_multipoint_geom bigint</td><td>bigint</td><td>Fremdschlüssel Point-Tabelle</td>
+</tr>
+<tr>
+<td>id_multipolygon_geom</td><td>bigint</td><td>Fremdschlüssel in Polygone-Tabelle</td>
+</tr>
+<tr>
+<td>id_geometrycollection_geom</td><td>bigint</td><td>Fremdschlüssel in Geometry-Collection-Tabelle</td>
+</tr>
+<tr>
+<td>id_geographic_objects</td><td>bigint</td><td>Fremdschlüssel in Geografic Object Tabelle</td>
+</tr>
+<tr>
+<td>valid_since</td><td>date</td><td>gültig von</td>
+</tr>
+<tr>
+<td>valid_until</td><td>date</td><td>gültig bis</td>
+</tr>
+</table>
+
+Fehlt: Offset für die Zeiten - date ist nicht ausreichend für unsere Zwecke
+
+**Arbeitsbereich...**
 
 CREATE TABLE public.geographic_objects_relations
 (
