@@ -1,3 +1,219 @@
 ![OHDM Datenbankmodell](http://i.imgur.com/6oRrlbw.png)
 
-[TODO]
+**Arbeitsbereich...**
+CREATE TABLE public.geographic_blob
+(
+  id_geographic_blob bigint NOT NULL DEFAULT nextval('geographic_blob_id_geographic_blob_seq'::regclass),
+  key character varying(256) NOT NULL,
+  value bytea NOT NULL,
+  attributes hstore NOT NULL DEFAULT ''::hstore,
+
+CREATE TABLE public.geographic_blob_dates
+(
+  id_geographic_blob_dates bigint NOT NULL DEFAULT nextval('geographic_blob_dates_id_geographic_blob_dates_seq'::regclass),
+  id_geographic_blob bigint NOT NULL,
+  id_geographic_objects bigint NOT NULL,
+  valid_since date NOT NULL DEFAULT '0001-01-01'::date,
+  valid_until date NOT NULL DEFAULT '3000-01-01'::date,
+  CONSTRAINT geographic_blob_dates_pk PRIMARY KEY (id_geographic_blob_dates),
+  CONSTRAINT blob_dates_cstr FOREIGN KEY (id_geographic_objects)
+      REFERENCES public.geographic_objects (id_geographic_objects) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION,
+  CONSTRAINT geometry_blob_cstr FOREIGN KEY (id_geographic_blob)
+      REFERENCES public.geographic_blob (id_geographic_blob) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION
+)
+
+CREATE TABLE public.geographic_geom_dates
+(
+  id_geographic_geom_dates bigint NOT NULL DEFAULT nextval('geographic_geom_dates_id_geographic_geom_dates_seq'::regclass),
+  id_multipoint_geom bigint NOT NULL DEFAULT 0,
+  id_multilinestring_geom bigint NOT NULL DEFAULT 0,
+  id_multipolygon_geom bigint NOT NULL DEFAULT 0,
+  id_geometrycollection_geom bigint NOT NULL DEFAULT 0,
+  id_geographic_objects bigint NOT NULL,
+  valid_since date NOT NULL DEFAULT '0001-01-01'::date,
+  valid_until date NOT NULL DEFAULT '3000-01-01'::date,
+  CONSTRAINT geographic_geom_dates_pk PRIMARY KEY (id_geographic_geom_dates),
+  CONSTRAINT geometry_geom_dates_cstr FOREIGN KEY (id_geographic_objects)
+      REFERENCES public.geographic_objects (id_geographic_objects) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION,
+  CONSTRAINT geometrycollection_geom_cstr FOREIGN KEY (id_geometrycollection_geom)
+      REFERENCES public.geometrycollection_geom (id_geometrycollection_geom) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION,
+  CONSTRAINT multilinestring_geom_cstr FOREIGN KEY (id_multilinestring_geom)
+      REFERENCES public.multilinestring_geom (id_multilinestring_geom) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION,
+  CONSTRAINT multipoint_geom_cstr FOREIGN KEY (id_multipoint_geom)
+      REFERENCES public.multipoint_geom (id_multipoint_geom) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION,
+  CONSTRAINT multipolygon_geom_cstr FOREIGN KEY (id_multipolygon_geom)
+      REFERENCES public.multipolygon_geom (id_multipolygon_geom) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION
+)
+
+CREATE TABLE public.geographic_objects
+(
+  id_geographic_objects bigint NOT NULL DEFAULT nextval('geographic_objects_id_geographic_objects_seq'::regclass),
+  id_external_sources bigint NOT NULL,
+  id_source bigint NOT NULL,
+  "timestamp" timestamp without time zone NOT NULL DEFAULT now(),
+  attributes hstore NOT NULL DEFAULT ''::hstore,
+  CONSTRAINT geographic_objects_pk PRIMARY KEY (id_geographic_objects),
+  CONSTRAINT geographic_objects_external_sources FOREIGN KEY (id_external_sources)
+      REFERENCES public.external_sources (id_external_sources) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION
+)
+
+CREATE TABLE public.geographic_objects_relations
+(
+  id_geographic_objects_relations bigint NOT NULL DEFAULT nextval('geographic_objects_relations_id_geographic_objects_relation_seq'::regclass),
+  id_geometrycollection_geom bigint NOT NULL,
+  id_geographic_objects bigint NOT NULL,
+  CONSTRAINT geographic_objects_relations_pk PRIMARY KEY (id_geographic_objects_relations),
+  CONSTRAINT geometry_objects_relations_cstr FOREIGN KEY (id_geographic_objects)
+      REFERENCES public.geographic_objects (id_geographic_objects) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION,
+  CONSTRAINT geometrycollection_geom_relations_cstr FOREIGN KEY (id_geometrycollection_geom)
+      REFERENCES public.geometrycollection_geom (id_geometrycollection_geom) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION
+)
+
+CREATE TABLE public.geographic_tag
+(
+  id_geographic_tag bigint NOT NULL DEFAULT nextval('geographic_tag_id_geographic_tag_seq'::regclass),
+  key character varying(256) NOT NULL,
+  value text NOT NULL,
+  id_geographic_objects bigint NOT NULL DEFAULT 0,
+  CONSTRAINT geographic_tag_pk PRIMARY KEY (id_geographic_tag)
+)
+
+CREATE TABLE public.geographic_tag_dates
+(
+  id_geographic_tag_dates bigint NOT NULL DEFAULT nextval('geographic_tag_dates_id_geographic_tag_dates_seq'::regclass),
+  id_geographic_tag bigint NOT NULL,
+  id_geographic_objects bigint NOT NULL,
+  valid_since date NOT NULL DEFAULT '0001-01-01'::date,
+  valid_until date NOT NULL DEFAULT '3000-01-01'::date,
+  CONSTRAINT geographic_tag_dates_pk PRIMARY KEY (id_geographic_tag_dates),
+  CONSTRAINT geometry_tag_cstr FOREIGN KEY (id_geographic_tag)
+      REFERENCES public.geographic_tag (id_geographic_tag) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION,
+  CONSTRAINT tag_dates_cstr FOREIGN KEY (id_geographic_objects)
+      REFERENCES public.geographic_objects (id_geographic_objects) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION
+)
+
+CREATE TABLE public.geometrycollection_geom
+(
+  id_geometrycollection_geom bigint NOT NULL DEFAULT nextval('geometrycollection_geom_id_geometrycollection_geom_seq'::regclass),
+  geometrycollection_geom geometry,
+  changed_timestamp timestamp without time zone DEFAULT timezone('utc'::text, now()),
+  CONSTRAINT geometrycollection_geom_pk PRIMARY KEY (id_geometrycollection_geom),
+  CONSTRAINT enforce_dims_geometrycollection_geom CHECK (st_ndims(geometrycollection_geom) = 3),
+  CONSTRAINT enforce_geotype_geometrycollection_geom CHECK (geometrytype(geometrycollection_geom) = 'GEOMETRYCOLLECTION'::text OR geometrycollection_geom IS NULL),
+  CONSTRAINT enforce_srid_geometrycollection_geom CHECK (st_srid(geometrycollection_geom) = 4326)
+)
+
+CREATE TABLE public.multilinestring_geom
+(
+  id_multilinestring_geom bigint NOT NULL DEFAULT nextval('multilinestring_geom_id_multilinestring_geom_seq'::regclass),
+  multilinestring_geom geometry,
+  changed_timestamp timestamp without time zone DEFAULT timezone('utc'::text, now()),
+  CONSTRAINT multilinestring_geom_pk PRIMARY KEY (id_multilinestring_geom),
+  CONSTRAINT enforce_dims_multilinestring_geom CHECK (st_ndims(multilinestring_geom) = 3),
+  CONSTRAINT enforce_geotype_multilinestring_geom CHECK (geometrytype(multilinestring_geom) = 'MULTILINESTRING'::text OR multilinestring_geom IS NULL),
+  CONSTRAINT enforce_srid_multilinestring_geom CHECK (st_srid(multilinestring_geom) = 4326)
+)
+
+CREATE TABLE public.multilinestring_points
+(
+  id_multilinestring_points bigint NOT NULL DEFAULT nextval('multilinestring_points_id_multilinestring_points_seq'::regclass),
+  id_multilinestring_geom bigint NOT NULL,
+  id_geographic_objects bigint NOT NULL,
+  sequence_id integer NOT NULL,
+  multi_sequence_id integer NOT NULL,
+  CONSTRAINT multilinestring_points_pk PRIMARY KEY (id_multilinestring_points),
+  CONSTRAINT multilinestring_geom_points_cstr FOREIGN KEY (id_multilinestring_geom)
+      REFERENCES public.multilinestring_geom (id_multilinestring_geom) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION,
+  CONSTRAINT multilinestring_points_cstr FOREIGN KEY (id_geographic_objects)
+      REFERENCES public.geographic_objects (id_geographic_objects) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION
+)
+
+CREATE TABLE public.multipoint_geom
+(
+  id_multipoint_geom bigint NOT NULL DEFAULT nextval('multipoint_geom_id_multipoint_geom_seq'::regclass),
+  multipoint_geom geometry,
+  changed_timestamp timestamp without time zone DEFAULT timezone('utc'::text, now()),
+  CONSTRAINT multipoint_geom_pk PRIMARY KEY (id_multipoint_geom),
+  CONSTRAINT enforce_dims_multipoint_geom CHECK (st_ndims(multipoint_geom) = 3),
+  CONSTRAINT enforce_geotype_multipoint_geom CHECK (geometrytype(multipoint_geom) = 'MULTIPOINT'::text OR multipoint_geom IS NULL),
+  CONSTRAINT enforce_srid_multipoint_geom CHECK (st_srid(multipoint_geom) = 4326)
+)
+
+CREATE TABLE public.multipoint_points
+(
+  id_multipoint_points bigint NOT NULL DEFAULT nextval('multipoint_points_id_multipoint_points_seq'::regclass),
+  id_multipoint_geom bigint NOT NULL,
+  id_geographic_objects bigint NOT NULL,
+  sequence_id integer NOT NULL,
+  CONSTRAINT multipoint_points_pk PRIMARY KEY (id_multipoint_points),
+  CONSTRAINT multipoint_geom_points_cstr FOREIGN KEY (id_multipoint_geom)
+      REFERENCES public.multipoint_geom (id_multipoint_geom) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION,
+  CONSTRAINT multipoint_points_cstr FOREIGN KEY (id_geographic_objects)
+      REFERENCES public.geographic_objects (id_geographic_objects) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION
+)
+
+CREATE TABLE public.multipolygon_geom
+(
+  id_multipolygon_geom bigint NOT NULL DEFAULT nextval('multipolygon_geom_id_multipolygon_geom_seq'::regclass),
+  multipolygon_geom geometry,
+  changed_timestamp timestamp without time zone DEFAULT timezone('utc'::text, now()),
+  CONSTRAINT multipolygon_geom_pk PRIMARY KEY (id_multipolygon_geom),
+  CONSTRAINT enforce_dims_multipolygon_geom CHECK (st_ndims(multipolygon_geom) = 3),
+  CONSTRAINT enforce_geotype_multipolygon_geom CHECK (geometrytype(multipolygon_geom) = 'MULTIPOLYGON'::text OR multipolygon_geom IS NULL),
+  CONSTRAINT enforce_srid_multipolygon_geom CHECK (st_srid(multipolygon_geom) = 4326)
+)
+
+CREATE TABLE public.multipolygon_points
+(
+  id_multipolygon_points bigint NOT NULL DEFAULT nextval('multipolygon_points_id_multipolygon_points_seq'::regclass),
+  id_multipolygon_geom bigint NOT NULL,
+  id_geographic_objects bigint NOT NULL,
+  ering_sequence_id integer NOT NULL,
+  iring_num_id integer NOT NULL,
+  iring_sequence_id integer NOT NULL,
+  multi_sequence_id integer NOT NULL,
+  CONSTRAINT multipolygon_points_pk PRIMARY KEY (id_multipolygon_points),
+  CONSTRAINT multipolygon_geom_points_cstr FOREIGN KEY (id_multipolygon_geom)
+      REFERENCES public.multipolygon_geom (id_multipolygon_geom) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION,
+  CONSTRAINT multipolygon_points_cstr FOREIGN KEY (id_geographic_objects)
+      REFERENCES public.geographic_objects (id_geographic_objects) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION
+)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
