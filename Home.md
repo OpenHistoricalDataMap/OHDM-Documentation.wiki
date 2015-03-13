@@ -41,5 +41,4 @@ f&uuml;r Profis und Laien, um Daten zu publizieren.
 
 <a href="http://people.f4.htw-berlin.de/lehrende/schwotzer/open-historical-streetmap-ohsm.html">OHDM ist ein Projekt der HTW Berlin</a>. 
 
-<b>Die erste Version geht im M&auml;rz 2015 online.</b>
 
