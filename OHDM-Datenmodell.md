@@ -37,10 +37,10 @@ Diese Tabelle beinhaltet die geografischen Objekte von OHDM.
 <td>id_geographic_objects</td><td>bigint</td><td>primary key</td>
 </tr>
 <tr>
-<td>id_external_sources</td><td>bigint</td><td>Verweis auf einen Import -_ wird entfernt_</td>
+<td>id_external_sources</td><td>bigint</td><td>Verweis auf eine Externe Quelle, wenn die Daten denn importiert wurden</td>
 </tr>
 <tr>
-<td>id_source</td><td>bigint</td><td>Verweis auf einen Import -_ wird entfernt_</td>
+<td>id_source</td><td>bigint</td><td>Konkrete ID in externe Quelle, wenn vorhanden</td>
 </tr>
 <tr>
 <td>timestamp</td><td>timestamp</td><td>Zeitpunkt des Anlegens dieses Eintrags</td>
