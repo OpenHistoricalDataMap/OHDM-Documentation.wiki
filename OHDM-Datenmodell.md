@@ -10,7 +10,7 @@ Viele Arbeiten an OHDM finden tatsächlich in den Laboren und Seminarräumen im 
 
 Das Gebäude lässt sich mittels einer Geometrie darstellen - konkret einem Polygon. In OHDM werden die Punkte des Polygones mit Koordinaten (Länge, Breite) des geografischen Systems, konkret WGS84, beschrieben.
 
-Es existiert eine Beziehung zwischen dem geografischen Objekt HTW/Wilhelminenhofstraße/Gebäude C und dessen Geometrie. Diese Beziehung ist zeitlicher Natur. Man kann sagen: Seit dem Jahr 2012 ist in dem Gebäude, beschrieben durch die Geometrie die HTW Berlin. Vor Jahren war das gleiche Gebäude aber Teil des Kabelwerkes Oberspree. Die Geometrie hat sich seitdem nicht verändert. Wohl aber das geografische Objekt.
+Es existiert eine Beziehung zwischen dem geografischen Objekt HTW/Wilhelminenhofstraße/Gebäude C und dessen Geometrie. Diese Beziehung ist zeitlicher Natur. Man kann sagen: Seit dem Jahr 2012 ist in dem Gebäude, beschrieben durch die Geometrie die HTW Berlin. Vor Jahren war das gleiche Gebäude aber Teil des Kabelwerkes Oberspree. Die Geometrie hat sich seitdem nicht verändert, wohl aber das geografische Objekt.
 
 Geografische Objekte haben oft Beziehungen zu vielen Geometrien: die HTW umfasst mehrere Campi auf denen eine Anzahl von Gebäuden steht. Geografische Objekte können aber auch weitere geografische Objekte beinhalten: Wollte man die Verwaltung des Landes Berlins beschreiben, so umfasst diese mehrer Senatsverwaltungen, die wiederum eine Reihe von Gebäuden umfassen.
 
@@ -23,6 +23,22 @@ Es ist also festzuhalten:
 Im folgenden werden die Tabellen beschrieben, die dieses Prinzip in der OHDM-DB umsetzen.
 
 ## Tabellestruktur OHDM
+
+### geographic_objects
+
+CREATE TABLE public.geographic_objects
+(
+  id_geographic_objects bigint NOT NULL DEFAULT nextval('geographic_objects_id_geographic_objects_seq'::regclass),
+  id_external_sources bigint NOT NULL,
+  id_source bigint NOT NULL,
+  "timestamp" timestamp without time zone NOT NULL DEFAULT now(),
+  attributes hstore NOT NULL DEFAULT ''::hstore,
+  CONSTRAINT geographic_objects_pk PRIMARY KEY (id_geographic_objects),
+  CONSTRAINT geographic_objects_external_sources FOREIGN KEY (id_external_sources)
+      REFERENCES public.external_sources (id_external_sources) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION
+)
+
 
 **Arbeitsbereich...**
 CREATE TABLE public.geographic_blob
@@ -76,18 +92,6 @@ CREATE TABLE public.geographic_geom_dates
       ON UPDATE NO ACTION ON DELETE NO ACTION
 )
 
-CREATE TABLE public.geographic_objects
-(
-  id_geographic_objects bigint NOT NULL DEFAULT nextval('geographic_objects_id_geographic_objects_seq'::regclass),
-  id_external_sources bigint NOT NULL,
-  id_source bigint NOT NULL,
-  "timestamp" timestamp without time zone NOT NULL DEFAULT now(),
-  attributes hstore NOT NULL DEFAULT ''::hstore,
-  CONSTRAINT geographic_objects_pk PRIMARY KEY (id_geographic_objects),
-  CONSTRAINT geographic_objects_external_sources FOREIGN KEY (id_external_sources)
-      REFERENCES public.external_sources (id_external_sources) MATCH SIMPLE
-      ON UPDATE NO ACTION ON DELETE NO ACTION
-)
 
 CREATE TABLE public.geographic_objects_relations
 (
