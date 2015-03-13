@@ -6,10 +6,23 @@ In OHDM wird zwischen **geografischen Objekten** und deren **Geometrie** untersc
 Ein geografisches Objekt ist etwas, das zu ein bestimmten Zeit auf der Erde verortet werden kann.
 Nehmen wir als Beispiel unsere Hochschule für Technik und Wirtschaft (HTW) in Berlin. Sie ist ein
 geografisches Objekt. Die HTW Berlin hat mehrer Gebäude, z.B. auf dem Campus Wilhelminenhofstraße.
-Viele Arbeiten an OHDM finden tatsächlich in den Laboren und Seminarräumen im Gebäude C. 
+Viele Arbeiten an OHDM finden tatsächlich in den Laboren und Seminarräumen im Gebäude C statt.
 
-Das Gebäude 
+Das Gebäude lässt sich mittels einer Geometrie darstellen - konkret einem Polygon. In OHDM werden die Punkte des Polygones mit Koordinaten (Länge, Breite) des geografischen Systems, konkret WGS84, beschrieben.
 
+Es existiert eine Beziehung zwischen dem geografischen Objekt HTW/Wilhelminenhofstraße/Gebäude C und dessen Geometrie. Diese Beziehung ist zeitlicher Natur. Man kann sagen: Seit dem Jahr 2012 ist in dem Gebäude, beschrieben durch die Geometrie die HTW Berlin. Vor Jahren war das gleiche Gebäude aber Teil des Kabelwerkes Oberspree. Die Geometrie hat sich seitdem nicht verändert. Wohl aber das geografische Objekt.
+
+Geografische Objekte haben oft Beziehungen zu vielen Geometrien: die HTW umfasst mehrere Campi auf denen eine Anzahl von Gebäuden steht. Geografische Objekte können aber auch weitere geografische Objekte beinhalten: Wollte man die Verwaltung des Landes Berlins beschreiben, so umfasst diese mehrer Senatsverwaltungen, die wiederum eine Reihe von Gebäuden umfassen.
+
+Es ist also festzuhalten:
+* Geografische Objekte sind Dinge, die auf der Erde lokalisiert werden können
+* Geografischen Objekten lässt sich (wenigstens) eine Geoemtrie zuordnen
+* Geometrien lassen sich geografische Objekte zuordenen
+* Die Beziehung zwischen Geometrie und geografischem Objekt ist immer zeitlicher Natur
+
+Im folgenden werden die Tabellen beschrieben, die dieses Prinzip in der OHDM-DB umsetzen.
+
+## Tabellestruktur OHDM
 
 **Arbeitsbereich...**
 CREATE TABLE public.geographic_blob
