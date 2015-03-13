@@ -1,5 +1,16 @@
 ![OHDM Datenbankmodell](http://i.imgur.com/6oRrlbw.png)
 
+# Prinzip
+In OHDM wird zwischen **geografischen Objekten** und deren **Geometrie** unterschieden.
+
+Ein geografisches Objekt ist etwas, das zu ein bestimmten Zeit auf der Erde verortet werden kann.
+Nehmen wir als Beispiel unsere Hochschule für Technik und Wirtschaft (HTW) in Berlin. Sie ist ein
+geografisches Objekt. Die HTW Berlin hat mehrer Gebäude, z.B. auf dem Campus Wilhelminenhofstraße.
+Viele Arbeiten an OHDM finden tatsächlich in den Laboren und Seminarräumen im Gebäude C. 
+
+Das Gebäude 
+
+
 **Arbeitsbereich...**
 CREATE TABLE public.geographic_blob
 (
