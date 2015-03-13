@@ -71,7 +71,7 @@ Tabelle geographic_tag_dates repräsentiert.
 <td>key</td><td>character varying(256)</td><td>Key / Name</td>
 </tr>
 <tr>
-<td>value</td><td>bigint</td><td>Value</td>
+<td>value</td><td>text</td><td>Value</td>
 </tr>
 <tr>
 <td>id_geographic_objects</td><td>bigint</td><td>_unklar, entfällt_</td>
@@ -86,16 +86,19 @@ Tabelle geographic_tag_dates repräsentiert.
 <th>Bedeutung</th>
 </tr>
 <tr>
-<td>id_geographic_tag</td><td>bigint</td><td>primary key</td>
+<td>id_geographic_tag_dates</td><td>bigint</td><td>primary key</td>
 </tr>
 <tr>
-<td>key</td><td>character varying(256)</td><td>Key / Name</td>
+<td>id_geographic_tag</td><td>bigint</td><td>Fremdschlüssel in Tag-Tabelle</td>
 </tr>
 <tr>
-<td>value</td><td>bigint</td><td>Value</td>
+<td>id_geographic_objects</td><td>bigint</td><td>Fremdschlüssel in Geografic Object Tabelle</td>
 </tr>
 <tr>
-<td>id_geographic_objects</td><td>bigint</td><td>_unklar, entfällt_</td>
+<td>valid_since</td><td>date</td><td>gültig von</td>
+</tr>
+<tr>
+<td>valid_until</td><td>date</td><td>gültig bis</td>
 </tr>
 </table>
 
