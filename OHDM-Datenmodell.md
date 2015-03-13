@@ -52,6 +52,53 @@ Diese Tabelle beinhaltet die geografischen Objekte von OHDM.
 
 Missing: Referenz auf Erzeuger des Eintrags.
 
+### geographic_tag / geographic_tag_dates
+geographic_tag beinhaltet Tags, die Eigenschaften von Geoobjekten beschreiben. Diese 
+Eigenschaften sind zeitlich begrenzt. Diese zeitliche Begrenzung wird durch die
+Tabelle geographic_tag_dates repräsentiert.
+
+**geographic_tag**
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Bedeutung</th>
+</tr>
+<tr>
+<td>id_geographic_tag</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
+<td>key</td><td>character varying(256)</td><td>Key / Name</td>
+</tr>
+<tr>
+<td>value</td><td>bigint</td><td>Value</td>
+</tr>
+<tr>
+<td>id_geographic_objects</td><td>bigint</td><td>_unklar, entfällt_</td>
+</tr>
+</table>
+
+**geographic_tag_dates**
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Bedeutung</th>
+</tr>
+<tr>
+<td>id_geographic_tag</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
+<td>key</td><td>character varying(256)</td><td>Key / Name</td>
+</tr>
+<tr>
+<td>value</td><td>bigint</td><td>Value</td>
+</tr>
+<tr>
+<td>id_geographic_objects</td><td>bigint</td><td>_unklar, entfällt_</td>
+</tr>
+</table>
+
 **Arbeitsbereich...**
 CREATE TABLE public.geographic_blob
 (
@@ -116,31 +163,6 @@ CREATE TABLE public.geographic_objects_relations
       ON UPDATE NO ACTION ON DELETE NO ACTION,
   CONSTRAINT geometrycollection_geom_relations_cstr FOREIGN KEY (id_geometrycollection_geom)
       REFERENCES public.geometrycollection_geom (id_geometrycollection_geom) MATCH SIMPLE
-      ON UPDATE NO ACTION ON DELETE NO ACTION
-)
-
-CREATE TABLE public.geographic_tag
-(
-  id_geographic_tag bigint NOT NULL DEFAULT nextval('geographic_tag_id_geographic_tag_seq'::regclass),
-  key character varying(256) NOT NULL,
-  value text NOT NULL,
-  id_geographic_objects bigint NOT NULL DEFAULT 0,
-  CONSTRAINT geographic_tag_pk PRIMARY KEY (id_geographic_tag)
-)
-
-CREATE TABLE public.geographic_tag_dates
-(
-  id_geographic_tag_dates bigint NOT NULL DEFAULT nextval('geographic_tag_dates_id_geographic_tag_dates_seq'::regclass),
-  id_geographic_tag bigint NOT NULL,
-  id_geographic_objects bigint NOT NULL,
-  valid_since date NOT NULL DEFAULT '0001-01-01'::date,
-  valid_until date NOT NULL DEFAULT '3000-01-01'::date,
-  CONSTRAINT geographic_tag_dates_pk PRIMARY KEY (id_geographic_tag_dates),
-  CONSTRAINT geometry_tag_cstr FOREIGN KEY (id_geographic_tag)
-      REFERENCES public.geographic_tag (id_geographic_tag) MATCH SIMPLE
-      ON UPDATE NO ACTION ON DELETE NO ACTION,
-  CONSTRAINT tag_dates_cstr FOREIGN KEY (id_geographic_objects)
-      REFERENCES public.geographic_objects (id_geographic_objects) MATCH SIMPLE
       ON UPDATE NO ACTION ON DELETE NO ACTION
 )
 
