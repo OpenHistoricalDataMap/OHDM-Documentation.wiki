@@ -102,30 +102,32 @@ Tabelle geographic_tag_dates repräsentiert.
 </tr>
 </table>
 
+Fehlt: Offset für die Zeiten - date ist nicht ausreichend für unsere Zwecke
+
+### geographic_blob / geographic_blob_dates
+Blobs dienen der zeitlichen Zuordnung von Daten zu einem 
+
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Bedeutung</th>
+</tr>
+<tr>
+<td>id_geographic_blob</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
+<td>key</td><td>character varying(256)</td><td>Key / Name</td>
+</tr>
+<tr>
+<td>value</td><td>bytea</td><td>Values</td>
+</tr>
+<tr>
+<td>attributes</td><td>hstore</td><td>Attributes für den Key</td>
+</tr>
+</table>
+
 **Arbeitsbereich...**
-CREATE TABLE public.geographic_blob
-(
-  id_geographic_blob bigint NOT NULL DEFAULT nextval('geographic_blob_id_geographic_blob_seq'::regclass),
-  key character varying(256) NOT NULL,
-  value bytea NOT NULL,
-  attributes hstore NOT NULL DEFAULT ''::hstore,
-
-CREATE TABLE public.geographic_blob_dates
-(
-  id_geographic_blob_dates bigint NOT NULL DEFAULT nextval('geographic_blob_dates_id_geographic_blob_dates_seq'::regclass),
-  id_geographic_blob bigint NOT NULL,
-  id_geographic_objects bigint NOT NULL,
-  valid_since date NOT NULL DEFAULT '0001-01-01'::date,
-  valid_until date NOT NULL DEFAULT '3000-01-01'::date,
-  CONSTRAINT geographic_blob_dates_pk PRIMARY KEY (id_geographic_blob_dates),
-  CONSTRAINT blob_dates_cstr FOREIGN KEY (id_geographic_objects)
-      REFERENCES public.geographic_objects (id_geographic_objects) MATCH SIMPLE
-      ON UPDATE NO ACTION ON DELETE NO ACTION,
-  CONSTRAINT geometry_blob_cstr FOREIGN KEY (id_geographic_blob)
-      REFERENCES public.geographic_blob (id_geographic_blob) MATCH SIMPLE
-      ON UPDATE NO ACTION ON DELETE NO ACTION
-)
-
 CREATE TABLE public.geographic_geom_dates
 (
   id_geographic_geom_dates bigint NOT NULL DEFAULT nextval('geographic_geom_dates_id_geographic_geom_dates_seq'::regclass),
