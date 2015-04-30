@@ -7,7 +7,7 @@ OSM stellt aktuelle Kartendaten zur Verf&uuml;gung. OSM bietet keine M&ouml;glic
 historische Daten zu speichern. OSM bietet nur sehr rudiment&auml;re M&ouml;glichkeiten,
 zus&auml;tzliche ortsbezogene Daten (z.B. Umweltdaten) zu speichern.
 
-Open Historical Data Map diese Dienste anbieten.
+Open Historical Data Map wird diese Dienste anbieten.
 
 In der Nutzung wird OHDM einfach sein. Man gibt den gew&uuml;nschten
 Ausschnitt der Welt an und ein beliebiges Datum. Es wird die
