@@ -15,7 +15,7 @@ bereits Output. An der grafischen Darstellung wird natürlich auch gearbeitet:
 
 <dt>Rendering auf ohdm</dt>
 <dd>
-<a href="http://ohdm.f4.htw-berlin.de:8080/geoserver/ohdm/wms?service=WMS&version=1.1.0&request=GetMap&layers=Berlin&styles=&bbox=12.9073643776209,52.2310663466115,13.7832246542464,52.7037666512581&width=611&height=330&srs=EPSG:4326&format=application/openlayers">aktuelle Berlin Karte im Geoserver über OHDM und WMS Schnittstelle</a>
+<a href="http://ohdm.f4.htw-berlin.de:8080/geoserver/ohdm/wms?service=WMS&version=1.1.0&request=GetMap&layers=ohdm_berlin&styles=&bbox=12.9073643776209,52.2310663466115,13.7832246542464,52.7037666512581&width=611&height=330&srs=EPSG:4326&format=application/openlayers">aktuelle Berlin Karte im Geoserver über OHDM und WMS Schnittstelle</a>
 </dd>
 
 <dd>
