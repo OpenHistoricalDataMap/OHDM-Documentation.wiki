@@ -1,12 +1,9 @@
 <h1>Links</h1>
 Alle relevanten Links des OHDM Projektes
-<ul>
-<li>
-<a href="http://ohdm.net">offizielle OHDM Webseite</a>
-</li>
-<li>
-<a href="http://ohsm.f4.htw-berlin.de:8080/geoserver/">Geoserver auf OHSM</a>
-</li>
+<dl>
+<dt>Webseite</dt>
+<dd><a href="http://ohdm.net">offizielle OHDM Webseite</a></dd>
+<dd><a href="http://ohsm.f4.htw-berlin.de:8080/geoserver/">Geoserver auf OHSM</a></dd>
 <li>
 <a href="http://ohdm.f4.htw-berlin.de:8080/geoserver/">Geoserver auf OHDM</a>
 </li>
@@ -16,4 +13,4 @@ Alle relevanten Links des OHDM Projektes
 <li>
 <a href="http://ohsm.f4.htw-berlin.de:8080/geoserver/gwc/demo/ohdm:ohdm_berlin?gridSet=EPSG:4326&format=image/png">aktuelle Berlin Karte im Geoserver über OHSM und GWC Schnittstelle mit Tiled Layern (ohdm-dev3)</a>
 </li>
-</ul>
+</dl>
