@@ -35,3 +35,11 @@ geht online <a href="http://www.uni-erfurt.de/projekte/globmaplab/">Projekt Glob
 <a href="http://www.histomapberlin.de/">Histomap Berlin</a>
 </li>
 </ul>
+
+<dl>
+
+<dt>Geoinformationssysteme (GIS)</dt>
+<dd><a href="http://grass.osgeo.org/#">GRASS GIS</a></dd>
+<dd><a href="http://jump-pilot.sourceforge.net/index.html">OpenJUMP GIS</a></dd>
+
+</dl>
