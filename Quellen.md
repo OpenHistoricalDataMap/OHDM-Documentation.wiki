@@ -39,7 +39,11 @@ geht online <a href="http://www.uni-erfurt.de/projekte/globmaplab/">Projekt Glob
 <dl>
 
 <dt>Geoinformationssysteme (GIS)</dt>
-<dd><a href="http://grass.osgeo.org/#">GRASS GIS</a></dd>
+<dd>
+
+<li><a href="http://grass.osgeo.org/#">GRASS GIS</a></li>
+
+</dd>
 <dd><a href="http://jump-pilot.sourceforge.net/index.html">OpenJUMP GIS</a></dd>
 
 </dl>
