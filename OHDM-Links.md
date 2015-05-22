@@ -5,7 +5,7 @@ Alle relevanten Links des OHDM Projektes
 
 <dt>Webseite</dt>
 <dd>
-<li><a href="http://ohdm.net">offizielle OHDM Webseite</a></li>
+<li><a href="http://ohdm.net">offizielle OHDM Webseite (ganz offensichtlich nicht fertig)</a></li>
 </dd>
 
 <dt>Geoserver auf ohsm und ohdm</dt>
