@@ -2,7 +2,9 @@ Derzeit wird am verschiedenen Ecken gerarbeitet und verteilen sich auf verschied
 verschiedenen Studiengängen. Hier ist eine kleine Übersicht der Aktivitäten:
 
 # Sommersemester 2015
+_nächster Eintrag bitte hier_<br/>
 **[thsc42](https://github.com/thsc42)**:<br/> Ich versuche die Fäden zusammen zu halten und Hardware für einen weiteren Server zu besorgen, der vor allem einmal über viel Plattenplatz verfügt.
+
 
 # Wintersemester 2014/15
 <ul>
