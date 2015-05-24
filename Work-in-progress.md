@@ -9,7 +9,7 @@ _nächster Eintrag bitte hier_<br/>
 
 ***
 
-**[David Hadizadeh](https://github.com/davidhadizadeh)**<br/> Ich arbeite dieses Semester weiter an der API.
+**[David Hadizadeh](https://github.com/davidhadizadeh)**<br/> Ich arbeite dieses Semester weiter an der API (AI Master 3. Semester - Forschungsprojekt B).
 
 **Geplante Aufgabenbereiche:**
 - Anpassung des im letzten Semester entstandenen Authentifizierungs-Webservices
