@@ -4,6 +4,7 @@ verschiedenen Studiengängen. Hier ist eine kleine Übersicht der Aktivitäten:
 # Sommersemester 2015
 _nächster Eintrag bitte hier_<br/>
 **[David Hadizadeh](https://github.com/davidhadizadeh)**<br/> Ich arbeite diese Semester weiter an der API.
+
 **Geplante Aufgabenbereiche:**
 - Anpassung des im letzten Semester entstandenen Authentifizierungs-Webservices
 - Verknüpfung der API mit dem Authentifizierung (Account+Token wird auf Website generiert, API prüft und gewährt Lese/Schreib-Rechte)
