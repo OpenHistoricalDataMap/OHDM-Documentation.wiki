@@ -3,6 +3,22 @@ verschiedenen Studiengängen. Hier ist eine kleine Übersicht der Aktivitäten:
 
 # Sommersemester 2015
 _nächster Eintrag bitte hier_<br/>
+**[David Hadizadeh](https://github.com/davidhadizadeh)**<br/> Ich arbeite diese Semester weiter an der API.
+**Geplante Aufgabenbereiche:**
+- Anpassung des im letzten Semester entstandenen Authentifizierungs-Webservices
+- Verknüpfung der API mit dem Authentifizierung (Account+Token wird auf Website generiert, API prüft und gewährt Lese/Schreib-Rechte)
+- Erstellung von Unit-Tests
+- Aufbereitung der API für das kommende Semester (Anleitung zur Einarbeitung da ich voraussichtlich nächstes Semester nicht mehr an der API arbeiten werde)
+- Orte in der Nähe (Geometrien liefern), Prototyp davon entstand im letzten Semester -> nicht praktikabel
+- Anpassung der API an die neue Datenbank (siehe Änderungen der Datenbank Anfang des Semesters)
+- Auslieferung von Tile-URLs zu Zeiträumen (für die JavaScript-Animation)
+
+**Fertig gestellt:**
+- Anpassung des im letzten Semester entstandenen Authentifizierungs-Webservices
+- Orte in der Nähe -> Erklärung findet sich in nächster Dokumentations-Version (PDF). Tests auf OHDM-Daten stehen noch aus
+- Anpassung der API an die neue Datenbank
+
+
 **[thsc42](https://github.com/thsc42)**<br/> Ich versuche die Fäden zusammen zu halten und Hardware für einen weiteren Server zu besorgen, der vor allem einmal über viel Plattenplatz verfügt.
 
 
@@ -21,4 +37,3 @@ _nächster Eintrag bitte hier_<br/>
 <a href="http://141.45.94.68:8080/geoserver/gwc/demo/OHDM:OHDM%20Berlin?gridSet=EPSG:3857%20%28Mercator%29&format=image/png">GeoServer Cluster (hadoop5) - Nur aus dem HTW-Netz erreichbar!</a>
 </li>
 </ul>
-
