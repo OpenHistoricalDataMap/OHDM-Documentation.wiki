@@ -7,7 +7,7 @@ _nächster Eintrag bitte hier_<br/>
 
 **Geplante Aufgabenbereiche:**
 - Anpassung des im letzten Semester entstandenen Authentifizierungs-Webservices
-- Verknüpfung der API mit dem Authentifizierung (Account+Token wird auf Website generiert, API prüft und gewährt Lese/Schreib-Rechte)
+- Verknüpfung der API mit der Authentifizierung (Account+Token wird auf Website generiert, API prüft und gewährt Lese/Schreib-Rechte)
 - Erstellung von Unit-Tests
 - Aufbereitung der API für das kommende Semester (Anleitung zur Einarbeitung da ich voraussichtlich nächstes Semester nicht mehr an der API arbeiten werde)
 - Orte in der Nähe (Geometrien liefern), Prototyp davon entstand im letzten Semester -> nicht praktikabel
