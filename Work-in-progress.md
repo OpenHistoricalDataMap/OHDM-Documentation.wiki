@@ -11,7 +11,7 @@ _nächster Eintrag bitte hier_<br/>
 
 **[Alexander Czyrny](https://github.com/a-czyrny)**<br/> Ich bin dieses Semester zuständig für die Transformation und Georeferenzierung von Karten die als Rastergrafiken vorliegen.
 
-**Dies umfasst folgende Aufgabenbereiche:**
+**Aufgabenbereiche:**
 - Zuschnitt (Reduzierung des Materials auf den reinen Kartenbereich) und Rotation (Korrektur von "schiefen" Scanns)
 - Verortung deckungsgleicher Punkten mit Referenzkarte
 - Entzerrung der Karte mit passenden Algorithmus (Linear, Helmert, Polynomial 1/2/3, Thin Plate Spline, Projektiv)
