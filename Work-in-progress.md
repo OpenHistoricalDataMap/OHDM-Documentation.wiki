@@ -40,6 +40,15 @@ _nächster Eintrag bitte hier_<br/>
 
 ***
 
+**[Adrian Franken]** </br>
+Dieses Semester arbeite ich an der Kartendarstellung und Ausgabe des Geoservers und werde diese weiter optimieren.
+
+**Geplante Aufgabenbereiche:**
+- arbeiten an den styled layer descriptoren für das Rendering
+- generieren der sql views um jedes einzelne Objekt aus der db zu rendern
+
+***
+
 **[thsc42](https://github.com/thsc42)**<br/> Ich versuche die Fäden zusammen zu halten und Hardware für einen weiteren Server zu besorgen, der vor allem einmal über viel Plattenplatz verfügt.
 
 ***
