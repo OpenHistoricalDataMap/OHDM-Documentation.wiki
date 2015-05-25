@@ -40,7 +40,7 @@ _nächster Eintrag bitte hier_<br/>
 
 ***
 
-**[Adrian Franken]** </br>
+**Adrian Franken** <br/>
 Dieses Semester arbeite ich an der Kartendarstellung und Ausgabe des Geoservers und werde diese weiter optimieren.
 
 **Geplante Aufgabenbereiche:**
