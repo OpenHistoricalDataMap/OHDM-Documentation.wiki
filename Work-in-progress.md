@@ -9,6 +9,19 @@ _nächster Eintrag bitte hier_<br/>
 
 ***
 
+**Tommy Ball**<br/> Ich arbeite am OpenLayers Editor für den Browser
+
+**In diesem sollen:**
+- Vorhandene Geometrien gesucht und ausgwählt werden (mithilfe der API von David Hadizadeh)
+- gefundene Geometrien eingezeichnet werden
+- Gültigkeit (von-bis) und Tags gewählter Geometrien geändert werden
+
+
+**In diesem könnten:**
+- Daten von neuen Geometrien (Koordinaten, Tags ...) eingelesen werden
+
+***
+
 **[David Hadizadeh](https://github.com/davidhadizadeh)**<br/> Ich arbeite dieses Semester weiter an der API (AI Master 3. Semester - Forschungsprojekt B).
 
 **Geplante Aufgabenbereiche:**
