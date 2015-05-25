@@ -44,8 +44,12 @@ _nächster Eintrag bitte hier_<br/>
 Dieses Semester arbeite ich an der Kartendarstellung und Ausgabe des Geoservers und werde diese weiter optimieren.
 
 **Geplante Aufgabenbereiche:**
-- arbeiten an den styled layer descriptoren für das Rendering
-- generieren der sql views um jedes einzelne Objekt aus der db zu rendern
+- arbeiten an den styled-layer-descriptoren für das Rendering
+- generieren der sql views um jedes einzelne Objekt aus der db thematisch einzeln zu rendern
+- logische Aufteilung der Zoomstufen, wann welche Objekte gerendert werden sollen
+- Areale/Bereiche thematisch eingrenzen und rendern
+- Zeiten definieren um weitere Rendering Prozesse zu generieren
+- Struktur herstellen um Hirarchie der styled-layer-descriptoren zu erstellen und somit ein arbeiten im Team an den sld's zu ermöglichen
 
 ***
 
