@@ -8,6 +8,13 @@ verschiedenen Studiengängen. Hier ist eine kleine Übersicht der Aktivitäten:
 _nächster Eintrag bitte hier_<br/>
 
 ***
+**[Niclas Jagoda](https://github.com/s0534410)**<br/> Weiterentwicklung und technischer Support des Android Editors sind (im Rahmen des "Independet Course Work") dieses Semester meine Aufgabenbereiche.
+
+**Aufgabenbereiche:**
+- technischer Support für neue Entwickler/-innen 
+- Anzeigen und Bearbeiten von existierenden Geometrien 
+
+***
 
 **[Alexander Czyrny](https://github.com/a-czyrny)**<br/> Ich bin dieses Semester zuständig für die Transformation und Georeferenzierung von Karten die als Rastergrafiken vorliegen.
 
