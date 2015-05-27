@@ -6,6 +6,7 @@ verschiedenen Studiengängen. Hier ist eine kleine Übersicht der Aktivitäten:
 ***
 
 **Pavel Bayburtyan** (pbayburtyan) und **Alexander Sokolov** (Osokol)
+
 **Task-Beschreibung**
 
 In OHDMAndroidEditor muss die Möglichkeit der Offline-Nutzung anbieten. Dafür muss eine `DownloadActivity` implementiert werden. Die Activity wird über Menu zugänglich sein. Der User erhält die Möglichkeit, die Region, die er offline nutzen möchte, auszuwählen und Download starten.
