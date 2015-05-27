@@ -5,7 +5,12 @@ verschiedenen Studiengängen. Hier ist eine kleine Übersicht der Aktivitäten:
 
 ***
 
-_nächster Eintrag bitte hier_<br/>
+**Pavel Bayburtyan** (pbayburtyan) und **Alexander Sokolov** (Osokol)
+**Task-Beschreibung**
+
+In OHDMAndroidEditor muss die Möglichkeit der Offline-Nutzung anbieten. Dafür muss eine `DownloadActivity` implementiert werden. Die Activity wird über Menu zugänglich sein. Der User erhält die Möglichkeit, die Region, die er offline nutzen möchte, auszuwählen und Download starten.
+
+Donloadvorgang wird mithilfe von `DownloadManager` implementiert werden. Der User muss über den Downloadfortschritt benachrichtigt werden. Dafür wird `AsyncTask` verwendet. Außerdem vermuten wir, dass wir eine Art `FileManager` noch implementieren müssen. 
 
 ***
 **[Niclas Jagoda](https://github.com/s0534410)**<br/> Weiterentwicklung und technischer Support des Android Editors sind (im Rahmen des "Independet Course Work") dieses Semester meine Aufgabenbereiche.
