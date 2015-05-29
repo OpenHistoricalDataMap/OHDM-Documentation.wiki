@@ -175,10 +175,10 @@ beschrieben werden. Sie ist aber auch Teil der gesamten Verwaltung von Berlin. L
 <td>id_multipolygon_geom</td><td>bigint</td><td>Fremdschlüssel in Polygone-Tabelle</td>
 </tr>
 <tr>
-<td>id_geographic_object_target</td><td>bigint</td><td>Fremdschlüssel in Geografic Object Tabelle</td>
+<td>id_geographic_object_target</td><td>bigint</td><td>Fremdschlüssel in Geografic Object Tabelle auf das referenzierte geografische Objekt</td>
 </tr>
 <tr>
-<td>id_geographic_object_source</td><td>bigint</td><td>Fremdschlüssel in Geografic Object Tabelle</td>
+<td>id_geographic_object_source</td><td>bigint</td><td>Fremdschlüssel in Geografic Object Tabelle auf das referenzierende geografische Objekt</td>
 </tr>
 <tr>
 <td>valid_since</td><td>date</td><td>gültig von</td>
