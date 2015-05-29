@@ -1,4 +1,4 @@
-![OHDM Datenbankmodell](http://i.imgur.com/6oRrlbw.png)
+![OHDM Datenbankmodell](https://i.imgur.com/pQyz4ON.png)
 
 # Prinzip
 In OHDM wird zwischen **geografischen Objekten** und deren **Geometrie** unterschieden.
