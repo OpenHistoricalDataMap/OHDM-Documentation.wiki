@@ -8,15 +8,16 @@ Alle relevanten Links des OHDM Projektes
 <li><a href="http://ohdm.net">offizielle OHDM Webseite (ganz offensichtlich nicht fertig)</a></li>
 </dd>
 
-<dt>Geoserver auf ohsm und ohdm</dt>
+<dt>Geoserver und Geowebcache auf ohsm</dt>
 <dd>
 <li><a href="http://ohsm.f4.htw-berlin.de:8080/geoserver/">Geoserver auf OHSM</a></li>
-<li><a href="http://ohdm.f4.htw-berlin.de:8080/geoserver/">Geoserver auf OHDM</a></li>
+<li><a href="http://ohsm.f4.htw-berlin.de:8080/geoserver/gwc/">GeoWebcache auf OHSM</a></li>
+
 </dd>
 
-<dt>GeoWebcache auf ohsm und ohdm</dt>
+<dt>Geoserver und Geowebcache auf ohdm</dt>
 <dd>
-<li><a href="http://ohsm.f4.htw-berlin.de:8080/geoserver/gwc/">GeoWebcache auf OHSM</a></li>
+<li><a href="http://ohdm.f4.htw-berlin.de:8080/geoserver/">Geoserver auf OHDM</a></li>
 <li><a href="http://ohdm.f4.htw-berlin.de:8080/geoserver/gwc/">GeoWebcache auf OHDM</a></li>
 </dd>
 
