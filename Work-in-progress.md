@@ -76,6 +76,17 @@ Dieses Semester arbeite ich an der Kartendarstellung und Ausgabe des Geoservers/
 
 ***
 
+***
+
+**Adrian Franken** <br/>
+Ich arbeite am GPS-Tracking für den Android-Editor.
+
+**In diesem sollen:**
+- Wege abgelaufen werden und bei aktiviertem GPS gespeichert werden
+- Abgelaufene Wege benannt werden können
+
+***
+
 **[thsc42](https://github.com/thsc42)**<br/> Ich versuche die Fäden zusammen zu halten und Hardware für einen weiteren Server zu besorgen, der vor allem einmal über viel Plattenplatz verfügt.
 
 ***
