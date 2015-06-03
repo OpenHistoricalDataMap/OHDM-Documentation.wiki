@@ -78,7 +78,7 @@ Dieses Semester arbeite ich an der Kartendarstellung und Ausgabe des Geoservers/
 
 ***
 
-**Adrian Franken** <br/>
+**Lucas Solcher** <br/>
 Ich arbeite am GPS-Tracking für den Android-Editor.
 
 **In diesem sollen:**
