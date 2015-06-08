@@ -25,7 +25,7 @@ Alle relevanten Links des OHDM Projektes
 <dd>
 <li><a target="_blank" href="http://ohsm.f4.htw-berlin.de:8080/geoserver/ohsm/wms?tiled=true&service=WMS&version=1.1.0&request=GetMap&layers=ohdm_berlin_dev2&styles=&bbox=12.9073644,52.2310664,13.8764716,54.136754&width=900&height=600&srs=EPSG:4326&format=application/openlayers">aktuelle Berlin Karte im Geoserver über OHSM und WMS Schnittstelle (ohdm-dev2)</a></li>
 
-<li><a target="_blank" href="http://ohsm.f4.htw-berlin.de:8080/geoserver/gwc/demo/ohsm:ohdm_berlin_dev2?gridSet=Z18_EPSG:4326&format=image/png">aktuelle Berlin Karte im Geoserver über OHSM und GWC Schnittstelle mit Tiled Layern (ohdm-dev2)</a></li>
+<li><a target="_blank" href="http://ohsm.f4.htw-berlin.de:8080/geoserver/gwc/demo/ohsm:ohdm_berlin_dev2?gridSet=EPSG:4326&format=image/png">aktuelle Berlin Karte im Geoserver über OHSM und GWC Schnittstelle mit Tiled Layern (ohdm-dev2)</a></li>
 </dd>
 
 <dt>Rendering auf ohdm (Produktiv)</dt>
