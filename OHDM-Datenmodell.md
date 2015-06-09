@@ -1,5 +1,7 @@
 ![OHDM Datenbankmodell](http://i.imgur.com/rf4N8Fl.png)
 
+Download des PostgreSQL Schemas: ![Download](../osmimporter2/sql/ohdm-db-schema.sql)
+
 # Prinzip
 In OHDM wird zwischen **geografischen Objekten** und deren **Geometrie** unterschieden.
 
