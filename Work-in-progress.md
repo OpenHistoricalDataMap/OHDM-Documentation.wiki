@@ -74,7 +74,17 @@ Dieses Semester arbeite ich an der Kartendarstellung und Ausgabe des Geoservers/
 - Zeiten definieren um weitere Rendering Prozesse zu generieren
 - Struktur herstellen um Hirarchie der styled-layer-descriptoren zu erstellen und somit ein arbeiten im Team an den sld's zu ermöglichen
 
-***
+*** 
+
+**Viktor Schneider (s0538316)**<br/>
+
+# Anzeigen der Icons 
+
+Wenn der Benutzer ein Objekt erstellt und speichert, werden diese als JSON an den Server verschickt.
+Dabei kann man selbstdefinierte Attribute mit schicken. Durch diese Attribute können dann die Icons mit auf die Karte gerendert werden. Meine Ziel ist es local auf dem Gerät die Icons anzeigen zu lassen. 
+Der Benutzer wird sich dann eines aussuchen können.
+Die Icons kommen von OSM und auch die Key/Value [Normung](https://wiki.openstreetmap.org/wiki/Map_Features#Building). 
+
 
 ***
 
