@@ -78,7 +78,7 @@ Dieses Semester arbeite ich an der Kartendarstellung und Ausgabe des Geoservers/
 
 **Viktor Schneider (s0538316)**<br/>
 
-# Anzeigen der Icons 
+ Anzeigen der Icons 
 
 Wenn der Benutzer ein Objekt erstellt und speichert, werden diese als JSON an den Server verschickt.
 Dabei kann man selbstdefinierte Attribute mit schicken. Durch diese Attribute können dann die Icons mit auf die Karte gerendert werden. Meine Ziel ist es local auf dem Gerät die Icons anzeigen zu lassen. 
