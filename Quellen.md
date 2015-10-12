@@ -20,15 +20,6 @@ geht online <a href="http://www.uni-erfurt.de/projekte/globmaplab/">Projekt Glob
 <a href="http://www.on-geo.de/historische-karten/index.html">historische Karten von On-Geo</a>
 </li>
 <li>
-<a href="http://www.boell.de/bodenatlas">Bodenatlas</a>
-</li>
-<li>
-<a href="http://compareyourcountry.org/">Compare your country OECD</a>
-</li>
-<li>
-<a href="http://stadtgeschichte.isl.rwth-aachen.de/">Stadtgeschichte und Stadtentwicklung Aachen</a>
-</li>
-<li>
 <a href="http://www.omnesviae.org/">OmnesViae: Römischer Routenplaner</a>
 </li>
 <li>
@@ -40,6 +31,15 @@ geht online <a href="http://www.uni-erfurt.de/projekte/globmaplab/">Projekt Glob
 <ul>
 <li>
 <a href="http://www.flightradar24.com">Flugradar</a>
+</li>
+<li>
+<a href="http://www.boell.de/bodenatlas">Bodenatlas</a>
+</li>
+<li>
+<a href="http://compareyourcountry.org/">Compare your country OECD</a>
+</li>
+<li>
+<a href="http://stadtgeschichte.isl.rwth-aachen.de/">Stadtgeschichte und Stadtentwicklung Aachen</a>
 </li>
 </ul>
 
