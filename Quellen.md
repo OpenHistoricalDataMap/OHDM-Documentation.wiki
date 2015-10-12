@@ -1,4 +1,4 @@
-<h1>Karten-Quellen</h1>
+<h1>Quellen</h1>
 Mögliche Quellen, die wir für das Projekt erschließen könnten. 
 Das folgende ist nur eine Auflistung; die Reihenfolge impliziert
 keinerlei Bewertung.
@@ -36,15 +36,14 @@ geht online <a href="http://www.uni-erfurt.de/projekte/globmaplab/">Projekt Glob
 </li>
 </ul>
 
-<dl>
-
-<h1>potentielle Daten-Quellen - und einfach nur interessant</h1>
+<h2>potentielle Daten-Quellen - und einfach nur interessant</h2>
 <ul>
 <li>
 <a href=http://www.flightradar24.com">Flugradar</a>
 </li>
 </ul>
 
+<dl>
 <dt>Geoinformationssysteme (GIS)</dt>
 <dd>
 <li><a href="http://grass.osgeo.org/#">GRASS GIS</a></li>
