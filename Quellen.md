@@ -39,7 +39,7 @@ geht online <a href="http://www.uni-erfurt.de/projekte/globmaplab/">Projekt Glob
 <h3>potentielle Daten-Quellen - und einfach nur interessant</h3>
 <ul>
 <li>
-<a href=http://www.flightradar24.com">Flugradar</a>
+<a href="http://www.flightradar24.com">Flugradar</a>
 </li>
 </ul>
 
