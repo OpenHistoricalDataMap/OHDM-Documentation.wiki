@@ -36,7 +36,7 @@ geht online <a href="http://www.uni-erfurt.de/projekte/globmaplab/">Projekt Glob
 </li>
 </ul>
 
-<h3>potentielle Daten-Quellen - und einfach nur interessant</h3>
+<h3>potentielle Daten-Quellen - oder einfach nur interessant</h3>
 <ul>
 <li>
 <a href="http://www.flightradar24.com">Flugradar</a>
