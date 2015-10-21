@@ -12,7 +12,7 @@
 </ul>
 
 # Importer 2
-Es gibt einen <a href="/osmimporter2">zweiten Importer</a> für OSM-Daten.
+Es gibt einen <a href="osmimporter2">zweiten Importer</a> für OSM-Daten.
 
 # Algorithmus
 ## Initialer Import / Update
