@@ -25,6 +25,10 @@ geht online <a href="http://www.uni-erfurt.de/projekte/globmaplab/">Projekt Glob
 <li>
 <a href="http://www.histomapberlin.de/">Histomap Berlin</a>
 </li>
+<li>
+<a href="http://www.geoportail.gouv.fr/accueil?c=2.3201920973700694,48.83215030453991&z=0.00034332275390754497&l=GEOGRAPHICALGRIDSYSTEMS.CASSINI::GEOPORTAIL:OGC:WMTS%281%29&permalink=yes">Cassini Karten</a>
+</li>
+
 </ul>
 
 <h3>potentielle Daten-Quellen - oder einfach nur interessant</h3>
