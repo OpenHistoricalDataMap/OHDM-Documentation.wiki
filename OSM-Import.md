@@ -102,7 +102,9 @@ Wir setzen eine Datenbank auf, im folgenden OSM-ImportDB mit folgenden Tabelle:
 </tr>
 </table>
 
-**Initialer Import basierend auf OSM-File**
+# Initialer Import
+
+## Ansatz, basierend auf OSM-File
 
 1. Alle Informationen einer Node werden in die Node-ImportDB übertragen.
 2. Alle Informationen eines Way werden in die Ways-ImportDB übertragen.
@@ -125,7 +127,89 @@ c) analog zu 4 d) - e)
 
 Damit ist der initiale Import beendet.
 
-**Update basierend auf OSM-File**
+## Konkrete implementierung
+
+*Vorbedingung:* Die Zwischendatenbank enthält OSM-Daten
+
+Der Import ist über eine Pipeline organisiert, die von allen OSM-Objekten (Nodes mit Tags, Ways und Relations) durchlaufen wird. Einige Pipeline-Stages behandeln je nach angegebener Prozessbedingung nur bestimmte Objekte. Alle ankommenden Objekte, für die die Prozessbedingung nicht gilt, werden unbehandelt an die nächste Stage weitergeleitet.
+
+###Auslesen der OSM-Objekte
+
+#### 1. OSM-IDs auslesen
+
+Das Auslesen der OSM-IDs hängt von der Art der zu verarbeitenden Objekte ab. Die Folgenden Unterpunkte dienen alle als Einstieg in die Verarbeitungspipeline.
+
+##### 1.1 Node-IDs auslesen
+
+Für den Node-Import werden zunächst alle Node-Ids inklusive der Zugehörigen Long-Lat-Werte aus der Zwischen-Datenbank ausgelesen. Mit den ausgelesenen Daten werden anschließend OHDM-Objekte erzeugt, die die entsprechende Osm-Node-Id und die geografischen Koordinaten enthalten.
+
+##### 1.3 Way-IDs auslesen
+
+Für den Way-Import werden zunächst alle Way-IDs aus der Zwischen-Datenbank ausgelesen. Mit den ausgelesenen IDs werden anschließend leere OHDM-Objekte erzeugt, die ausschließlich die entsprechende Osm-Way-Id enthalten.
+
+##### 1.4 Relation-IDs auslesen
+ - TODO -
+
+#### 2. Tags auslesen
+
+*Datenbasis:* OHDM-Objekte mit OSM-IDs
+
+In der 2. Stage werden alle Tags aus der Zwischendatenbank ausgelesen, die zu den in der Pipeline ankommenden OHDM-Objekten gehören. Die ausgelesenen Tags werden den einzelnen OHDM-Objekten zugeordnet und anschließend werden diese zur nächsten Stage weitergereicht.
+
+#### 3. Way-Nodes auslesen
+
+*Prozessbedingung:* OHDM-Objekt ist ein Way
+
+*Datenbasis:* Way-Objekte mit OSM-IDs und Tags
+
+Diese Stage liest alle Nodes aus der Zwischendatenbank aus, die zu den ankommenden Way-Objekten gehören. Jedem Way-Objekt wird eine Node-Liste zugeordnet, aus der später eine Multilinestring- bzw. Multipolygon-Geometrie erzeugt werden kann.
+
+###Datenspeicherung in OHDM
+
+Im Folgenden werden die Pipeline-Stages zur Speicherung der OSM-Objekte in OHDM erläutert.
+
+#### 4. Geo-Objekte erzeugen
+
+*Datenbasis:* OHDM-Objekte mit OSM-IDs
+
+In dieser Stage werden zu den einzelnen OHDM-Objekten geografische Objekte in OHDM angelegt. Die erzeugten Geo-Objekte erhalten eine Gültigkeit vom 1.1.1970 bis zum 1.1.8099 (PgSQL-Maximum). Die neu generierten Geo-Objekt-IDs werden den OHDM-Objekten zugeordnet, diese werden anschließend an die nächste Stage weitergeleitet.
+
+#### 5. Tags speichern
+
+*Prozessbedingung:* Objekt besitzt Tags
+
+*Datenbasis:* OHDM-Objekte mit Geo-Objekt-ID
+
+Hier werden die Tags der OHDM-Objekte in OHDM eingefügt und über die Geo-Objekt-ID mit den Geo-Objekten verknüpft. Die OHDM-Objekte werden unverändert an die nächste Stage weitergeleitet.
+
+#### 6. Nodes Speichern
+
+*Prozessbedingung:* OHDM-Objekt ist ein Node
+*Datenbasis:* OHDM-Node-Objekte mit Geo-Koordinaten
+
+Hier werden zu den ankommenden OHDM-Node-Objekten Multipoint-Geometrien in OHDM erzeugt. Die Node-Objekte werden um die entsprechende Geometrie-ID erweitert. Anschließend werden sie zur nächsten Stage weitergeleitet.
+
+#### 7. Linestrings speichern
+
+*Prozessbedingung:* OHDM-Objekt enthält einen Linestring
+*Datenbasis:* OHDM-Objekte mit Nodelisten
+
+Hier werden die Multilinestring-Geometrien der OHDM-Objekte in OHDM erzeugt. Die erzeugte Geometrie-ID wird dem OHDM-Objekt zugeordnet, anschließend wird es an die nächste Stage weitergeleitet.
+
+#### 8. Polygone speichern
+
+*Prozessbedingung:* OHDM-Objekt enthält ein Polygon
+*Datenbasis:* OHDM-Objekte mit Nodelisten
+
+Hier werden die Multipolygon-Geometrien der OHDM-Objekte in OHDM erzeugt. Die erzeugte Geometrie-ID wird dem OHDM-Objekt zugeordnet, anschließend wird es an die nächste Stage weitergeleitet.
+
+#### 9. Geo-Objekte und Geometrien verknüpfen
+
+*Datenbasis:* OHDM-Objekte mit Geo-Objekt-IDs und Geometrie-IDs
+
+Hier werden Geo-Objekte mit ihren Geometrien in OHDM verknüpft. Dies ist die letzte Pipeline-Stage, der Import der OSM-Objekte ist hiermit abgeschlossen.
+
+# Update basierend auf OSM-File
 Überlegungen auf den der folgende Algorithmus beruht:
 
 - Es gibt einen _Update-Tag_ in OHDM. Wir definieren hiermit: Daten in OHDM können nur geändert werden, wenn sie *vor* dem letzten Update Tag entstanden. D.h.: angenommen ein Import fand statt am 1.6.2015.
