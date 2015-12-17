@@ -40,9 +40,6 @@ geht online <a href="http://www.uni-erfurt.de/projekte/globmaplab/">Projekt Glob
 <a href="http://www.boell.de/bodenatlas">Bodenatlas</a>
 </li>
 <li>
-<a href="http://compareyourcountry.org/">Compare your country OECD</a>
-</li>
-<li>
 <a href="http://stadtgeschichte.isl.rwth-aachen.de/">Stadtgeschichte und Stadtentwicklung Aachen</a>
 </li>
 <li>
