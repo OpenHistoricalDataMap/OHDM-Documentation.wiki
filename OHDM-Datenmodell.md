@@ -1,6 +1,6 @@
 ![OHDM Datenbankmodell](http://i.imgur.com/rf4N8Fl.png)
 
-Download des PostgreSQL Schemas: [Download!](https://raw.githubusercontent.com/OpenHistoricalDataMap/osmimporter2/master/sql/ohdm-db-schema.sql)
+[PostgreSQL Create Script](https://github.com/OpenHistoricalDataMap/osmimport/blob/master/resources/de/berlin/htw/ohdm/osmimport/ohdm_create_schema_and_tables.sql) für das OHDM Schema.
 
 # Prinzip
 In OHDM wird zwischen **geografischen Objekten** und deren **Geometrie** unterschieden.
