@@ -48,6 +48,9 @@ geht online <a href="http://www.uni-erfurt.de/projekte/globmaplab/">Projekt Glob
 <li>
 <a href="http://www.lvermgeo.rlp.de/index.php?id=7186">Open Data – Freie Daten und Dienste der Vermessungs- und Katasterverwaltung Rheinland-Pfalz</a>
 </li>
+<li>
+<a href="http://blog.schockwellenreiter.de/2016/02/2016022401.html>Schockwellenreiter: Historische Landkarten online</a>
+</li>
 
 </ul>
 
