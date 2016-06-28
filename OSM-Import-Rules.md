@@ -30,8 +30,8 @@ Following list shows what geometries are stores and which not. **Features in bol
 * Public Transport
 * Railway
 * Route
-* Shop 
-* **Sport (not in OHDM)**
+* **Shop (not in OHDM)** 
+* Sport
 * **Tourism (not in OHDM)**
 * Waterway
 
