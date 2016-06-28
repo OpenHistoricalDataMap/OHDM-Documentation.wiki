@@ -35,6 +35,8 @@ Following list shows what geometries are stores and which not. **Features in bol
 * **Tourism (not in OHDM)**
 * Waterway
 
+(Internal note: Those classifications are kept with the geometry. The following information are attached to the geographic object.)
+
 OHDM also stores [address tags](http://wiki.openstreetmap.org/wiki/Map_Features#Addresses).
 
 The following [annotations](http://wiki.openstreetmap.org/wiki/Map_Features#Annotation) are kept in OHDM
