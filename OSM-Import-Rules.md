@@ -5,3 +5,6 @@ OSM geometries are categorized by [features](http://wiki.openstreetmap.org/wiki/
 Following list shows what geometries are stores and which not. **Features in bold font are not stored with OHDM**. We follow the [features](http://wiki.openstreetmap.org/wiki/Map_Features#Primary_features) - accessed 2016 June, 28.
 
 * Aerialway
+* Aeroway
+* **Amenity (not in OHDM)**
+
