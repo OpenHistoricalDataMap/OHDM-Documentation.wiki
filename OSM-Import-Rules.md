@@ -7,4 +7,14 @@ Following list shows what geometries are stores and which not. **Features in bol
 * Aerialway
 * Aeroway
 * **Amenity (not in OHDM)**
+* Barrier
+* Boundary
+* Building
+* Craft
+* **Emergency (not in OHDM)**
+* Geological
+* Highway
+* **sidewalk (not in OHDM)**
+* **cycleway handled as highway / path**
+* **busway (not in OHDM)**
 
