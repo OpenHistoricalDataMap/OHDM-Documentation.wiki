@@ -17,4 +17,35 @@ Following list shows what geometries are stores and which not. **Features in bol
 * **sidewalk (not in OHDM)**
 * **cycleway handled as highway / path**
 * **busway (not in OHDM)**
+* **[Other highway features](http://wiki.openstreetmap.org/wiki/Map_Features#Other_highway_features) are not in OHDM**
+* Historic (of course :) )
+* Landuse
+* _Leisure - only polygones are in OHDM_
+* Man Made
+* Military
+* Natural
+* Office
+* Places
+* Power
+* Public Transport
+* Railway
+* Route
+* Shop 
+* **Sport (not in OHDM)**
+* **Tourism (not in OHDM)**
+* Waterway
+
+OHDM also stores [address tags](http://wiki.openstreetmap.org/wiki/Map_Features#Addresses).
+
+The following [annotations](http://wiki.openstreetmap.org/wiki/Map_Features#Annotation) are kept in OHDM
+* description
+* image
+* source (all variants)
+* url
+* website 
+* wikipedia
+
+
+
+
 
