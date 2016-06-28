@@ -45,7 +45,7 @@ The following [annotations](http://wiki.openstreetmap.org/wiki/Map_Features#Anno
 * image
 * source (all variants)
 * url
-* website 
+* website (is renamed in url in OHDM)
 * wikipedia
 
 All [name](http://wiki.openstreetmap.org/wiki/Map_Features#Name) tags are kept in OHDM.
