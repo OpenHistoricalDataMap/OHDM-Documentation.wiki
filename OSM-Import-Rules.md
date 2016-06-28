@@ -21,7 +21,7 @@ Following list shows what geometries are stores and which not. **Features in bol
 * **[Other highway features](http://wiki.openstreetmap.org/wiki/Map_Features#Other_highway_features) are not in OHDM**
 * Historic (of course :) )
 * Landuse
-* _Leisure - only polygones are in OHDM_
+* **Leisure  (not in OHDM)**
 * Man Made
 * Military
 * Natural
