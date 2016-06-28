@@ -9,6 +9,7 @@ Following list shows what geometries are stores and which not. **Features in bol
 * **Amenity (not in OHDM)**
 * _Barrier (but only cable_barrier, city_wall, ditch, fence, retaining_wall, tank_trap, wall)_ 
 * Boundary
+* **fireboundary (not in OHDM)**
 * Building
 * Craft
 * **Emergency (not in OHDM)**
