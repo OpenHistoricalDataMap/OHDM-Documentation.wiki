@@ -45,6 +45,11 @@ The following [annotations](http://wiki.openstreetmap.org/wiki/Map_Features#Anno
 * website 
 * wikipedia
 
+All [name](http://wiki.openstreetmap.org/wiki/Map_Features#Name) tags are kept in OHDM.
+
+No further data are stored in OHDM.
+
+
 
 
 
