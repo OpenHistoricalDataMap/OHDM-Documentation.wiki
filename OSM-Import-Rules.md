@@ -42,11 +42,13 @@ OHDM also stores [address tags](http://wiki.openstreetmap.org/wiki/Map_Features#
 
 The following [annotations](http://wiki.openstreetmap.org/wiki/Map_Features#Annotation) are kept in OHDM
 * description
-* image
+* image (is renamed in url in OHDM)
 * source (all variants)
-* url
+* url 
 * website (is renamed in url in OHDM)
-* wikipedia
+* wikipedia (is renamed in url in OHDM)
+
+(Internal annotation: OHDM stores urls which refer data source describing an historical object. Mime type of that url is described as well. Image, url, website and wikipedia are handled identically.)
 
 All [name](http://wiki.openstreetmap.org/wiki/Map_Features#Name) tags are kept in OHDM.
 
