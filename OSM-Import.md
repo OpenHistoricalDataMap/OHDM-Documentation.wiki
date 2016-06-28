@@ -1,5 +1,5 @@
 # Code
-<a href="https://github.com/OpenHistoricalDataMap/osmimport">Sourcecode des Imports auf GitHub</a>
+<a href="https://github.com/OpenHistoricalDataMap/osmimport">Sourcecode des Imports auf GitHub (deprecated)</a>
 
 # Links
 <ul>
@@ -10,9 +10,6 @@
 <a href="http://download.geofabrik.de/europe/germany.html">OSM-Files für Deutschland</a>
 </li>
 </ul>
-
-# Importer 2
-Es gibt einen <a href="https://github.com/OpenHistoricalDataMap/osmimporter2">zweiten Importer</a> für OSM-Daten.
 
 # Algorithmus
 ## Initialer Import / Update
