@@ -31,12 +31,13 @@ Following list shows what geometries are stores and which not. **Features in bol
 * Public Transport
 * Railway
 * Route
-* **Shop (not in OHDM)** 
-* Sport
+* _Shop (kept as building)_
+* _Sport (kept as building)_
 * **Tourism (not in OHDM)**
 * Waterway
 
-(Internal note: Those classifications are kept with the geometry. The following information are attached to the geographic object.)
+(Internal note: Those classifications are attached to the geographic object. There is a rendering style for
+each classification.)
 
 OHDM also stores [address tags](http://wiki.openstreetmap.org/wiki/Map_Features#Addresses).
 
