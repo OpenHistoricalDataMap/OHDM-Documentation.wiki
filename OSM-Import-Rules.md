@@ -39,6 +39,10 @@ Following list shows what geometries are stores and which not. **Features in bol
 (Internal note: Those classifications are attached to the geographic object. There is a rendering style for
 each classification.)
 
+* Historic person
+OHDM add a class _Historic person_. It's meant to connect (external) information with geometries (usually a point).
+That connection represents the fact the a historic person spent time at that place.
+
 OHDM also stores [address tags](http://wiki.openstreetmap.org/wiki/Map_Features#Addresses).
 
 The following [annotations](http://wiki.openstreetmap.org/wiki/Map_Features#Annotation) are kept in OHDM
