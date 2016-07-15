@@ -1,4 +1,4 @@
-![OHDM Datenbankmodell](www.sharksystem.net/ohdm/OHDM_Datenmodell.png)
+![OHDM Datenmodell](http://www.sharksystem.net/ohdm/OHDM_Datenmodell.png)
 
 # Prinzip
 In OHDM wird zwischen **geografischen Objekten** und deren **Geometrie** unterschieden.
