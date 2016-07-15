@@ -37,6 +37,18 @@ Lets summarize:
 * A geometry describes a geographic object
 * Relations between geographic objects and geometry can change over time. That makes up history.
 
+OHDM will have several source:
+* OSM will be major source for very young history. We are going to make an annual import
+of all OSM data
+* We are working on extracting geometries from digitized old maps
+* Volunteers can add information.
+
+OHDM will keep those source information. There are two tables: external users stores an id and
+a reference to source systems. We keep a (growing) list of source systems in another table.
+
+We keep source information on both. geometries and geographic objects.
+
+
 We are going to describe the tables of the OHDM data model.
 (Note, that model is used for OHDM editors and is source for
 the rendering data base. The [rendering data base](Rendering-data-base) is 
@@ -64,7 +76,7 @@ introduce mulitlingual aspects into OHDM.. in a subsequent edition.</td>
 </tr>
 <tr>
 <td>classification_id</td><td>bigint</td><td>It a foreign key that refers to an entry in the classification table.
-That table names all possible [classes of geographic object](OSM-Import-Rules), like _highways, rivers_ etc.</td>
+That table names all possible classes of geographic object, like _highways, rivers_ etc.</td>
 </tr>
 <tr>
 <td>source_user_id</td><td>bigint</td><td>Foreing key: refers to external users table that keeps information about
@@ -210,6 +222,49 @@ validity in time.
 </tr>
 <tr>
 <td>url_id</td><td>bigint</td><td>Foreign key: URL</td>
+</tr>
+</table>
+
+### external_systems
+Each line in this table describe a system that is source of our OHDM data.
+
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Typ</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>id</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
+<td>name</td><td>geometry</td><td>Systeme name</td>
+</tr>
+<tr>
+<td>description</td><td>geometry</td><td>Brief description</td>
+</tr>
+</table>
+
+### external_users
+Each line describes a user that was source of OHDM data.
+
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Typ</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>id</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
+<td>userid</td><td>bigint</td><td>Foreign key: user id in that external system (if available)</td>
+</tr>
+<tr>
+<td>username</td><td>character varying</td><td>Username (if available)</td>
+</tr>
+<tr>
+<td>external_system_id</td><td>bigint</td><td>Foreign key to external_system table: id of the external system</td>
 </tr>
 </table>
 
