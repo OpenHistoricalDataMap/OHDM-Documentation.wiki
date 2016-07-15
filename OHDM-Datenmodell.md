@@ -118,8 +118,13 @@ validity in time.
 </tr>
 <tr>
 <td>valid_since_offset</td><td>bigint</td><td>We need an offset to go back in time even before 3.00 b.c. which is the end of date</td>
+</tr>
+<tr>
 <td>valid_until_offset</td><td>bigint</td><td>We need an offset to go back in time even before 3.00 b.c. which is the end of date</td>
+<tr>
 <td>geoobject_id</td><td>bigint</td><td>Foreign key: Geoobject</td>
+</tr>
+<tr>
 <td>content_id</td><td>bigint</td><td>Foreign key: Content</td>
 </tr>
 </table>
