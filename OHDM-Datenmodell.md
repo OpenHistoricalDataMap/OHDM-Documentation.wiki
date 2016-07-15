@@ -31,28 +31,18 @@ An obelisk can be found in the centre of Paris. That obelisk wath brought from E
 19. century. The object (geographic object) is the same. Its geometry (position) has
 changed.
 
-In OHDM wird zwischen **geografischen Objekten** und deren **Geometrie** unterschieden.
+Lets summarize:
+* Geographic objects are things that have a footprint on earth.
+* Geographic objects have a geometry.
+* A geometry describes a geographic object
+* Relations between geographic objects and geometry can change over time. That makes up history.
 
-Ein geografisches Objekt ist etwas, das zu ein bestimmten Zeit auf der Erde verortet werden kann.
-Nehmen wir als Beispiel unsere Hochschule für Technik und Wirtschaft (HTW) in Berlin. Sie ist ein
-geografisches Objekt. Die HTW Berlin hat mehrer Gebäude, z.B. auf dem Campus Wilhelminenhofstraße.
-Viele Arbeiten an OHDM finden tatsächlich in den Laboren und Seminarräumen im Gebäude C statt.
+We are going to describe the tables of the OHDM data model.
+(Note, that model is used for OHDM editors and is source for
+the rendering data base. The rendering database is optimized
+for it use by [GeoServer](http://geoserver.org/).)
 
-Das Gebäude lässt sich mittels einer Geometrie darstellen - konkret einem Polygon. In OHDM werden die Punkte des Polygons mit Koordinaten (Länge, Breite) des geografischen Systems, konkret WGS84, beschrieben.
-
-Es existiert eine Beziehung zwischen dem geografischen Objekt HTW/Wilhelminenhofstraße/Gebäude C und dessen Geometrie. Diese Beziehung ist zeitlicher Natur. Man kann sagen: Seit dem Jahr 2012 ist in dem Gebäude - beschrieben durch seine Geometrie - die HTW Berlin. Vor Jahren war das gleiche Gebäude aber Teil des Kabelwerkes Oberspree. Die Geometrie hat sich seitdem nicht verändert, wohl aber das geografische Objekt.
-
-Geografische Objekte haben oft Beziehungen zu vielen Geometrien: die HTW umfasst mehrere Campi auf denen eine Anzahl von Gebäuden steht. Geografische Objekte können aber auch weitere geografische Objekte beinhalten: Wollte man die Verwaltung des Landes Berlins beschreiben, so umfasst diese mehrere Senatsverwaltungen, die wiederum eine Reihe von Gebäuden umfassen.
-
-Es ist also festzuhalten:
-* Geografische Objekte sind Dinge, die auf der Erde lokalisiert werden können
-* Geografischen Objekten lässt sich (wenigstens) eine Geoemtrie zuordnen
-* Geometrien lassen sich geografische Objekten zuordenen
-* Die Beziehung zwischen Geometrie und geografischem Objekt ist immer zeitlicher Natur
-
-Im folgenden werden die Tabellen beschrieben, die dieses Prinzip in der OHDM-DB umsetzen.
-
-## Tabellenstruktur OHDM
+## OHDM tables
 
 ### geographic_objects
 Diese Tabelle beinhaltet die geografischen Objekte von OHDM.
