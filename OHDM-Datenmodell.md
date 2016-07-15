@@ -45,8 +45,9 @@ for it use by [GeoServer](http://geoserver.org/).)
 
 ## OHDM tables
 
-### geographic_objects
-Diese Tabelle beinhaltet die geografischen Objekte von OHDM.
+### geoobjects
+All geographic objects (which ever existed) are stored in that 
+table.
 
 <table border="1">
 <tr>
@@ -58,10 +59,12 @@ Diese Tabelle beinhaltet die geografischen Objekte von OHDM.
 <td>id</td><td>bigint</td><td>primary key</td>
 </tr>
 <tr>
-<td>id_external_sources</td><td>bigint</td><td>Verweis auf eine Externe Quelle, wenn die Daten denn importiert wurden</td>
+<td>name</td><td>character varying</td><td>Each object has got a name. (We are going to
+introduce mulitlingual aspects into OHDM.. in a subsequent edition.</td>
 </tr>
 <tr>
-<td>id_source</td><td>bigint</td><td>Konkrete ID in der externen Quelle, wenn vorhanden</td>
+<td>classification_id</td><td>bigint</td><td>It a foreign key that refers to an entry in the classification table.
+That table names all possible classes of geographic object, like _highways, rivers_ etc.</td>
 </tr>
 <tr>
 <td>timestamp</td><td>timestamp</td><td>Zeitpunkt des Anlegens dieses Eintrags</td>
