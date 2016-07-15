@@ -72,6 +72,36 @@ source of those information. Might be people or organizations.</td>
 </tr>
 </table>
 
+### classification
+Each geographic object must be classified. Classification describes type (and subtype) of
+the object. Object-classification is a n-1 relation: Each object has onlyl one class but
+each class can have multiple objects. Of course, there can be numerous highways but each
+object can only be e.g. either a highway or a river.
+
+Classification can change over time. In that case, a new object must be created which
+get that new classification. (We had some discussion about that point. That's our
+decision).
+
+The table contains classes and subclasses which are actually a subset of OSM 
+map features, see [our OSM-Import-Rules](OSM-Import-Rules).
+
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Typ</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>classcode</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
+<td>class</td><td>character varying</td><td>name of a class of object</td>
+</tr>
+<tr>
+<td>subclass</td><td>bytea</td><td>name of a subclass</td>
+</tr>
+</table>
+
 ### content
 OHDM allows to attach arbitrary content to geographic objects.
 That table contains the content. Relation between content and object depends on
