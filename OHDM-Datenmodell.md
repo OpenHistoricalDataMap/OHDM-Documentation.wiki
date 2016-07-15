@@ -64,10 +64,11 @@ introduce mulitlingual aspects into OHDM.. in a subsequent edition.</td>
 </tr>
 <tr>
 <td>classification_id</td><td>bigint</td><td>It a foreign key that refers to an entry in the classification table.
-That table names all possible classes of geographic object, like _highways, rivers_ etc.</td>
+That table names all possible [classes of geographic object](OSM-Import-Rules), like _highways, rivers_ etc.</td>
 </tr>
 <tr>
-<td>timestamp</td><td>timestamp</td><td>Zeitpunkt des Anlegens dieses Eintrags</td>
+<td>source_user_id</td><td>bigint</td><td>Foreing key: refers to external users table that keeps information about
+source of those information. Might be people or organizations.</td>
 </tr>
 <tr>
 <td>attributes</td><td>hstore</td><td>zeitlich unveränderliche Attribute des Geoobjektes</td>
