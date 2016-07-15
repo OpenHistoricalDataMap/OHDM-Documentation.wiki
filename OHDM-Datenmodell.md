@@ -205,6 +205,7 @@ Multipoints are allowed.
 <tr>
 <td>point</td><td>geometry</td><td>The point</td>
 </tr>
+</table>
 
 ### lines
 Similar to points but for lines.
@@ -222,6 +223,7 @@ Multilines are allowed.
 <tr>
 <td>line</td><td>geometry</td><td>The line</td>
 </tr>
+</table>
 
 ### polygones
 Similar to points but for lines.
@@ -239,6 +241,7 @@ Multipolygones are allowed.
 <tr>
 <td>polygone</td><td>geometry</td><td>The polygone</td>
 </tr>
+</table>
 
 ### geoobject_geometry
 WE have already discussed the temporal relationsship between 
