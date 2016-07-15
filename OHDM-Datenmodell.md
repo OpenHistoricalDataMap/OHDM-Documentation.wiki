@@ -73,6 +73,9 @@ source of those information. Might be people or organizations.</td>
 </table>
 
 ### content
+OHDM allows to attach arbitrary content to geographic objects.
+That table contains the content. Relation between content and object depends on
+time of course. There is another table the represents that relationship.
 
 <table border="1">
 <tr>
@@ -94,3 +97,29 @@ source of those information. Might be people or organizations.</td>
 </tr>
 </table>
 
+### geoobject_content
+That table describes relationsship between content and objects and 
+validity in time.
+
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Typ</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>id</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
+<td>valid_since</td><td>date</td><td>First date that content is valid for that object</td>
+</tr>
+<tr>
+<td>valid_until</td><td>date</td><td>Last date that content is valid for that object</td>
+</tr>
+<tr>
+<td>valid_since_offset</td><td>bigint</td><td>We need an offset to go back in time even before 3.00 b.c. which is the end of date</td>
+<td>valid_until_offset</td><td>bigint</td><td>We need an offset to go back in time even before 3.00 b.c. which is the end of date</td>
+<td>geoobject_id</td><td>bigint</td><td>Foreign key: Geoobject</td>
+<td>content_id</td><td>bigint</td><td>Foreign key: Content</td>
+</tr>
+</table>
