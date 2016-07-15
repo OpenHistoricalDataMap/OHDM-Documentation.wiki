@@ -72,78 +72,25 @@ source of those information. Might be people or organizations.</td>
 </tr>
 </table>
 
-### multipoint_geom
+### content
 
 <table border="1">
 <tr>
 <th>Name</th>
-<th>Type</th>
-<th>Bedeutung</th>
+<th>Typ</th>
+<th>Description</th>
 </tr>
 <tr>
-<td>id_multipoint_geom</td><td>bigint</td><td>primary key</td>
+<td>id</td><td>bigint</td><td>primary key</td>
 </tr>
 <tr>
-<td>multipoint_geom</td><td>geometry</td><td>Multipoint</td>
+<td>name</td><td>character varying</td><td>a name of that content</td>
 </tr>
 <tr>
-<td>changed_timestamp</td><td>timestamp</td><td>Letzte Änderung</td>
+<td>value</td><td>bytea</td><td>Arbitrary content of arbitrary format</td>
+</tr>
+<tr>
+<td>mime type</td><td>character varying</td><td>MIME type of that content</td>
 </tr>
 </table>
 
-### multilinestring_geom
-
-<table border="1">
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th>Bedeutung</th>
-</tr>
-<tr>
-<td>id_multilinestring_geom</td><td>bigint</td><td>primary key</td>
-</tr>
-<tr>
-<td>multilinestring_geom</td><td>geometry</td><td>Multilinestring</td>
-</tr>
-<tr>
-<td>changed_timestamp</td><td>timestamp</td><td>Letzte Änderung</td>
-</tr>
-</table>
-
-### multipolygon_geom
-
-<table border="1">
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th>Bedeutung</th>
-</tr>
-<tr>
-<td>id_multipolygon_geom</td><td>bigint</td><td>primary key</td>
-</tr>
-<tr>
-<td>multipolygon_geom</td><td>geometry</td><td>Multipolygone</td>
-</tr>
-<tr>
-<td>changed_timestamp</td><td>timestamp</td><td>Letzte Änderung</td>
-</tr>
-</table>
-
-### geometrycollection_geom (Tabelle ist unklar - entfernen?)
-
-<table border="1">
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th>Bedeutung</th>
-</tr>
-<tr>
-<td>id_geometrycollection_geom</td><td>bigint</td><td>primary key</td>
-</tr>
-<tr>
-<td>geometrycollection_geom</td><td>bigint</td><td>Geometriecollection</td>
-</tr>
-<tr>
-<td>changed_timestamp</td><td>timestamp</td><td>Letzte Änderung</td>
-</tr>
-</table>
