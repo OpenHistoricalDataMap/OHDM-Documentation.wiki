@@ -290,6 +290,10 @@ Multipoints are allowed.
 <tr>
 <td>point</td><td>geometry</td><td>The point</td>
 </tr>
+<tr>
+<td>source_user_id</td><td>bigint</td><td>Foreing key: refers to external users table that keeps information about
+source of those information. Might be people or organizations.</td>
+</tr>
 </table>
 
 ### lines
@@ -308,6 +312,10 @@ Multilines are allowed.
 <tr>
 <td>line</td><td>geometry</td><td>The line</td>
 </tr>
+<tr>
+<td>source_user_id</td><td>bigint</td><td>Foreing key: refers to external users table that keeps information about
+source of those information. Might be people or organizations.</td>
+</tr>
 </table>
 
 ### polygones
@@ -325,6 +333,10 @@ Multipolygones are allowed.
 </tr>
 <tr>
 <td>polygone</td><td>geometry</td><td>The polygone</td>
+</tr>
+<tr>
+<td>source_user_id</td><td>bigint</td><td>Foreing key: refers to external users table that keeps information about
+source of those information. Might be people or organizations.</td>
 </tr>
 </table>
 
