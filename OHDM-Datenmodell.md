@@ -19,6 +19,17 @@ even[highly militarized borders become a park](https://www.bund.net/index.php?id
 
 A geometry describes shape, position of something that has a footprint on mother earth.
 
+Each geographic object is described by a geometry. A geometry describes aspects of a
+geographic object. A geometry can describe several geographic objects when time is passing
+by as to be seen with the cloisture.
+
+A geographic object can change geometry. A building can be extended. Offices of a company
+can change their position. We assume those offices the _same_ geographic object with 
+a changed geometry.
+
+An obelisk can be found in the centre of Paris. That obelisk wath brought from Egypt in
+19. century. The object (geographic object) is the same. Its geometry (position) has
+changed.
 
 In OHDM wird zwischen **geografischen Objekten** und deren **Geometrie** unterschieden.
 
