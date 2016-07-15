@@ -5,6 +5,20 @@ standards. Take it as a sketch right now:
 
 # Principle
 OHDM distinguishes between _geometry_ and _geographic objects_.
+We store objects in OHDM which have a footprint on mother earth.
+Those object have got a *geometry*. That describes e.g. shape and 
+position of theat object. The *geographic object* has more features, though.
+
+It has a name. It can be classified. An object can be e.g. a highway, a 
+building, a river or just a stop of a bus in public transport.
+
+A classification can change, though. A residential way can become a larger highway.
+A building can change its usage. Sometimes a cloister becomes a school. Sometimes
+a universities a lodged into a building that used to be a factury. Sometime,
+even[highly militarized borders become a park](https://www.bund.net/index.php?id=21228).
+
+A geometry describes shape, position of something that has a footprint on mother earth.
+
 
 In OHDM wird zwischen **geografischen Objekten** und deren **Geometrie** unterschieden.
 
