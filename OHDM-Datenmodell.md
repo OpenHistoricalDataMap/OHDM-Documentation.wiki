@@ -39,7 +39,8 @@ Lets summarize:
 
 We are going to describe the tables of the OHDM data model.
 (Note, that model is used for OHDM editors and is source for
-the rendering data base. The rendering database is optimized
+the rendering data base. The [rendering data base](Rendering-data-base) is 
+optimized
 for it use by [GeoServer](http://geoserver.org/).)
 
 ## OHDM tables
