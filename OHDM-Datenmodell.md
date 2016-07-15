@@ -201,6 +201,8 @@ Multipoints are allowed.
 </tr>
 <tr>
 <td>id</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
 <td>point</td><td>geometry</td><td>The point</td>
 </tr>
 
@@ -216,6 +218,8 @@ Multilines are allowed.
 </tr>
 <tr>
 <td>id</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
 <td>line</td><td>geometry</td><td>The line</td>
 </tr>
 
@@ -231,6 +235,8 @@ Multipolygones are allowed.
 </tr>
 <tr>
 <td>id</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
 <td>polygone</td><td>geometry</td><td>The polygone</td>
 </tr>
 
