@@ -52,8 +52,8 @@ table.
 <table border="1">
 <tr>
 <th>Name</th>
-<th>Type</th>
-<th>Bedeutung</th>
+<th>Typ</th>
+<th>Description</th>
 </tr>
 <tr>
 <td>id</td><td>bigint</td><td>primary key</td>
@@ -126,5 +126,58 @@ validity in time.
 </tr>
 <tr>
 <td>content_id</td><td>bigint</td><td>Foreign key: Content</td>
+</tr>
+</table>
+
+### url
+OHDM allows to attach arbitrary content to geographic objects.
+That content can either kept in the OHDM data base or outside.
+URL table keeps references to information outside OHDM. The
+geoobject_url table represents relationship between geoobject
+and those external information.
+
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Typ</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>id</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
+<td>url</td><td>character varying</td><td>The URL</td>
+</tr>
+</table>
+
+### url_content
+That table describes relationsship between url and objects and 
+validity in time.
+
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Typ</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>id</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
+<td>valid_since</td><td>date</td><td>First date that url is valid for that object</td>
+</tr>
+<tr>
+<td>valid_until</td><td>date</td><td>Last date that url is valid for that object</td>
+</tr>
+<tr>
+<td>valid_since_offset</td><td>bigint</td><td>Offset to go beack to stone age.</td>
+</tr>
+<tr>
+<td>valid_until_offset</td><td>bigint</td><td>Offset to go beack to stone age.</td>
+<tr>
+<td>geoobject_id</td><td>bigint</td><td>Foreign key: Geoobject</td>
+</tr>
+<tr>
+<td>url_id</td><td>bigint</td><td>Foreign key: URL</td>
 </tr>
 </table>
