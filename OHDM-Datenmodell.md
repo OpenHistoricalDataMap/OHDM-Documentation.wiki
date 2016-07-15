@@ -70,9 +70,6 @@ That table names all possible [classes of geographic object](OSM-Import-Rules), 
 <td>source_user_id</td><td>bigint</td><td>Foreing key: refers to external users table that keeps information about
 source of those information. Might be people or organizations.</td>
 </tr>
-<tr>
-<td>attributes</td><td>hstore</td><td>zeitlich unveränderliche Attribute des Geoobjektes</td>
-</tr>
 </table>
 
 Missing: Referenz auf Erzeuger des Eintrags.
