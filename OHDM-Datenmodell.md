@@ -98,7 +98,7 @@ map features, see [our OSM-Import-Rules](OSM-Import-Rules).
 <td>class</td><td>character varying</td><td>name of a class of object</td>
 </tr>
 <tr>
-<td>subclass</td><td>bytea</td><td>name of a subclass</td>
+<td>subclass</td><td>character varying</td><td>name of a subclass</td>
 </tr>
 </table>
 
