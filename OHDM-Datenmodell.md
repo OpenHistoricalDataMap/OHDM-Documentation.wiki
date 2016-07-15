@@ -1,6 +1,11 @@
+The following sketch of the data model is going to be redrawn to satisfy
+standards. Take it as a sketch right now:
+
 ![OHDM Datenmodell](http://www.sharksystem.net/ohdm/OHDM_Datenmodell.png)
 
-# Prinzip
+# Principle
+OHDM distinguishes between _geometry_ and _geographic objects_.
+
 In OHDM wird zwischen **geografischen Objekten** und deren **Geometrie** unterschieden.
 
 Ein geografisches Objekt ist etwas, das zu ein bestimmten Zeit auf der Erde verortet werden kann.
