@@ -174,6 +174,7 @@ validity in time.
 </tr>
 <tr>
 <td>valid_until_offset</td><td>bigint</td><td>Offset to go beack to stone age.</td>
+</tr>
 <tr>
 <td>geoobject_id</td><td>bigint</td><td>Foreign key: Geoobject</td>
 </tr>
@@ -232,3 +233,60 @@ Multipolygones are allowed.
 <td>id</td><td>bigint</td><td>primary key</td>
 <td>polygone</td><td>geometry</td><td>The polygone</td>
 </tr>
+
+### geoobject_geometry
+WE have already discussed the temporal relationsship between 
+geographic objects and geometries. That table actually 
+keeps those information. Each lines describes when that
+relationship was true. In other words, it describes when
+an object had that shape and position as described by the
+geometry.
+
+That table allows also to describe a relationsship between
+two _geographic objects_. Sometimes, objects have a relationsship.
+E.g. a company can have a subsidiary company. Those, the 
+subsidiary company _is a part of_ the huger company. 
+Each geometry of the subsidiary company is also a geometry
+of the mother company. Those relationsship have temporal aspects.
+(E.g. there was once a fusion between Daimler and Crysler. They
+split again years later.) OHDM allows to describe those kinds
+of relationsships.
+
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Typ</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>id</td><td>bigint</td><td>primary key</td>
+</tr>
+<tr>
+<td>id_geoobject_source</td><td>bigint</td><td>Forein key: The geographic object that has a connection
+the either geometry (geometries) or other geographic objects</td>
+</tr>
+<tr>
+<td>id_point</td><td>bigint</td><td>Forein key: Point that describes the geographic object</td>
+</tr>
+<tr>
+<td>id_line</td><td>bigint</td><td>Forein key: Line that describes the geographic object</td>
+</tr>
+<tr>
+<td>id_polygone</td><td>bigint</td><td>Forein key: Polygone that describes the geographic object</td>
+</tr>
+<tr>
+<td>id_geoobject_target</td><td>bigint</td><td>Forein key: Another geographic object that is part of the source object. That could be the subsidiary conpany in our previous example</td>
+</tr>
+<tr>
+<td>valid_since</td><td>date</td><td>First date that relationsship is valid</td>
+</tr>
+<tr>
+<td>valid_until</td><td>date</td><td>Last date that relationsship is valid</td>
+</tr>
+<tr>
+<td>valid_since_offset</td><td>bigint</td><td>Offset to go beack to stone age.</td>
+</tr>
+<tr>
+<td>valid_until_offset</td><td>bigint</td><td>Offset to go beack to stone age.</td>
+</tr>
+</table>
