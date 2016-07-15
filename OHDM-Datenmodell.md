@@ -143,20 +143,6 @@ and those external information.
 <th>Description</th>
 </tr>
 <tr>
-<td>1</td>
-<td>2</td>
-<td>3</td>
-<td>4</td>
-</tr>
-</table>
-
-<table border="1">
-<tr>
-<th>Name</th>
-<th>Typ</th>
-<th>Description</th>
-</tr>
-<tr>
 <td>id</td><td>bigint</td><td>primary key</td>
 </tr>
 <tr>
@@ -195,3 +181,54 @@ validity in time.
 <td>url_id</td><td>bigint</td><td>Foreign key: URL</td>
 </tr>
 </table>
+
+### points
+The points table contains all geometrical description which descibe a single point.
+Each point in that table describe the actual position of at least one geographic
+object that was valid at least a single day. In other words: That table _does not_
+contain points which are only required to describe a line or polygone. At least
+one object can be found that existed on that point and was worth to be stored in
+OHDM.
+
+Multipoints are allowed.
+
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Typ</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>id</td><td>bigint</td><td>primary key</td>
+<td>point</td><td>geometry</td><td>The point</td>
+</tr>
+
+### lines
+Similar to points but for lines.
+Multilines are allowed.
+
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Typ</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>id</td><td>bigint</td><td>primary key</td>
+<td>line</td><td>geometry</td><td>The line</td>
+</tr>
+
+### polygones
+Similar to points but for lines.
+Multipolygones are allowed.
+
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Typ</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>id</td><td>bigint</td><td>primary key</td>
+<td>polygone</td><td>geometry</td><td>The polygone</td>
+</tr>
