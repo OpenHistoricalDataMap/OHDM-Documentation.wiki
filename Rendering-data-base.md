@@ -23,7 +23,7 @@ _basic_ layer - which becomes standard layer for our OHDM WMS server.
 
 ## Version 0 (zero)
 In the first (or zero) version, rendering only uses a very small set of available annotations.
-Each rendering table include
+Each rendering table includes
 
 * geometry
 * subclass number ([see OHDM classification](https://github.com/OpenHistoricalDataMap/OHDM/wiki/OHDM-Datenmodell#classification))
@@ -31,4 +31,5 @@ Each rendering table include
 * valid_since
 * valid_until
 
+That version 0 is just a start to set up our GeoServer and to test the whole system. More sophisticated versions will follow.
 
