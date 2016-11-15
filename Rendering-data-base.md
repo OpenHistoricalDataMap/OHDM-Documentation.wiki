@@ -26,7 +26,7 @@ In the first (or zero) version, rendering only uses a very small set of availabl
 Each rendering table includes
 
 * depending on what that table is dealing with: point | line | polygone (type is always geometry).
-* subclass number ([see OHDM classification](https://github.com/OpenHistoricalDataMap/OHDM/wiki/OHDM-Datenmodell#classification))
+* subclass name ([see OHDM classification](https://github.com/OpenHistoricalDataMap/OHDM/wiki/OHDM-Datenmodell#classification))
 * name
 * valid_since
 * valid_until
