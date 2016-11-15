@@ -26,7 +26,9 @@ In the first (or zero) version, rendering only uses a very small set of availabl
 Each rendering table include
 
 * geometry
-* subclass number ([see OHDM classification](https://github.com/OpenHistoricalDataMap/OHDM/wiki/OHDM-Datenmodell#classification)
+* subclass number ([see OHDM classification](https://github.com/OpenHistoricalDataMap/OHDM/wiki/OHDM-Datenmodell#classification))
 * name
-* url (first one, can be empty)
+* valid_since
+* valid_until
+
 
