@@ -20,3 +20,13 @@ layer. All those layers are combined to a _geological_ layer.
 
 Each of those (group) layers is offered with GeoServer as WMS. Another group layer combines all layers and is called
 _basic_ layer - which becomes standard layer for our OHDM WMS server.
+
+## Version 0 (zero)
+In the first (or zero) version, rendering only uses a very small set of available annotations.
+Each rendering table include
+
+* geometry
+* subclass number ([see OHDM classification](https://github.com/OpenHistoricalDataMap/OHDM/wiki/OHDM-Datenmodell#classification)
+* name
+* url (first one, can be empty)
+
