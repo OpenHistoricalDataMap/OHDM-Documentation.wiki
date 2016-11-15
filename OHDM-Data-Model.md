@@ -15,7 +15,7 @@ building, a river or just a stop of a bus in public transport.
 A classification can change, though. A residential way can become a larger highway.
 A building can change its usage. Sometimes a cloister becomes a school. Sometimes
 a universities a lodged into a building that used to be a factury. Sometime,
-even[highly militarized borders become a park](https://www.bund.net/index.php?id=21228).
+even [highly militarized borders become a park](https://www.bund.net/index.php?id=21228).
 
 A geometry describes shape, position of something that has a footprint on mother earth.
 
