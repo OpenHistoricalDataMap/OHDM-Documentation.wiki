@@ -7,9 +7,9 @@ That data model has no redundancy but is hardly basis of a rendering process.
 For that reason, we have a rendering data base which is filled from OHDM data. That's not
 a very new idea, though. It's simply state of the art.
 
-The idea is very simple. We follow OSM in some way and create a table for each imported (and supported)
-major frature (see [OSM-Import-Rules](OSM-Import-Rules)) and geometries. Thus, there is a table
-for all lines describing highways of any kind. E.g. geological things can be either geometry. There
+The idea is very simple. We follow OSM in some way and create a tables for each imported (and supported)
+major feature (see [OSM-Import-Rules](OSM-Import-Rules)) and geometries. Thus, there is a table
+for all lines describing highways of any kind, e.g. geological things can be either geometry. There
 are three tables: geological_points, geological_lines and geological_polygones.
 
 We use [GeoServer](http://geoserver.org/)to produce maps. For each table there is a style, e.g.
