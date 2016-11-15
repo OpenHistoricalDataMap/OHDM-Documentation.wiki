@@ -12,13 +12,10 @@ major feature (see [OSM-Import-Rules](OSM-Import-Rules)) and geometries. Thus, t
 for all lines describing highways of any kind, e.g. geological things can be either geometry. There
 are three tables: geological_points, geological_lines and geological_polygones.
 
-We use [GeoServer](http://geoserver.org/)to produce maps. For each table there is a style, e.g.
+We use [GeoServer](http://geoserver.org/) to produce maps. For each table there is a style, e.g.
 for geological_points. Each style is associated with a layer and layers can be combined to a 
 layer group. There is a e.g. geological_points layer but also a geological_lines and geological_polygones
 layer. All those layers are combined to a _geological_ layer.
 
-Each of those (group) layers is offered with GeoServer as WMS. Another group layer combines all layers ans is called
-_basic_ layer - which is a kind of standard layer for each WMS server.
-
-Our work right now is to produce nice styles and to invent different styles for different ages. 
-Interesting work btw.
+Each of those (group) layers is offered with GeoServer as WMS. Another group layer combines all layers and is called
+_basic_ layer - which becomes standard layer for our OHDM WMS server.
