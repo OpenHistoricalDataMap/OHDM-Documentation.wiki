@@ -66,6 +66,6 @@ geht online <a href="http://www.uni-erfurt.de/projekte/globmaplab/">Projekt Glob
 <ul>
 <li>
 <a href="http://linkedgeodata.org">linkedgeodata.org</a>
-<a href="http://linkedgeodata.org">linkedgeodata.org</a>
+<a href="http://wiki.dbpedia.org/">dbpedia</a>
 </li>
 </ul>
