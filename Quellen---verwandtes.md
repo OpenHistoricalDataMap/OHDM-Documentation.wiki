@@ -66,7 +66,8 @@ geht online <a href="http://www.uni-erfurt.de/projekte/globmaplab/">Projekt Glob
 <ul>
 <li>
 <a href="http://linkedgeodata.org">linkedgeodata.org</a>
-<a href="http://wiki.dbpedia.org/">dbpedia</a>
-<a href="http://histosm.org">HistOSM</a>
+<a href="http://wiki.dbpedia.org/">DBpedia</a>
+<a href="http://histosm.org">HistOSM (historische Daten in OSM)</a>
+<a href="http://www.geog.uni-heidelberg.de/gis/hei_map.html">HeiMap</a>
 </li>
 </ul>
