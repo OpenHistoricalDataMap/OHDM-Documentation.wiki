@@ -61,3 +61,11 @@ geht online <a href="http://www.uni-erfurt.de/projekte/globmaplab/">Projekt Glob
 <li><a href="http://jump-pilot.sourceforge.net/index.html">OpenJUMP GIS</a></li>
 </dd>
 </dl>
+
+<h3>Verwandtes und Interessantes</h3>
+<ul>
+<li>
+<a href="http://linkedgeodata.org">linkedgeodata.org</a>
+<a href="http://linkedgeodata.org">linkedgeodata.org</a>
+</li>
+</ul>
