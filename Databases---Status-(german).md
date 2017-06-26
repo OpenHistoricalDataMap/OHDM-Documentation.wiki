@@ -32,13 +32,21 @@ Status (schema):
 Enthalten die OHDM und Rendering Tabelle. Die OHDM-Tabelle sind jeweils im 
 Schema ohdm, die Rendering Tabelle im Schema public.
 
-## ohdm_test
-Schema germany (!) gefüllt mit germany durch revision ??
+## ohdm_public
+nur Testdaten.. wird derzeit gefüllt mit germany, dann planet, wenn osm->inter läuft
 
-**Achtung: Die aktuellen Styles arbeiten über dieser Datenbank. Wechsel auf public geplant**
+Demo-Datenbank.
 
 ## ohdm_integration
 Schema berlin (!) gefüllt mit berlin durch revision ??
 
-## ohdm_public
-nur Testdaten..
+Vor allem für die Arbeiten mit den Schemata und Test der Generierung von
+Rendering Tabellen.
+
+## ohdm_test
+Schema germany (!) gefüllt mit germany durch revision ??
+**Achtung: Die aktuellen Styles arbeiten über dieser Datenbank. Wechsel auf public geplant**
+
+Soll vor allem für den Test der Imports dienen. Plan: Je Bug/Issue ein Schema anlegen,
+auf dem gearbeitetet wird. Nach Fix Schema löschen.
+
