@@ -5,7 +5,7 @@ Status (last edit: 26.6.)
 * seit 22.6. Inter->OHDM (Germany) in die ohdm_public mit revision ??
 * seit 26.6. OSM->Inter (planet) test ob relations durchlaufen (siehe bugreport) in die inter/planet mit revision 252
 
-Folgender Zustand soll asap hergestellt werden:
+Folgender Schritte sind asap dran:
 * auf public ist ohdm/rendering mit germany zur Demonstration der aktuellen Styles.
 Austausch mit planet asap.
 
