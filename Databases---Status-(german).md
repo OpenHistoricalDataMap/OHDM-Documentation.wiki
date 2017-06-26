@@ -9,9 +9,9 @@ Status (last edit: 26.6.)
 Enthält die Zwischendatenbanken der OSM Importe.
 
 Status (schema):
-**berlin** - gefüllt mit build ??
-**germany**  - gefüllt mit build ??
-**planet** - wird testweise befüllt mit revision 252
+* **berlin** - gefüllt mit build ??
+* **germany**  - gefüllt mit build ??
+* **planet** - wird testweise befüllt mit revision 252
 
 # OHDM / Rendering
 Enthalten die OHDM und Rendering Tabelle. Die OHDM-Tabelle sind jeweils im 
