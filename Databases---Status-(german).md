@@ -18,12 +18,12 @@ Enthalten die OHDM und Rendering Tabelle. Die OHDM-Tabelle sind jeweils im
 Schema ohdm, die Rendering Tabelle im Schema public.
 
 ## ohdm_test
-gefüllt mit germany durch revision ??
+Schema germany (!) gefüllt mit germany durch revision ??
 
 **Achtung: Die aktuellen Styles arbeiten über dieser Datenbank. Wechsel auf public geplant**
 
 ## ohdm_integration
-gefüllt mit berlin durch revision ??
+Schema berlin (!) gefüllt mit berlin durch revision ??
 
 ## ohdm_public
 nur Testdaten..
