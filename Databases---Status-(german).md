@@ -5,6 +5,21 @@ Status (last edit: 26.6.)
 * seit 22.6. Inter->OHDM (Germany) in die ohdm_public mit revision ??
 * seit 26.6. OSM->Inter (planet) test ob relations durchlaufen (siehe bugreport) in die inter/planet mit revision 252
 
+Folgender Zustand soll asap hergestellt werden:
+* auf public ist ohdm/rendering mit germany zur Demonstration der aktuellen Styles.
+Austausch mit planet asap.
+
+* auf test mit der Zeitdimension arbeiten.
+
+* auf integration Bugfixing Inter->OHDM
+Test und Integration tauschen damit noch eine kurze Zeit die Rollen.
+Die Imports Inter->OHDM dauern Tage.
+Wir haben aber Testdaten auf der Test-DB. Damit lässt sich für die Styles
+arbeiten. Integration muss sowieso neu befüllt werden und kann daher als Test
+dienen. Wechsel auch hier asap.
+
+* Rollentausch von Test und Integration DB
+
 # Intermediate
 Enthält die Zwischendatenbanken der OSM Importe.
 
