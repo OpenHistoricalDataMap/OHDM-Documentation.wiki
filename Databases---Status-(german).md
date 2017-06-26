@@ -2,7 +2,7 @@ Auf dem Server laufen vier Datenbanken.
 Status (last edit: 26.6.)
 
 # laufende Tests - imports
-* seit 22.6. Inter->OHDM (Germany) in die ohdm_public mit revision ??
+* seit 24.6. Inter->OHDM (Germany) in die ohdm_public mit revision ??
 * seit 26.6. OSM->Inter (planet) test ob relations durchlaufen (siehe bugreport) in die inter/planet mit revision 252
 
 Folgender Schritte sind asap dran:
