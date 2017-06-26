@@ -9,8 +9,8 @@ Status (last edit: 26.6.)
 Enthält die Zwischendatenbanken der OSM Importe.
 
 Status (schema):
-* **berlin** - gefüllt mit build ??
-* **germany**  - gefüllt mit build ??
+* **berlin** - gefüllt mit revision ??
+* **germany**  - gefüllt mit revision ??
 * **planet** - wird testweise befüllt mit revision 252
 
 # OHDM / Rendering
@@ -19,6 +19,7 @@ Schema ohdm, die Rendering Tabelle im Schema public.
 
 ## ohdm_test
 gefüllt mit germany durch revision ??
+
 **Achtung: Die aktuellen Styles arbeiten über dieser Datenbank. Wechsel auf public geplant**
 
 ## ohdm_integration
