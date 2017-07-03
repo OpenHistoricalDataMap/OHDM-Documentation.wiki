@@ -1,12 +1,16 @@
 Auf dem Server laufen vier Datenbanken
 
 # Intermediate DB
+Enthält die Zwischendatenbanken der OSM Importe.
+Status: (Zahl nennt die Revision bzw. die Version der Importsoftware)
 
 Berlin | Germany | Planet 
 --: | --: | --: 
 258 (done 3.7.) | 258 done (2.7.) | 258: done (2.7.)
 
 # OHDM / Rendering DB
+Enthalten die OHDM und Rendering Tabelle. Die OHDM-Tabelle sind jeweils im 
+Schema ohdm, die Rendering Tabelle im Schema public.
 
 Schema / Database | Test DB | Integration DB | Public DB
 :--: | --: | --: | --: 
@@ -30,34 +34,3 @@ arbeiten. Integration muss sowieso neu befüllt werden und kann daher als Test
 dienen. Wechsel auch hier asap.
 
 * Rollentausch von Test und Integration DB
-
-# Intermediate
-Enthält die Zwischendatenbanken der OSM Importe.
-
-Status (schema):
-* **berlin** - gefüllt mit revision ??
-* **germany**  - gefüllt mit revision ??
-* **planet** - wird testweise befüllt mit revision 252
-
-# OHDM / Rendering
-Enthalten die OHDM und Rendering Tabelle. Die OHDM-Tabelle sind jeweils im 
-Schema ohdm, die Rendering Tabelle im Schema public.
-
-## ohdm_public
-nur Testdaten.. wird derzeit gefüllt mit germany, dann planet, wenn osm->inter läuft
-
-Demo-Datenbank.
-
-## ohdm_integration
-Schema berlin (!) gefüllt mit berlin durch revision ??
-
-Vor allem für die Arbeiten mit den Schemata und Test der Generierung von
-Rendering Tabellen.
-
-## ohdm_test
-Schema germany (!) gefüllt mit germany durch revision ??
-**Achtung: Die aktuellen Styles arbeiten über dieser Datenbank. Wechsel auf public geplant**
-
-Soll vor allem für den Test der Imports dienen. Plan: Je Bug/Issue ein Schema anlegen,
-auf dem gearbeitetet wird. Nach Fix Schema löschen.
-
