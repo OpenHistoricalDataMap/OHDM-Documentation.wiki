@@ -11,7 +11,7 @@ Berlin | Germany | Planet
 Schema / Database | Test DB | Integration DB | Public DB
 :--: | --: | --: | --: 
 OHDM | rev? (done): Germany | 258 (running): Germany | 258 (running) Planet
-Public (Rendering) |? (done) Germany | 258 (running): Germany | 262 (done): Berlin / 258 (running): Planet
+Public (Rendering) |? (done) Germany | rev ? (done): Berlin / 258 (running): Germany | 262 (done): Berlin / 258 (running): Planet
 Berlin | - | - | 258 (3.7.)
 Germany | rev ? (?.?) | - | -
 Planet | - | - | -
