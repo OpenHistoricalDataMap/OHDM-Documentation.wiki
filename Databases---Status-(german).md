@@ -1,9 +1,20 @@
-Auf dem Server laufen vier Datenbanken.
-Status (last edit: 26.6.)
+Auf dem Server laufen vier Datenbanken
 
-# laufende Tests - imports
-* 28.6. Germany: OSM->Inter(Germany) (done) ->integration(OHDM)->integration(public) mit revision 258
-* 28.6. Planet: OSM->Inter(Planet) (done) ->public(OHDM)->public(public) mit revision 258
+# Intermediate DB
+
+Berlin | Germany | Planet 
+--: | --: | --: 
+258 (done 3.7.) | 258 done (2.7.) | 258: done (2.7.)
+
+# OHDM / Rendering DB
+
+Schema / Database | Test DB | Integration DB | Public DB
+:--: | --: | --: | --: 
+OHDM | rev? (done): Germany | 258 (running): Germany | 258 (running) Planet
+Public (Rendering) |? (done) Germany | 258 (running): Germany | 262 (done): Berlin / 258 (running): Planet
+Berlin | - | - | 258 (3.7.)
+Germany | rev ? (?.?) | - | -
+Planet | - | - | -
 
 Folgender Schritte sind asap dran:
 * auf public ist ohdm/rendering mit germany zur Demonstration der aktuellen Styles.
