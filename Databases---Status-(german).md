@@ -14,8 +14,8 @@ Schema ohdm, die Rendering Tabelle im Schema public.
 
 Schema / Database | Test DB | Integration DB | Public DB
 :--: | --: | --: | --: 
-OHDM | rev? (done): Germany | 258 (done 3.7.): Germany | 258 (running) Planet
-Public (Rendering) |? (done) Germany | 263 (running): Germany | 262 (done): Berlin / 258 (running): Planet
+OHDM | rev? (done): Germany | 258 (done 3.7.): Germany | 258 (killed) Planet
+Public (Rendering) |? (done) Germany | 263 (done 3.7.): Germany | 262 (done 3.7.): Berlin
 Berlin | - | - | 258 (3.7.)
 Germany | rev ? (?.?) | - | -
 Planet | - | - | -
