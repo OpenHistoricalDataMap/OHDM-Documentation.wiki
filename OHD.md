@@ -1,0 +1,4 @@
+# Historische Daten
+Das [Datenmodell](https://github.com/OpenHistoricalDataMap/OHDM/wiki/OHDM-Data-Model) von OHDM gibt es bereits her. Wir können nicht nur historische Geometrien speichern, sondern auch beliebigen Content und Links (URLs). Was kann das sein? Vor allem denken wir an Statistiken (auch [Gazeteers](https://en.wikipedia.org/wiki/Gazetteer) genannt) und alte Dokumente.
+
+URLs lassen sich sinnvoll in einer Datenbank speichern. Dokumente aber speichert man besser in einem CMS oder direkt auf der Festplatte. Bisher unterstützt OHDM nichts davon. Rein technisch ist das aber nichts wahnwitzig neues: Wir wollen erreichen, dass man Dokumente über HTTP anbietet. Wie aber macht man das am schlausten in OHDM. Sie müssen ein Konzept entwickeln und einen Prototypen bauen.
