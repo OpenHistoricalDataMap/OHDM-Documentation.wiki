@@ -19,7 +19,7 @@
 
 [Introduction]: ./Home
 [wms_wfs]: ./wms_wfs
-[osmarchiv]: ./osmarchiv
+[osmarchiv]: ./OSM Archiv
 [ohd]: ./ohd
 [androidoffline]: ./androidoffline
 [iosoffline]: ./iosoffline
