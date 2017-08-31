@@ -1,5 +1,5 @@
 # Code
-<a href="https://github.com/OpenHistoricalDataMap/osmimport">Sourcecode des Imports auf GitHub (deprecated)</a>
+Der [Sourcecode](https://github.com/OpenHistoricalDataMap/OSMImportUpdate) liegt hier in Github.
 
 # Links
 <ul>
