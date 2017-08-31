@@ -16,3 +16,9 @@ Service (WMS / WFS).
 OHDM soll eine Schnittstelle anbieten, um diese zu importieren und dann zur Anzeige zu bringen.
 * Historische Daten: Neben Karten existieren auch viele historische Daten. Die Erzeugung von Statistiken über die Bevölkerungszahl durch Augustus ist beispielsweise Ursache der Weihnachtsgeschichte. Es sollen historische Daten 
 (oder Verweise darauf) gespeichert werden können.
+* Das System soll nicht nur Karten liefern können, sondern auch Daten. Wir werden Linked Open Data unterstützen.
+* Die Herkunft von Daten ist wichtig, um deren Qualität beurteilen zu können. Qualität ist auch nichts absolutes.
+Manche (historische) Quellen werden von manchen als zuverlässig betrachtet von anderen nicht. Unser System soll kein
+Urteil darüber fällen, was richtig oder falsch ist. Es soll aber immer ermöglichen festzustellen, woher die Daten
+kommen, die man als Karte sieht oder was man als Datum erhält. Man spricht von [data provenance](https://en.wikipedia.org/wiki/Provenance#Science).
+
