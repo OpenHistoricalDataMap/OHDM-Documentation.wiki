@@ -13,7 +13,7 @@ Existierenden WMS-Caches eignen sich nicht dazu, da sie keine Zeiten unterstütz
 Arbeit hat allerdings gezeigt, dass die Implementierung eines Caches mittels Servlets und
 Java einfach möglich ist. (Schwierigkeit (Skala 1.. einfach, 3. schwer): 1)
 
-* <b>WFS</b>Derzeit erzeugen wir nur Karten, d.h. JPEGs oder ähnliches. Oft ist es auch sinnvoll, die Rohdaten, d.h. die Vektordaten zu nutzen. Der Web Feature Service (WFS) ist ein Web-Interface, das die Übertragung von solchen Daten mittels HTTP definiert. Wir nutzen den GeoServer, der ebenfalls WFS unterstützt. Die OHDM-Daten sollen über den GeoServer und WFS 
+* <b>WFS</b>: Derzeit erzeugen wir nur Karten, d.h. JPEGs oder ähnliches. Oft ist es auch sinnvoll, die Rohdaten, d.h. die Vektordaten zu nutzen. Der Web Feature Service (WFS) ist ein Web-Interface, das die Übertragung von solchen Daten mittels HTTP definiert. Wir nutzen den GeoServer, der ebenfalls WFS unterstützt. Die OHDM-Daten sollen über den GeoServer und WFS 
 angeboten werden. (Schwierigkeit (Skala 1.. einfach, 3. schwer): 1)
 
 
