@@ -2,8 +2,8 @@
 [Introduction][Introduction]  
 
 ## Teilprojekte
-[WMS/WFS][wms_wfs]  
 [OSM-Archiv][osmarchiv]  
+[WMS/WFS][wms_wfs]  
 [Historic Data][ohd]  
 [Android offline maps][androidoffline]  
 [iOS offline maps][iosoffline]  
