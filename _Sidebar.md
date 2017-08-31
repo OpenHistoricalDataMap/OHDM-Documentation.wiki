@@ -18,17 +18,17 @@
 [CIDOC][cidoc]  
 
 [Introduction]: ./Home
-[wms_wfs]: ./wms_wfs
+[wms_wfs]: ./WMS_WFS
 [osmarchiv]: ./OSMArchiv
-[ohd]: ./ohd
-[androidoffline]: ./androidoffline
-[iosoffline]: ./iosoffline
-[androideditor]: ./androideditor
-[webeditor]: ./webeditor
-[geomimports]: ./geomimports
-[contentimports]: ./contentimports
-[LODSource]: ./LODSource
-[dataprovenance]: ./dataprovenance
-[sparql]: ./sparql
-[geosparql]: ./geosparql
-[cidoc]: ./cidoc
+[ohd]: ./OHD
+[androidoffline]: ./AndroidOfflineMaps
+[iosoffline]: ./iOSOfflineMaps
+[androideditor]: ./AndroidEditor
+[webeditor]: ./WebEditor
+[geomimports]: ./ImportGeometries
+[contentimports]: ./ImportHistoricContent
+[LODSource]: ./LinkedOpenDataSource
+[dataprovenance]: ./DataProvenance
+[sparql]: ./SPARQL
+[geosparql]: ./GEOSPARQL
+[cidoc]: ./CIDOC-CRM
