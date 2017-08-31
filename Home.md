@@ -21,4 +21,5 @@ OHDM soll eine Schnittstelle anbieten, um diese zu importieren und dann zur Anze
 Manche (historische) Quellen werden von manchen als zuverlässig betrachtet von anderen nicht. Unser System soll kein
 Urteil darüber fällen, was richtig oder falsch ist. Es soll aber immer ermöglichen festzustellen, woher die Daten
 kommen, die man als Karte sieht oder was man als Datum erhält. Man spricht von [data provenance](https://en.wikipedia.org/wiki/Provenance#Science).
+* Daten, auch historische, können sinnvoll verknüpft werden. Das Semantic Web wurde u.a. von Berners-Lee als Erweiterung des WWW initiiert und wir werden das Konzept unterstützen. Die Beschreibung der Zusammenhänge erfolgt mit RDF. SPARQL ist eine SQL-ähnliche Anfragesprache dafür. Unser System soll eine SPARQL-Schnittstelle anbieten. GeoSPARQL ist eine Erweitung von SPARQL und unterstützt die Integration von Geometrien in Semantic Web Strukturen.
 
