@@ -2,9 +2,9 @@
 [Introduction][Introduction]  
 
 ## Teilprojekte
-[TP1][tp1]  
+[OSM-Archiv][osmarchiv]  
 [TP2][tp2]  
 
 [Introduction]: ./Home
-[tp1]: ./FAQ-German-Security
+[osmarchiv]: ./osmarchiv
 [tp2]: ./FAQ-German
