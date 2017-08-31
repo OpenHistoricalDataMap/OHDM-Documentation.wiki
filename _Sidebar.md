@@ -3,11 +3,11 @@
 
 ## Teilprojekte
 [WMS/WFS][wms_wfs]  
+[OSM-Archiv][osmarchiv]  
 [Android offline maps][androidoffline]  
 [iOS offline maps][iosoffline]  
 [Android Editor][androideditor]  
 [Web Editor][webeditor]  
-[OSM-Archiv][osmarchiv]  
 [Import Geometrien][geomimports]  
 [Import Content][contentimports]  
 [Linked Data Server][LODSource]  
