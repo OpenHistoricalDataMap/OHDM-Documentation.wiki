@@ -7,8 +7,7 @@
 [Historic Data][ohd]  
 [Offline maps][offlinemaps]  
 [Editor][editor]  
-[Import Geometrien][geomimports]  
-[Import Content][contentimports]  
+[Import][imports]  
 [Linked Data Server][LODSource]  
 [Data Provenance][dataprovenance]  
 [SPARQL][sparql]  
@@ -21,8 +20,7 @@
 [ohd]: ./OHD
 [offlinemaps]: ./OfflineMaps
 [editor]: ./Editor
-[geomimports]: ./ImportGeometries
-[contentimports]: ./ImportHistoricContent
+[imports]: ./Imports
 [LODSource]: ./LinkedOpenDataSource
 [dataprovenance]: ./DataProvenance
 [sparql]: ./SPARQL
