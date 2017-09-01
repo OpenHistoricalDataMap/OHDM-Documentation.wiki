@@ -1,7 +1,7 @@
 Das Projekt entstand im Rahmen der Lehre im Jahr 2015. Eigentlich wollten wir nur ein
 wenig den Umgang mit Karten üben. Das ist sinnvoll, spätestens seitdem Android die
 MapActivity eingeführt hat. Dann entwickelte das Projekt ein gewisse Eigendynamik.
-Sparen wir uns die Vorgeschichte. Was ist OHDM jetzt und was soll es werden.
+Sparen wir uns die Vorgeschichte. Was ist OHDM jetzt und was soll es werden?
 
 OHDM steht für Open Historical Data Map und soll am Ende folgendes leisten:
 
