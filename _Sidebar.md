@@ -5,10 +5,8 @@
 [OSM-Archiv][osmarchiv]  
 [WMS/WFS][wms_wfs]  
 [Historic Data][ohd]  
-[Android offline maps][androidoffline]  
-[iOS offline maps][iosoffline]  
-[Android Editor][androideditor]  
-[Web Editor][webeditor]  
+[Offline maps][offlinemaps]  
+[Editor][editor]  
 [Import Geometrien][geomimports]  
 [Import Content][contentimports]  
 [Linked Data Server][LODSource]  
@@ -21,10 +19,8 @@
 [wms_wfs]: ./WMS_WFS
 [osmarchiv]: ./OSMArchiv
 [ohd]: ./OHD
-[androidoffline]: ./AndroidOfflineMaps
-[iosoffline]: ./iOSOfflineMaps
-[androideditor]: ./AndroidEditor
-[webeditor]: ./WebEditor
+[offlinemaps]: ./OfflineMaps
+[editor]: ./Editor
 [geomimports]: ./ImportGeometries
 [contentimports]: ./ImportHistoricContent
 [LODSource]: ./LinkedOpenDataSource
