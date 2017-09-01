@@ -15,8 +15,8 @@
 [CIDOC][cidoc]  
 
 ## Publikationen
-[Paper][paper]
-[Abschlussarbeiten][abschlussarbeiten]
+[Paper][paper]  
+[Abschlussarbeiten][abschlussarbeiten]  
 
 [Introduction]: ./Home
 [wms_wfs]: ./WMS_WFS
