@@ -14,6 +14,10 @@
 [GeoSPARQL][geosparql]  
 [CIDOC][cidoc]  
 
+## Publikationen
+[Paper][paper]
+[Abschlussarbeiten][abschlussarbeiten]
+
 [Introduction]: ./Home
 [wms_wfs]: ./WMS_WFS
 [osmarchiv]: ./OSMArchiv
@@ -26,3 +30,5 @@
 [sparql]: ./SPARQL
 [geosparql]: ./GEOSPARQL
 [cidoc]: ./CIDOC-CRM
+[paper]: ./paper
+[abschlussarbeiten]: ./abschlussarbeiten
