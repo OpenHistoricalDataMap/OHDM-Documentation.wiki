@@ -15,8 +15,8 @@
 [CIDOC][cidoc]  
 
 ## Publikationen
-[Paper][paper]  
-[Abschlussarbeiten][abschlussarbeiten]  
+[Paper / Abschlussarbeiten][paper]  
+
 
 [Introduction]: ./Home
 [wms_wfs]: ./WMS_WFS
@@ -31,4 +31,4 @@
 [geosparql]: ./GEOSPARQL
 [cidoc]: ./CIDOC-CRM
 [paper]: ./paper
-[abschlussarbeiten]: ./abschlussarbeiten
+
