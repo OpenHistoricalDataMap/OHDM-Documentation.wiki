@@ -11,3 +11,6 @@ die Gültigkeit der weiterhin existierenden Geometrien zu erhöhen. Der Update-P
 Es läuft auf das Schreiben einiger komplexer SQL-Statements hinaus, die zu wesentlichen Teilen auch bereits existieren.
 Das Schreiben der SQL-Anweisungen ist nicht kompliziert. Komplizierter ist es eher zu testen, ob die Implementierung korrekt ist. An sich keine schwere Aufgabe, es werden sogar nur sehr wenige Codezeilen entstehen. Man muss nur sehr konzentriert
 arbeiten und Freude an der Arbeit mit großen Datenmengen mitbringen, daher Schwierigkeit (Skala 1.. einfach, 3. schwer): 2
+
+## Code
+[Hier](https://github.com/OpenHistoricalDataMap/OSMImportUpdate)
