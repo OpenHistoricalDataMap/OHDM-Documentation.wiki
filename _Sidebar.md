@@ -8,7 +8,7 @@
 [Offline maps][offlinemaps]  
 [Editor][editor]  
 [Import][imports]  
-[Linked Data Server][LODSource]  
+[Linked Open Data Server][LODSource]  
 [Data Provenance][dataprovenance]  
 [SPARQL][sparql]  
 [GeoSPARQL][geosparql]  
