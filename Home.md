@@ -19,8 +19,8 @@ OHDM soll eine Schnittstelle anbieten, um diese zu importieren und dann zur Anze
 * Das System soll nicht nur Karten liefern können, sondern auch Daten. Wir werden Linked Open Data unterstützen.
 * Die Herkunft von Daten ist wichtig, um deren Qualität beurteilen zu können. Qualität ist auch nichts absolutes.
 Manche (historische) Quellen werden von manchen als zuverlässig betrachtet von anderen nicht. Unser System soll kein
-Urteil darüber fällen, was richtig oder falsch ist. Es soll aber immer ermöglichen festzustellen, woher die Daten
-kommen, die man als Karte sieht oder was man als Datum erhält. Man spricht von [data provenance](https://en.wikipedia.org/wiki/Provenance#Science).
+Urteil darüber fällen, was richtig oder falsch ist. Es soll auch nicht bewerten, welche Expert/innen als glaubwürdig 
+oder nicht betrachtet werden. Solche Einschätzungen sind subjektiv wie - im historischen Kontext - manche Wahrheiten  subjektiv sind. Bei historischen Kulturgütern spricht man von [data provenance](https://en.wikipedia.org/wiki/Provenance#Science) um die Herkunft und oft auch die Wanderung von Objekten über die Zeit zu beschreiben. Für OHDM brauchen wir eine data provenance für digitale Güter.
 * Daten, auch historische, können sinnvoll verknüpft werden. Das Semantic Web wurde u.a. von Berners-Lee als Erweiterung des WWW initiiert und wir werden das Konzept unterstützen. Die Beschreibung der Zusammenhänge erfolgt mit RDF. SPARQL ist eine SQL-ähnliche Anfragesprache dafür. Unser System soll eine SPARQL-Schnittstelle anbieten. GeoSPARQL ist eine Erweitung von SPARQL und unterstützt die Integration von Geometrien in Semantic Web Strukturen.
 * CIDOC ist ein RDF-Format das für die Beschreibung historischer Ereignisse geschaffen wurde. Schlachten lassen sich genauso beschreiben, wie Wanderbewegungen von einzelnen oder ganzer Völker, aber auch der Lebenszyklus historischer Kulturgüter (Erzeugung, Weitergabe, Verlust, Wiederentdeckung, Zuordnung zu einer Sammlung, etc. pp, Zerstörung) kann damit beschrieben werden. Inn letzter Stufe soll unser System CIDOC unterstützen.
 
