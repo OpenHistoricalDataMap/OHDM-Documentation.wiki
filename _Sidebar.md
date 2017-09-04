@@ -10,7 +10,6 @@
 [Import][imports]  
 [Linked Open Data Server][LODSource]  
 [Data Provenance][dataprovenance]  
-[SPARQL][sparql]  
 [GeoSPARQL][geosparql]  
 [CIDOC][cidoc]  
 
@@ -27,7 +26,6 @@
 [imports]: ./Imports
 [LODSource]: ./LinkedOpenDataSource
 [dataprovenance]: ./DataProvenance
-[sparql]: ./SPARQL
 [geosparql]: ./GEOSPARQL
 [cidoc]: ./CIDOC-CRM
 [paper]: ./paper
