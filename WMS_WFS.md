@@ -19,7 +19,7 @@ angeboten werden. Ziel: Prototyp. (Schwierigkeit (Skala 1.. einfach, 3. schwer):
 * <b>Webseite / Rendering</b>: In das Thema ist bereits viel Arbeit geflossen. Wegen meines Freisemesters haben aber alle
 Studis im letzten Semester die Arbeit daran eingestellt. Kein kompliziertes Thema, man muss aber etwas Freude an grafischen Umsetzungen haben. Ohne Schummeln kann man aber festhalten: Alle, die in das Thema eingestiegen sind, fanden es
 am Ende sehr schön - man sieht nämlich sofort den Erfolg. Worum geht es. Einfach: Der Stand der Dinge ist 
-[hier](ohdm.net). Das sieht nicht schön es. Besser wäre [so](osm.org). Und es fehlen ein paar Sachen wie z.B. ein Timeslider. Schließlich arbeiten wir mit historischen Karten. Man muss einstellen können, von welchem Jahr man Karten 
+[hier](http://ohdm.net). Das sieht nicht schön es. Besser wäre [so](http://osm.org). Und es fehlen ein paar Sachen wie z.B. ein Timeslider. Schließlich arbeiten wir mit historischen Karten. Man muss einstellen können, von welchem Jahr man Karten 
 sehen will. Ziel: Alpahversion. (Schwierigkeit (Skala 1.. einfach, 3. schwer): 1)
 
 
