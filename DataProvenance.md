@@ -27,3 +27,11 @@ Die technische Umsetzung ist dankenswerterweise nicht sehr kompliziert. Es gilt 
 * Bewertung der Glaubwürdigkeit des Objekte selber (Ist das Laserschwert wirklich nicht echt?)
 * Bewertung der Zuordnung des Objektes zu einer Zeit / einem Ort. Viele Objekte sind durchaus sehr real. Aber entstanden sie wirklich zu dieser Zeit und an diesem Ort. Damit beschäftigen sich Historiker ausgiebig, aber auch [andere](https://de.wikipedia.org/wiki/Das_Jesus_Video_(Roman)).
 
+Anhand dieser Daten sollte es möglich sein, Daten aufzusuchen, die bestimmte Personen oder Gruppen von Personen 
+als Glaubwürdig einschätzten. Manchmal kann es aber auch gerade interessant sein zu sehen, was als unglaubwürdig
+eingestuft wurde. 
+
+Technisch spricht einiges für die Nutzung von RDF bzw. OWL und SPARQL.
+
+Schwierigkeitsgrad: 3. Das ist eine spannende Fragestellung.
+
