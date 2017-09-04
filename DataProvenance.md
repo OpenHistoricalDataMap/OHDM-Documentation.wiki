@@ -20,3 +20,10 @@ man auch immer die Chance, zwischen den _Wahrheiten_ zu wechseln.
 (Ich hätte beispielsweise durchaus Freude daran, einmal [Hogwarts](https://de.wikipedia.org/wiki/Handlungsorte_der_Harry-Potter-Romane#Hogwarts) in OHDM einzutragen oder auch einmal zu notieren
 wo der [Doctor](https://de.wikipedia.org/wiki/Doctor_Who) sich so herumtreibt. In irgendeiner _Wahrheit_ geht das. Oder nicht? :) )
 
+# neues Teilprojekt
+Die technische Umsetzung ist dankenswerterweise nicht sehr kompliziert. Es gilt folgenden Beziehungen zu speichern: 
+
+* Objekt - Autor
+* Bewertung der Glaubwürdigkeit des Objekte selber (Ist das Laserschwert wirklich nicht echt?)
+* Bewertung der Zuordnung des Objektes zu einer Zeit / einem Ort. Viele Objekte sind durchaus sehr real. Aber entstanden sie wirklich zu dieser Zeit und an diesem Ort. Damit beschäftigen sich Historiker ausgiebig, aber auch [andere](https://de.wikipedia.org/wiki/Das_Jesus_Video_(Roman)).
+
