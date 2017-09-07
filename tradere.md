@@ -21,3 +21,6 @@ Die Lebensdauer erhöht sich, sobald sie jemand als _wahr_ bestätigt und sie wi
 sie jemand als _falsch_ bewertet.
 
 Dieses Teilprojekt hat den Namen _Tradere_. Es soll mit SQL-Mitteln und mit RDF realisiert werden.
+Ironischerweise muss Tradere nicht einmal zwingend OHDM-Karten nutzen. Es könnte ebenso auf andere
+Karten zurück greifen. Es spricht sogar einiges dafür, zunächst mit OSM (oder auf Android mit Google Maps) zu 
+arbeiten, um zunächst das System zu bauen und um später die Karten auszutauschen.
