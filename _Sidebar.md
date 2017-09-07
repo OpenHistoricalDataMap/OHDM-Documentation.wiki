@@ -10,7 +10,7 @@
 [Import][imports]  
 [Linked Open Data Server][LODSource]  
 [Data Provenance][dataprovenance]  
-[Information][tradere]  
+[Tradere][tradere]  
 [SPARQL][sparql]  
 [GeoSPARQL][geosparql]  
 [CIDOC][cidoc]  
