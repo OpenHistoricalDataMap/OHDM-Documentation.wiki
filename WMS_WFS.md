@@ -3,7 +3,7 @@ Die Geometrien werden in der OHDM-Datenbank gespeichert. Die Daten sind allerdin
 groß. Es ist notwendig, Tabelle zu erzeugen, die weniger Daten enthalten und besser indizierbar
 sind. Die Software für die Erzeugung dieser _Renderingtabellen_ existiert.
 
-Es existieren auch eine Alphaversion der Kartenerzeugung, siehe [hier](ohdm.net). Wir nutzen 
+Es existieren auch eine Alphaversion der Kartenerzeugung, siehe [hier](http://ohdm.net). Wir nutzen 
 den Geoserver.
 
 # Neue Teilprojekte zu vergeben
