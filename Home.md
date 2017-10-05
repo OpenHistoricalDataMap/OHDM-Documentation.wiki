@@ -5,7 +5,7 @@ Sparen wir uns die Vorgeschichte. Was ist OHDM jetzt und was soll es werden?
 
 OHDM steht für Open Historical Data Map und soll am Ende folgendes leisten:
 
-* OSM-Archiv: [OSM](osm.org) soll jährlich archiviert werden. Damit haben wir einen
+* OSM-Archiv: [OSM](http://osm.org) soll jährlich archiviert werden. Damit haben wir einen
 zeitlichen Verlauf dieser offenen Kartendaten. Dieses Archiv soll editierbar sein und dazu
 sollen offline-Editoren für mobilen Geräte und für das Web entstehen.
 * Karten erzeugen: Die Kartendaten werden in einer PostGIS-Datenbank als Vektorgeometrien gespeichert.
