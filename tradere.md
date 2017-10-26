@@ -23,6 +23,10 @@ sie jemand als _falsch_ bewertet.
 Dieses Teilprojekt hat den Namen _Tradere_. Es soll mit SQL-Mitteln und mit RDF realisiert werden.
 Es soll im Web (OpenLayers) und auf Android arbeiten.
 
+In jedem Fall sollen auch Wikipedia-Artikel mit einem Orts- (und ggf. Zeitbezug) in Tradere eingespielt
+werden können. Das kann durch Nutzer direkt geschehen oder automatisch durch ein Parsen von Wikipedia bzw.
+der Nutzung von dbpedia.
+
 Ironischerweise muss Tradere nicht einmal zwingend OHDM-Karten nutzen. Es könnte ebenso auf andere
 Karten zurück greifen. Es spricht sogar einiges dafür, zunächst mit OSM (oder auf Android mit Google Maps) zu 
 arbeiten, um zunächst das System zu bauen und um später die Karten auszutauschen.
