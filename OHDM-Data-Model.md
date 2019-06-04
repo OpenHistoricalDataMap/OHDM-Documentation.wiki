@@ -1,7 +1,7 @@
 The following sketch of the data model is going to be redrawn to satisfy
 standards. Take it as a sketch right now:
 
-![OHDM Datenmodell](http://www.sharksystem.net/ohdm/OHDM_Datenmodell.png)
+![OHDM Datenmodell](http://www.ohdm.net/publicPictures/OHDM_Datenmodell.png)
 
 # Principle
 OHDM distinguishes between _geometry_ and _geographic objects_.
