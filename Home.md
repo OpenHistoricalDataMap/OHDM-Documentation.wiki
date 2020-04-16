@@ -1,3 +1,5 @@
+**Ziel für das Corona-Sommersemester 2020: Wir gehen live mit OHDM.**
+
 Das Projekt entstand im Rahmen der Lehre im Jahr 2015. Eigentlich wollten wir nur ein
 wenig den Umgang mit Karten üben. Das ist sinnvoll, spätestens seitdem Android die
 MapActivity eingeführt hat. Dann entwickelte das Projekt ein gewisse Eigendynamik.
