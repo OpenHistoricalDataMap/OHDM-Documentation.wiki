@@ -1,3 +1,9 @@
+# Requirements
+We use PostGIS as basis for OHDM. Following [extensions must be installed](https://www.postgresql.org/docs/12/sql-createextension.html):
+
+* HSTORE
+
+# Data Model
 The following sketch of the data model is going to be redrawn to satisfy
 standards. Take it as a sketch right now:
 
